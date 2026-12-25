@@ -180,7 +180,21 @@ fn account_page(session: &Session, me: &Me, dialog: &adw::PreferencesDialog) -> 
         });
         group.add(&row);
 
-        // En la web, con la contraseña
+        // En la web, con la contraseña: borrar los datos sin cerrar la cuenta, o eliminarla entera
+        let erase = adw::ActionRow::builder()
+            .title(gettext("Erase My Data"))
+            .subtitle(gettext("Erase all your content and keep the account, on the web"))
+            .activatable(true)
+            .build();
+        erase.add_suffix(&gtk::Image::from_icon_name("adw-external-link-symbolic"));
+        let d = dialog.downgrade();
+        let erase_url = format!("{url}#borrar-datos");
+        erase.connect_activated(move |_| {
+            let window = d.upgrade().and_then(|d| d.root()).and_downcast::<gtk::Window>();
+            gtk::UriLauncher::new(&erase_url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+        });
+        group.add(&erase);
+
         let delete = adw::ActionRow::builder()
             .title(gettext("Delete Account"))
             .subtitle(gettext("Delete your account and its data on the web"))

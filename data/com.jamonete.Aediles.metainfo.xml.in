@@ -28,19 +28,19 @@
        Se hacen con los datos ficticios de Api/database/seeders/ShowcaseSeeder.php (docs/publicacion.md). -->
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/board.png</image>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.19.0/data/screenshots/board.png</image>
       <caption>Boards with lists and cards</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/card.png</image>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.19.0/data/screenshots/card.png</image>
       <caption>Every detail of a card in one place</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/planner.png</image>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.19.0/data/screenshots/planner.png</image>
       <caption>The planner shows what is coming up across all your boards</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/month.png</image>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.19.0/data/screenshots/month.png</image>
       <caption>A month at a glance</caption>
     </screenshot>
   </screenshots>
@@ -79,6 +79,14 @@
   <!-- Las notas se escriben una sola vez aquí (la más reciente primero): las muestran GNOME Software,
        Flathub y la sección «Novedades» del diálogo «Acerca de», con el historial completo. -->
   <releases>
+    <release version="0.19.0" date="2026-12-25">
+      <description>
+        <p>Erase your data.</p>
+        <ul>
+          <li>In Preferences you can erase all your content and keep the account, which is left as if it were new</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.18.1" date="2026-12-25">
       <description>
         <p>Open source.</p>
