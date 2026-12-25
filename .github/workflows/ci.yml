@@ -31,6 +31,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
         with:
           components: rustfmt, clippy
+      # El inventario de licencias mira las bibliotecas de Linux y de Windows, sin red
+      - name: Bibliotecas de todas las plataformas
+        run: cargo fetch --locked
       - name: Plantilla de traducción
         run: meson setup _build
       - name: Comprobaciones (build-aux/check.sh)
