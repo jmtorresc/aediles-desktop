@@ -1,0 +1,2 @@
+option('offline', type: 'boolean', value: false,
+  description: 'Build with the Cargo dependencies vendored beforehand (no network)')

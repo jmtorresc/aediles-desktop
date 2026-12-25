@@ -1,0 +1,29 @@
+# Construcción
+/target/
+/_build/
+/dist/
+/build/
+/build-dir/
+/.flatpak-builder/
+/.flatpak/
+/repo/
+*.flatpak
+
+# Secretos y claves: nunca en el repositorio
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+!**/debug.keystore.example
+
+# Editores y sistema
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

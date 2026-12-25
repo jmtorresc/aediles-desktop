@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.jamonete.Aediles</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Aediles</name>
+  <summary>Organize tasks in boards and cards</summary>
+  <description>
+    <p>
+      Aediles keeps your tasks in boards made of lists and cards, shared with the people you work with.
+      It connects to an Aediles server and keeps a copy of your boards, so you can keep working without a connection.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Boards with lists and cards you can drag and drop or move with the keyboard</li>
+      <li>Labels, due dates with reminders, checklists, members, attachments and comments</li>
+      <li>A personal inbox to capture ideas quickly</li>
+      <li>A planner with an agenda and a month view of every card with a date</li>
+      <li>Import boards from Trello, from another Aediles server or from a spreadsheet</li>
+      <li>Changes made by others appear at once</li>
+      <li>Works offline: changes are sent when the connection comes back</li>
+      <li>Sign in through your browser; the session is stored in the system keyring</li>
+    </ul>
+  </description>
+
+  <!-- Capturas de data/screenshots, en la etiqueta de la versión (build-aux/bump-version.sh la cambia).
+       Se hacen con los datos ficticios de Api/database/seeders/ShowcaseSeeder.php (docs/publicacion.md). -->
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/board.png</image>
+      <caption>Boards with lists and cards</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/card.png</image>
+      <caption>Every detail of a card in one place</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/planner.png</image>
+      <caption>The planner shows what is coming up across all your boards</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/jmtorresc/aediles-desktop/desktop-v0.18.1/data/screenshots/month.png</image>
+      <caption>A month at a glance</caption>
+    </screenshot>
+  </screenshots>
+
+  <developer id="com.jamonete">
+    <name translate="no">Jaime Torres</name>
+  </developer>
+
+  <url type="homepage">https://github.com/jmtorresc/aediles-desktop</url>
+  <url type="bugtracker">https://github.com/jmtorresc/aediles-desktop/issues</url>
+  <url type="vcs-browser">https://github.com/jmtorresc/aediles-desktop</url>
+
+  <launchable type="desktop-id">com.jamonete.Aediles.desktop</launchable>
+  <translation type="gettext">aediles</translation>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+    <internet>first-run</internet>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+
+  <!-- Colores de marca del logotipo (docs/marca/aediles.svg): terracota en claro, azul en oscuro -->
+  <branding>
+    <color type="primary" scheme_preference="light">#bb553a</color>
+    <color type="primary" scheme_preference="dark">#3a79a5</color>
+  </branding>
+
+  <!-- Las notas se escriben una sola vez aquí (la más reciente primero): las muestran GNOME Software,
+       Flathub y la sección «Novedades» del diálogo «Acerca de», con el historial completo. -->
+  <releases>
+    <release version="0.18.1" date="2026-12-25">
+      <description>
+        <p>Open source.</p>
+        <ul>
+          <li>The code of the application is public, and About links to it</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.18.0" date="2026-12-25">
+      <description>
+        <p>Terms of use, reports and blocks.</p>
+        <ul>
+          <li>Before you start you accept the terms of use, which you can read along with the privacy policy in Preferences</li>
+          <li>Report cards, comments, attachments, boards and people to the server administrator</li>
+          <li>Block a person to stop getting notifications from them; their comments are shown hidden</li>
+          <li>The licenses of the libraries Aediles uses are listed in About</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.1" date="2026-12-24">
+      <description>
+        <p>Clearer permissions.</p>
+        <ul>
+          <li>Only members and admins of a board can export it</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.0" date="2026-12-24">
+      <description>
+        <p>Lighter and more reliable.</p>
+        <ul>
+          <li>Cards, search, quick capture and other dialogs no longer take up more memory each time they are opened</li>
+          <li>Changes the server could not save keep their place and are sent again later</li>
+          <li>Long PDF attachments use much less memory in the preview</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.16.0" date="2026-12-22">
+      <description>
+        <p>Aediles for Windows.</p>
+        <ul>
+          <li>Aediles is now available for Windows 10 and later too, with its own installer and the same look and fonts as in GNOME</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-12-22">
+      <description>
+        <p>Server announcements.</p>
+        <ul>
+          <li>Announcements from whoever runs the server, for example before maintenance, arrive as a notification you can read in full in the list</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-12-22">
+      <description>
+        <p>Invitations and dependencies.</p>
+        <ul>
+          <li>Invitations to a board or a workspace arrive as a notification, with buttons to accept or decline them</li>
+          <li>Invite someone by their @username, as well as by email</li>
+          <li>When adding a blocker, filter the cards by board: all of them, this one or another one</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.1" date="2026-12-20">
+      <description>
+        <p>Board background in the whole window.</p>
+        <ul>
+          <li>The side menu is readable in a narrow window too</li>
+          <li>The selected view, board or table, is readable with a light background in dark mode</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-12-20">
+      <description>
+        <p>Text editor, lists and attachments.</p>
+        <ul>
+          <li>Format descriptions and comments with a toolbar, without knowing Markdown</li>
+          <li>The formatting shows as you type, and Enter continues lists</li>
+          <li>Reorder the lists of a board by dragging them by their header</li>
+          <li>View images, PDF files and texts attached to a card without leaving the app</li>
+          <li>Other attachments open in their default app, after asking you</li>
+          <li>The corners of the text boxes are drawn properly</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-12-19">
+      <description>
+        <p>Inviting people to a board.</p>
+        <ul>
+          <li>Add people from the workspace to a board from its Members dialog</li>
+          <li>Invite by email with a role: member, observer or, if you are an administrator, administrator</li>
+          <li>The invitation link is valid for 7 days, and also lets people without an account join</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.1" date="2026-12-18">
+      <description>
+        <p>Accessibility and polish.</p>
+        <ul>
+          <li>Screen readers announce menu buttons, comments and statistics properly</li>
+          <li>Description history differences follow the dark style</li>
+          <li>The background of a board created from a template shows up straight away</li>
+          <li>Moving all cards to another board only offers undo when it can be undone</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-12-18">
+      <description>
+        <p>Cards.</p>
+        <ul>
+          <li>Snooze the due date to tomorrow, to Monday or by a week</li>
+          <li>Personal reminders that notify only you, without changing the due date</li>
+          <li>Complete a card or snooze it for a day from its notifications, also in the background</li>
+          <li>Description history: compare earlier versions and restore them</li>
+          <li>Threaded comments, a pinned comment and saved drafts</li>
+          <li>Attached images inside the description</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-12-18">
+      <description>
+        <p>Templates and import.</p>
+        <ul>
+          <li>Board templates have their own group in each workspace, apart from the boards</li>
+          <li>Create a board from a built-in template: Kanban, software project, weekly planning, launch, trip or reading list</li>
+          <li>Import an Aediles board export or a CSV spreadsheet, as well as Trello boards</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-12-18">
+      <description>
+        <p>Boards and lists.</p>
+        <ul>
+          <li>Filter the cards of a board with the search syntax and quick filters, with Ctrl+F; global search moves to Ctrl+K</li>
+          <li>List menu: sort the cards, move or archive all of them, copy the list and collapse it</li>
+          <li>Card limit per list, with a warning when it is exceeded</li>
+          <li>Trash: restore deleted cards</li>
+          <li>Add up a number field in the header of each list and in the statistics</li>
+          <li>More board settings: covers, who can invite, comments by observers, visibility and template</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-12-17">
+      <description>
+        <p>Workspace menu.</p>
+        <ul>
+          <li>Administrators can delete a workspace, with its boards, from its menu in the sidebar</li>
+          <li>Open the settings of a workspace on the web from the same menu</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-12-17">
+      <description>
+        <p>Better integrated in GNOME.</p>
+        <ul>
+          <li>Search cards and boards from the GNOME overview, also offline</li>
+          <li>Quick capture to the inbox from the app icon, with aediles --capture or with a global shortcut</li>
+          <li>Optionally keep running in the background when the window is closed and start with the session, to get notifications</li>
+          <li>The window no longer gets a little narrower every time it is closed</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.1" date="2026-12-17">
+      <description>
+        <p>Fixes.</p>
+        <ul>
+          <li>The app is shown in the language of the system when installed from the .flatpak package</li>
+          <li>A card with a very long title no longer makes its dialog wider than the window, and long list names wrap</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-12-17">
+      <description>
+        <p>Image covers.</p>
+        <ul>
+          <li>Choose an attached image as the card cover, above the title or as the background of the whole card</li>
+          <li>The first image attached to a card without a cover becomes its cover, as in Trello</li>
+          <li>Covers are shown on the board, also offline once downloaded</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-12-17">
+      <description>
+        <p>Dependencies, statistics and a table view.</p>
+        <ul>
+          <li>Mark a card as blocked by others, also from another board, without cycles and also offline</li>
+          <li>Board statistics: cards per list, label and person, how long they stay in each list and weekly progress</li>
+          <li>See a board or a whole workspace as a table, and move, label, assign, complete or archive many cards at once</li>
+          <li>Notices from the card dialog are no longer hidden behind it</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-12-16">
+      <description>
+        <p>Card numbers, search filters, buttons and presence.</p>
+        <ul>
+          <li>Every card has a short number on its board, and #42 in descriptions and comments links to it</li>
+          <li>Search with filters such as label:, member:, due:today or is:overdue, also offline</li>
+          <li>Saved searches in the sidebar</li>
+          <li>Automation buttons on cards and in the board menu</li>
+          <li>See who else is viewing a board and who is editing a card</li>
+          <li>A gallery of illustrations for board backgrounds</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-12-16">
+      <description>
+        <p>Deleted boards trash, export and quicker attachments.</p>
+        <ul>
+          <li>Deleted boards can be restored for 90 days</li>
+          <li>Export a board as JSON or CSV</li>
+          <li>Turn a checklist item into a card, also offline</li>
+          <li>Drop files on a card or a list to attach them, and paste images with Ctrl+V</li>
+          <li>Sessions of AI assistants connected through MCP are shown as such</li>
+          <li>A notice when the app is too old for the server, whose version is shown in About</li>
+          <li>The sign-up button is hidden when the server does not accept new accounts</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-16">
+      <description>
+        <p>Board backgrounds of your own.</p>
+        <ul>
+          <li>Any color as a board background, besides the palette</li>
+          <li>Your own image as a board background</li>
+          <li>An option to tint the whole window with the background of the open board</li>
+          <li>Trello exports are uploaded compressed, so large boards can be imported even when the server limits the size of uploads</li>
+          <li>Clear messages when the server certificate cannot be verified or the server rejects a file for being too large</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-05">
+      <description>
+        <p>First version of Aediles for GNOME.</p>
+        <ul>
+          <li>Sign in through your browser to any Aediles server, with the session kept in the system keyring</li>
+          <li>Workspaces, starred boards and a personal inbox in the sidebar</li>
+          <li>Boards with lists and cards: create, rename, archive, drag and drop or move them with the keyboard</li>
+          <li>Card details with labels, dates, checklists, members, attachments, comments and reactions</li>
+          <li>A planner with an agenda and a month view of every card with a date, across all your boards</li>
+          <li>Custom fields, card and board templates, and mirror cards that show the same card on several boards</li>
+          <li>Import Trello boards with their lists, cards, labels, fields, checklists and comments</li>
+          <li>See a board’s automations with their log, and turn them on, off or delete them</li>
+          <li>A local copy of your boards to keep working offline, with pending changes sent when the connection comes back</li>
+          <li>Changes made by others appear at once, and notifications reach the desktop</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

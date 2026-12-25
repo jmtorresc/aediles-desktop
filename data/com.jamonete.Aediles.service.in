@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=com.jamonete.Aediles
+Exec=@bindir@/aediles --gapplication-service

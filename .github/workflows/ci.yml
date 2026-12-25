@@ -1,0 +1,68 @@
+name: Escritorio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Formato, Clippy, pruebas y traducciones
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Fedora trae GTK 4.20+ y libadwaita 1.8+ (las del runtime de GNOME)
+    container: registry.fedoraproject.org/fedora:latest
+    steps:
+      - name: Dependencias de compilación
+        run: |
+          dnf install -y --setopt=install_weak_deps=False \
+            git gcc make pkgconf-pkg-config openssl-devel gtk4-devel libadwaita-devel glib2-devel \
+            desktop-file-utils appstream gettext meson python3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          components: rustfmt, clippy
+      - name: Plantilla de traducción
+        run: meson setup _build
+      - name: Comprobaciones (build-aux/check.sh)
+        run: build-aux/check.sh
+
+  deny:
+    name: Licencias, avisos de seguridad y orígenes
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: cargo-deny
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+        with:
+          manifest-path: Cargo.toml
+
+  flatpak:
+    name: Flatpak (sin red, como en Flathub)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
+      options: --privileged
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@79327416609af08178ad73b352877e51450790b3 # v6.8
+        with:
+          bundle: aediles.flatpak
+          manifest-path: com.jamonete.Aediles.json
+          cache-key: flatpak-builder-${{ hashFiles('Cargo.lock') }}
+          run-tests: true

@@ -1,0 +1,5272 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the aediles package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: aediles\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 10:11+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: data/com.jamonete.Aediles.desktop.in:2
+#: data/com.jamonete.Aediles.metainfo.xml.in:7 src/widgets/import_dialog.rs:173
+msgid "Aediles"
+msgstr ""
+
+#: data/com.jamonete.Aediles.desktop.in:3
+msgid "Task Boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.desktop.in:4
+msgid "Organize your tasks in boards, lists and cards"
+msgstr ""
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.jamonete.Aediles.desktop.in:11
+msgid "Kanban;Tasks;To-Do;Board;Cards;Lists;Project;Planning;"
+msgstr ""
+
+#: data/com.jamonete.Aediles.desktop.in:17
+msgid "New Card in the Inbox"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:6
+msgid "Window width"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:10
+msgid "Window height"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:14
+msgid "Whether the window is maximized"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:18
+msgid "Server address"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:19
+msgid ""
+"Address of the Aediles server of the last session. The session itself is "
+"stored in the system keyring."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:23
+msgid "Last page shown"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:24
+msgid "“inbox”, “planner” or the identifier of a board."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:28
+msgid "Only my cards in the planner"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:29
+msgid "Show only the cards you are a member of and those in your inbox."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:33
+msgid "Completed cards in the planner"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:34
+msgid "Also show completed cards in the planner."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:38
+msgid "Tint the window with the board background"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:39
+msgid ""
+"While a board is open, its background (color or image) fills the whole "
+"window, title bar and sidebar included."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:43
+msgid "Desktop notifications"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:44
+msgid ""
+"Show a desktop notification for mentions, comments, assignments and due "
+"dates."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:48
+msgid "Run in the background"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:49
+msgid ""
+"Keep running after the window is closed, to keep receiving notifications and "
+"changes."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:53
+msgid "Start on login"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:54
+msgid ""
+"Start in the background when you log in. Requires running in the background."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:58
+msgid "Global shortcut to add to the inbox"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:59
+msgid ""
+"Ask the system for a keyboard shortcut that opens “Add to Inbox” from any "
+"application, while Aediles runs in the background."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:63
+msgid "Board filters"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:64
+msgid ""
+"The filter of each board in the column view, by board identifier, kept on "
+"this device."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:68
+msgid "Collapsed lists"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:69
+msgid "Identifiers of the lists shown collapsed on this device."
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:73
+msgid "Expanded template groups"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:74
+msgid ""
+"Identifiers of the workspaces whose group of board templates is expanded in "
+"the sidebar."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:8
+msgid "Organize tasks in boards and cards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:10
+msgid ""
+"Aediles keeps your tasks in boards made of lists and cards, shared with the "
+"people you work with. It connects to an Aediles server and keeps a copy of "
+"your boards, so you can keep working without a connection."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:14
+msgid "Features:"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:16
+msgid ""
+"Boards with lists and cards you can drag and drop or move with the keyboard"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:17
+msgid ""
+"Labels, due dates with reminders, checklists, members, attachments and "
+"comments"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:18
+msgid "A personal inbox to capture ideas quickly"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:19
+msgid "A planner with an agenda and a month view of every card with a date"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:20
+msgid ""
+"Import boards from Trello, from another Aediles server or from a spreadsheet"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:21
+msgid "Changes made by others appear at once"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:22
+msgid "Works offline: changes are sent when the connection comes back"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:23
+msgid ""
+"Sign in through your browser; the session is stored in the system keyring"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:32
+msgid "Boards with lists and cards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:36
+msgid "Every detail of a card in one place"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:40
+msgid "The planner shows what is coming up across all your boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:44
+msgid "A month at a glance"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:84
+msgid "Open source."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:86
+msgid "The code of the application is public, and About links to it"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:92
+msgid "Terms of use, reports and blocks."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:94
+msgid ""
+"Before you start you accept the terms of use, which you can read along with "
+"the privacy policy in Preferences"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:95
+msgid ""
+"Report cards, comments, attachments, boards and people to the server "
+"administrator"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:96
+msgid ""
+"Block a person to stop getting notifications from them; their comments are "
+"shown hidden"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:97
+msgid "The licenses of the libraries Aediles uses are listed in About"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:103
+msgid "Clearer permissions."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:105
+msgid "Only members and admins of a board can export it"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:111
+msgid "Lighter and more reliable."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:113
+msgid ""
+"Cards, search, quick capture and other dialogs no longer take up more memory "
+"each time they are opened"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:114
+msgid ""
+"Changes the server could not save keep their place and are sent again later"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:115
+msgid "Long PDF attachments use much less memory in the preview"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:121
+msgid "Aediles for Windows."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:123
+msgid ""
+"Aediles is now available for Windows 10 and later too, with its own "
+"installer and the same look and fonts as in GNOME"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:129
+msgid "Server announcements."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:131
+msgid ""
+"Announcements from whoever runs the server, for example before maintenance, "
+"arrive as a notification you can read in full in the list"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:137
+msgid "Invitations and dependencies."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:139
+msgid ""
+"Invitations to a board or a workspace arrive as a notification, with buttons "
+"to accept or decline them"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:140
+msgid "Invite someone by their @username, as well as by email"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:141
+msgid ""
+"When adding a blocker, filter the cards by board: all of them, this one or "
+"another one"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:147
+msgid "Board background in the whole window."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:149
+msgid "The side menu is readable in a narrow window too"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:150
+msgid ""
+"The selected view, board or table, is readable with a light background in "
+"dark mode"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:156
+msgid "Text editor, lists and attachments."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:158
+msgid ""
+"Format descriptions and comments with a toolbar, without knowing Markdown"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:159
+msgid "The formatting shows as you type, and Enter continues lists"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:160
+msgid "Reorder the lists of a board by dragging them by their header"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:161
+msgid ""
+"View images, PDF files and texts attached to a card without leaving the app"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:162
+msgid "Other attachments open in their default app, after asking you"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:163
+msgid "The corners of the text boxes are drawn properly"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:169
+msgid "Inviting people to a board."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:171
+msgid "Add people from the workspace to a board from its Members dialog"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:172
+msgid ""
+"Invite by email with a role: member, observer or, if you are an "
+"administrator, administrator"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:173
+msgid ""
+"The invitation link is valid for 7 days, and also lets people without an "
+"account join"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:179
+msgid "Accessibility and polish."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:181
+msgid "Screen readers announce menu buttons, comments and statistics properly"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:182
+msgid "Description history differences follow the dark style"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:183
+msgid ""
+"The background of a board created from a template shows up straight away"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:184
+msgid ""
+"Moving all cards to another board only offers undo when it can be undone"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:190
+msgid "Cards."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:192
+msgid "Snooze the due date to tomorrow, to Monday or by a week"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:193
+msgid "Personal reminders that notify only you, without changing the due date"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:194
+msgid ""
+"Complete a card or snooze it for a day from its notifications, also in the "
+"background"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:195
+msgid "Description history: compare earlier versions and restore them"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:196
+msgid "Threaded comments, a pinned comment and saved drafts"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:197
+msgid "Attached images inside the description"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:203
+msgid "Templates and import."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:205
+msgid ""
+"Board templates have their own group in each workspace, apart from the boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:206
+msgid ""
+"Create a board from a built-in template: Kanban, software project, weekly "
+"planning, launch, trip or reading list"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:207
+msgid ""
+"Import an Aediles board export or a CSV spreadsheet, as well as Trello boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:213
+msgid "Boards and lists."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:215
+msgid ""
+"Filter the cards of a board with the search syntax and quick filters, with "
+"Ctrl+F; global search moves to Ctrl+K"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:216
+msgid ""
+"List menu: sort the cards, move or archive all of them, copy the list and "
+"collapse it"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:217
+msgid "Card limit per list, with a warning when it is exceeded"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:218
+msgid "Trash: restore deleted cards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:219
+msgid "Add up a number field in the header of each list and in the statistics"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:220
+msgid ""
+"More board settings: covers, who can invite, comments by observers, "
+"visibility and template"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:226
+msgid "Workspace menu."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:228
+msgid ""
+"Administrators can delete a workspace, with its boards, from its menu in the "
+"sidebar"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:229
+msgid "Open the settings of a workspace on the web from the same menu"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:235
+msgid "Better integrated in GNOME."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:237
+msgid "Search cards and boards from the GNOME overview, also offline"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:238
+msgid ""
+"Quick capture to the inbox from the app icon, with aediles --capture or with "
+"a global shortcut"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:239
+msgid ""
+"Optionally keep running in the background when the window is closed and "
+"start with the session, to get notifications"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:240
+msgid "The window no longer gets a little narrower every time it is closed"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:246
+msgid "Fixes."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:248
+msgid ""
+"The app is shown in the language of the system when installed from "
+"the .flatpak package"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:249
+msgid ""
+"A card with a very long title no longer makes its dialog wider than the "
+"window, and long list names wrap"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:255
+msgid "Image covers."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:257
+msgid ""
+"Choose an attached image as the card cover, above the title or as the "
+"background of the whole card"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:258
+msgid ""
+"The first image attached to a card without a cover becomes its cover, as in "
+"Trello"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:259
+msgid "Covers are shown on the board, also offline once downloaded"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:265
+msgid "Dependencies, statistics and a table view."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:267
+msgid ""
+"Mark a card as blocked by others, also from another board, without cycles "
+"and also offline"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:268
+msgid ""
+"Board statistics: cards per list, label and person, how long they stay in "
+"each list and weekly progress"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:269
+msgid ""
+"See a board or a whole workspace as a table, and move, label, assign, "
+"complete or archive many cards at once"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:270
+msgid "Notices from the card dialog are no longer hidden behind it"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:276
+msgid "Card numbers, search filters, buttons and presence."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:278
+msgid ""
+"Every card has a short number on its board, and #42 in descriptions and "
+"comments links to it"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:279
+msgid ""
+"Search with filters such as label:, member:, due:today or is:overdue, also "
+"offline"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:280
+msgid "Saved searches in the sidebar"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:281
+msgid "Automation buttons on cards and in the board menu"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:282
+msgid "See who else is viewing a board and who is editing a card"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:283
+msgid "A gallery of illustrations for board backgrounds"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:289
+msgid "Deleted boards trash, export and quicker attachments."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:291
+msgid "Deleted boards can be restored for 90 days"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:292
+msgid "Export a board as JSON or CSV"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:293
+msgid "Turn a checklist item into a card, also offline"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:294
+msgid ""
+"Drop files on a card or a list to attach them, and paste images with Ctrl+V"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:295
+msgid "Sessions of AI assistants connected through MCP are shown as such"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:296
+msgid ""
+"A notice when the app is too old for the server, whose version is shown in "
+"About"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:297
+msgid ""
+"The sign-up button is hidden when the server does not accept new accounts"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:303
+msgid "Board backgrounds of your own."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:305
+msgid "Any color as a board background, besides the palette"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:306
+msgid "Your own image as a board background"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:307
+msgid ""
+"An option to tint the whole window with the background of the open board"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:308
+msgid ""
+"Trello exports are uploaded compressed, so large boards can be imported even "
+"when the server limits the size of uploads"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:309
+msgid ""
+"Clear messages when the server certificate cannot be verified or the server "
+"rejects a file for being too large"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:315
+msgid "First version of Aediles for GNOME."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:317
+msgid ""
+"Sign in through your browser to any Aediles server, with the session kept in "
+"the system keyring"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:318
+msgid "Workspaces, starred boards and a personal inbox in the sidebar"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:319
+msgid ""
+"Boards with lists and cards: create, rename, archive, drag and drop or move "
+"them with the keyboard"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:320
+msgid ""
+"Card details with labels, dates, checklists, members, attachments, comments "
+"and reactions"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:321
+msgid ""
+"A planner with an agenda and a month view of every card with a date, across "
+"all your boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:322
+msgid ""
+"Custom fields, card and board templates, and mirror cards that show the same "
+"card on several boards"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:323
+msgid ""
+"Import Trello boards with their lists, cards, labels, fields, checklists and "
+"comments"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:324
+msgid ""
+"See a board’s automations with their log, and turn them on, off or delete "
+"them"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:325
+msgid ""
+"A local copy of your boards to keep working offline, with pending changes "
+"sent when the connection comes back"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:326
+msgid ""
+"Changes made by others appear at once, and notifications reach the desktop"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:7
+msgid "General"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:10 src/widgets/board_view.rs:209
+#: src/widgets/inbox_view.rs:41 src/widgets/planner_view.rs:145
+#: src/widgets/search_dialog.rs:53 src/widgets/search_dialog.rs:66
+#: src/widgets/search_dialog.rs:85
+msgid "Search"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:16
+msgid "Search, or Filter the Open Board"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:22 src/search_provider.rs:222
+#: src/widgets/card_dialog.rs:813 src/widgets/dialogs.rs:182
+#: src/widgets/inbox_view.rs:38 src/widgets/planner_view.rs:406
+#: src/widgets/search_dialog.rs:107 src/widgets/sidebar.rs:504
+#: src/window.rs:976 src/window.rs:1004
+msgid "Inbox"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:28 src/widgets/dialogs.rs:1577
+msgid "New Board"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:34
+msgid "Synchronize Now"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:40
+msgid "Toggle Sidebar"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:46
+msgid "Preferences"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:52
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:58
+msgid "Quit"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:66 src/search_provider.rs:212
+#: src/widgets/board_view.rs:215 src/widgets/dependencies.rs:238
+#: src/widgets/dialogs.rs:192 src/widgets/dialogs.rs:1707
+#: src/widgets/list_actions.rs:90 src/widgets/search_dialog.rs:95
+#: src/widgets/table_view.rs:175 src/widgets/table_view.rs:800
+msgid "Board"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:69
+msgid "Add a Card to the First List"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:75
+msgid "Open the Focused Card"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:81
+msgid "Move the Focused Card to Another List"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:87
+msgid "Move the Focused Card Up or Down"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:93 src/widgets/card_dialog.rs:163
+msgid "Card Menu"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:101
+msgid "Descriptions and Comments"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:104 src/widgets/markdown_editor.rs:33
+msgid "Bold"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:110 src/widgets/markdown_editor.rs:34
+msgid "Italic"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:116 src/widgets/markdown_editor.rs:35
+msgid "Underline"
+msgstr ""
+
+#: data/resources/ui/shortcuts-dialog.ui:122 src/widgets/markdown_editor.rs:44
+msgid "Link"
+msgstr ""
+
+#: src/application.rs:93 src/background.rs:180
+msgid "Add a card to the inbox"
+msgstr ""
+
+#: src/application.rs:101
+msgid "Start in the background, without a window"
+msgstr ""
+
+#: src/application.rs:293
+msgid ""
+"Organize your tasks in boards, lists and cards, together with your team, "
+"also without a connection."
+msgstr ""
+
+#: src/application.rs:308
+#, rust-format
+msgid "Connected to {server}, version {version}."
+msgstr ""
+
+#: src/application.rs:311
+#, rust-format
+msgid "Connected to {server}."
+msgstr ""
+
+#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
+#: src/application.rs:329
+msgid "translator-credits"
+msgstr ""
+
+#: src/application.rs:335
+msgid "Third-Party Libraries"
+msgstr ""
+
+#: src/application.rs:341 src/widgets/licenses_dialog.rs:173
+msgid ""
+"Aediles uses these free software libraries. Thanks to the people who make "
+"them."
+msgstr ""
+
+#: src/application.rs:344
+msgid "See the libraries and their licenses"
+msgstr ""
+
+#: src/application.rs:348 src/widgets/licenses_dialog.rs:182
+msgid "System Libraries"
+msgstr ""
+
+#: src/background.rs:30
+msgid "Receive notifications and changes with the window closed"
+msgstr ""
+
+#: src/background.rs:48
+msgid ""
+"The system does not allow Aediles to run in the background. You can change "
+"it in Settings › Apps."
+msgstr ""
+
+#: src/background.rs:67
+msgid ""
+"The system does not allow Aediles to start on login. You can change it in "
+"Settings › Apps."
+msgstr ""
+
+#: src/background.rs:70
+msgid "This system does not let applications start on login"
+msgstr ""
+
+#: src/background.rs:76
+msgid "Could not set Aediles to start on login"
+msgstr ""
+
+#: src/background.rs:197
+msgid "The system could not register the global shortcut"
+msgstr ""
+
+#. Translators: short date without year, see `man strftime`. For example "%e %b".
+#: src/i18n.rs:30
+msgid "%b %e"
+msgstr ""
+
+#. Translators: short date with year, see `man strftime`. For example "%e %b %Y".
+#: src/i18n.rs:33
+msgid "%b %e, %Y"
+msgstr ""
+
+#. / Hora local («17:30»).
+
+#. Translators: time of day, see `man strftime`. For example "%H:%M" or "%l:%M %p".
+#: src/i18n.rs:40
+msgid "%H:%M"
+msgstr ""
+
+#. Translators: a date followed by a time, for example "Dec 5, 17:30".
+#: src/i18n.rs:50
+#, rust-format
+msgid "{date}, {time}"
+msgstr ""
+
+#: src/i18n.rs:62
+msgid "Just now"
+msgstr ""
+
+#: src/i18n.rs:65
+#, rust-format
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/i18n.rs:68
+#, rust-format
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/i18n.rs:70
+#, rust-format
+msgid "Yesterday at {time}"
+msgstr ""
+
+#: src/i18n.rs:104
+msgctxt "label color"
+msgid "Green"
+msgstr ""
+
+#: src/i18n.rs:105
+msgctxt "label color"
+msgid "Yellow"
+msgstr ""
+
+#: src/i18n.rs:106
+msgctxt "label color"
+msgid "Orange"
+msgstr ""
+
+#: src/i18n.rs:107
+msgctxt "label color"
+msgid "Red"
+msgstr ""
+
+#: src/i18n.rs:108
+msgctxt "label color"
+msgid "Purple"
+msgstr ""
+
+#: src/i18n.rs:109
+msgctxt "label color"
+msgid "Blue"
+msgstr ""
+
+#: src/i18n.rs:110
+msgctxt "label color"
+msgid "Sky"
+msgstr ""
+
+#: src/i18n.rs:111
+msgctxt "label color"
+msgid "Lime"
+msgstr ""
+
+#: src/i18n.rs:112
+msgctxt "label color"
+msgid "Pink"
+msgstr ""
+
+#: src/i18n.rs:113
+msgctxt "label color"
+msgid "Gray"
+msgstr ""
+
+#: src/i18n.rs:121
+msgctxt "board background"
+msgid "Blue"
+msgstr ""
+
+#: src/i18n.rs:122
+msgctxt "board background"
+msgid "Teal"
+msgstr ""
+
+#: src/i18n.rs:123
+msgctxt "board background"
+msgid "Green"
+msgstr ""
+
+#: src/i18n.rs:124
+msgctxt "board background"
+msgid "Amber"
+msgstr ""
+
+#: src/i18n.rs:125
+msgctxt "board background"
+msgid "Orange"
+msgstr ""
+
+#: src/i18n.rs:126
+msgctxt "board background"
+msgid "Red"
+msgstr ""
+
+#: src/i18n.rs:127
+msgctxt "board background"
+msgid "Purple"
+msgstr ""
+
+#: src/i18n.rs:128
+msgctxt "board background"
+msgid "Slate"
+msgstr ""
+
+#: src/i18n.rs:129
+msgctxt "board background"
+msgid "Dawn"
+msgstr ""
+
+#: src/i18n.rs:130
+msgctxt "board background"
+msgid "Ocean"
+msgstr ""
+
+#: src/i18n.rs:131
+msgctxt "board background"
+msgid "Forest"
+msgstr ""
+
+#: src/i18n.rs:132
+msgctxt "board background"
+msgid "Dusk"
+msgstr ""
+
+#: src/i18n.rs:133
+msgctxt "board background"
+msgid "Aurora"
+msgstr ""
+
+#: src/i18n.rs:134
+msgctxt "board background"
+msgid "Ember"
+msgstr ""
+
+#: src/i18n.rs:151
+#, rust-format
+msgid "{actor} mentioned you in “{card}”"
+msgstr ""
+
+#: src/i18n.rs:152
+#, rust-format
+msgid "{actor} commented on “{card}”"
+msgstr ""
+
+#: src/i18n.rs:153
+#, rust-format
+msgid "{actor} assigned you “{card}”"
+msgstr ""
+
+#: src/i18n.rs:154
+#, rust-format
+msgid "“{card}” is due soon"
+msgstr ""
+
+#: src/i18n.rs:155
+#, rust-format
+msgid "Reminder: “{card}”"
+msgstr ""
+
+#: src/i18n.rs:156
+#, rust-format
+msgid "{actor} replied to your comment on “{card}”"
+msgstr ""
+
+#: src/i18n.rs:157
+#, rust-format
+msgid "{actor} invites you to the board “{target}”"
+msgstr ""
+
+#: src/i18n.rs:158
+#, rust-format
+msgid "{actor} invites you to the workspace “{target}”"
+msgstr ""
+
+#: src/i18n.rs:159
+#, rust-format
+msgid "{actor} added you to “{board}”"
+msgstr ""
+
+#: src/i18n.rs:160
+msgid "New activity"
+msgstr ""
+
+#: src/i18n.rs:168
+#, rust-format
+msgid "created this card in {list}"
+msgstr ""
+
+#: src/i18n.rs:170
+#, rust-format
+msgid "moved this card from {from_list} to {to_list}"
+msgstr ""
+
+#: src/i18n.rs:173
+#, rust-format
+msgid "renamed it to “{to}”"
+msgstr ""
+
+#: src/i18n.rs:174
+msgid "completed this card"
+msgstr ""
+
+#: src/i18n.rs:175
+msgid "marked this card as pending"
+msgstr ""
+
+#: src/i18n.rs:176
+msgid "archived this card"
+msgstr ""
+
+#: src/i18n.rs:177
+msgid "restored this card"
+msgstr ""
+
+#: src/i18n.rs:178
+msgid "changed the due date"
+msgstr ""
+
+#: src/i18n.rs:179
+msgid "removed the due date"
+msgstr ""
+
+#: src/i18n.rs:180
+#, rust-format
+msgid "added {member}"
+msgstr ""
+
+#: src/i18n.rs:181
+#, rust-format
+msgid "removed {member}"
+msgstr ""
+
+#: src/i18n.rs:182
+#, rust-format
+msgid "attached {name}"
+msgstr ""
+
+#: src/i18n.rs:184
+msgid ""
+"edited the description at the same time as someone else; the previous "
+"version was kept"
+msgstr ""
+
+#: src/i18n.rs:186
+msgid "completed it and it moved to its next date"
+msgstr ""
+
+#: src/i18n.rs:189
+#, rust-format
+msgid "marked it as blocked by #{number}"
+msgstr ""
+
+#: src/i18n.rs:190
+msgid "marked it as blocked by another card"
+msgstr ""
+
+#: src/i18n.rs:193
+#, rust-format
+msgid "marked it as no longer blocked by #{number}"
+msgstr ""
+
+#: src/i18n.rs:194
+msgid "marked it as no longer blocked by another card"
+msgstr ""
+
+#: src/i18n.rs:196
+#, rust-format
+msgid "completed “{item}”"
+msgstr ""
+
+#: src/i18n.rs:197
+#, rust-format
+msgid "unchecked “{item}”"
+msgstr ""
+
+#: src/i18n.rs:198
+msgid "made a change"
+msgstr ""
+
+#: src/release_notes.rs:42
+#, rust-format
+msgid "Version {}"
+msgstr ""
+
+#. Translators: date format of the release history, see `man strftime`. For example "%e de %B de %Y".
+#: src/release_notes.rs:62
+msgid "%e %B %Y"
+msgstr ""
+
+#: src/widgets/attach.rs:31
+#, rust-format
+msgid "“{name}” could not be read"
+msgstr ""
+
+#: src/widgets/attach.rs:64
+#, rust-format
+msgid "Uploading “{name}”…"
+msgstr ""
+
+#: src/widgets/attach.rs:76 src/widgets/dialogs.rs:1682
+msgid "Attaching needs a connection"
+msgstr ""
+
+#: src/widgets/attach.rs:99 src/widgets/attach.rs:178
+msgid "The image could not be pasted"
+msgstr ""
+
+#: src/widgets/attach.rs:106 src/widgets/attach.rs:185
+#, rust-format
+msgid "Pasted image {date}"
+msgstr ""
+
+#: src/widgets/attach.rs:132
+msgid "The card was created without the files: attaching needs a connection"
+msgstr ""
+
+#: src/widgets/automations.rs:41
+#, rust-format
+msgid "Done on {n} card"
+msgid_plural "Done on {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/automations.rs:47
+msgid "Buttons need a connection"
+msgstr ""
+
+#: src/widgets/automations.rs:59 src/widgets/automations.rs:126
+msgid "Automations"
+msgstr ""
+
+#: src/widgets/automations.rs:66
+msgid "Rules that do tasks on their own on this board."
+msgstr ""
+
+#: src/widgets/automations.rs:72
+msgid "No Automations"
+msgstr ""
+
+#: src/widgets/automations.rs:74
+msgid ""
+"For example: when a card arrives in “Done”, complete it and archive it. "
+"Rules are created on the web."
+msgstr ""
+
+#: src/widgets/automations.rs:79
+msgid "Automations Couldn't Be Loaded"
+msgstr ""
+
+#: src/widgets/automations.rs:80 src/widgets/automations.rs:279
+#: src/widgets/automations.rs:312 src/widgets/automations.rs:351
+msgid "Automations need a connection."
+msgstr ""
+
+#: src/widgets/automations.rs:83
+msgid "_Retry"
+msgstr ""
+
+#: src/widgets/automations.rs:102
+msgid "Create and Edit on the Web"
+msgstr ""
+
+#: src/widgets/automations.rs:115
+msgid "_Open on the Web"
+msgstr ""
+
+#: src/widgets/automations.rs:156
+#, rust-format
+msgid "{items} and {last}"
+msgstr ""
+
+#: src/widgets/automations.rs:164
+#, rust-format
+msgid "{trigger}: {actions}."
+msgstr ""
+
+#: src/widgets/automations.rs:167
+#, rust-format
+msgid "{trigger}, if {conditions}: {actions}."
+msgstr ""
+
+#: src/widgets/automations.rs:179
+msgid "Done"
+msgstr ""
+
+#: src/widgets/automations.rs:180
+msgid "Failed"
+msgstr ""
+
+#: src/widgets/automations.rs:181
+msgid "Held back"
+msgstr ""
+
+#: src/widgets/automations.rs:182
+msgid "Running"
+msgstr ""
+
+#: src/widgets/automations.rs:232
+msgid "Only board admins can turn rules on or off and delete them."
+msgstr ""
+
+#: src/widgets/automations.rs:237
+msgid "It hasn't run yet"
+msgstr ""
+
+#: src/widgets/automations.rs:239
+msgid "Off"
+msgstr ""
+
+#: src/widgets/automations.rs:252
+msgid "Turn On or Off"
+msgstr ""
+
+#: src/widgets/automations.rs:255
+#, rust-format
+msgid "Turn on “{name}”"
+msgstr ""
+
+#: src/widgets/automations.rs:290
+msgid "Delete Rule"
+msgstr ""
+
+#: src/widgets/automations.rs:300
+msgid "Delete Rule?"
+msgstr ""
+
+#: src/widgets/automations.rs:301
+#, rust-format
+msgid "“{name}” will stop running and its log will be deleted."
+msgstr ""
+
+#: src/widgets/automations.rs:302 src/widgets/card_dialog.rs:1285
+#: src/widgets/card_dialog.rs:1380 src/widgets/dialogs.rs:1266
+#: src/widgets/sidebar.rs:410
+msgid "_Delete"
+msgstr ""
+
+#: src/widgets/automations.rs:309
+msgid "Rule deleted"
+msgstr ""
+
+#: src/widgets/automations.rs:334
+msgid "Last Runs"
+msgstr ""
+
+#: src/widgets/automations.rs:344
+msgid "It Hasn't Run Yet"
+msgstr ""
+
+#: src/widgets/automations.rs:350
+msgid "The Log Couldn't Be Loaded"
+msgstr ""
+
+#: src/widgets/automations.rs:369
+msgid "Card no longer on the board"
+msgstr ""
+
+#: src/widgets/board_view.rs:204
+msgid "Board Menu"
+msgstr ""
+
+#: src/widgets/board_view.rs:215
+msgid "Show as Columns"
+msgstr ""
+
+#: src/widgets/board_view.rs:218
+msgid "Table"
+msgstr ""
+
+#: src/widgets/board_view.rs:218
+msgid "Show as Table"
+msgstr ""
+
+#: src/widgets/board_view.rs:227 src/widgets/board_view.rs:807
+msgid "Filter Cards"
+msgstr ""
+
+#: src/widgets/board_view.rs:250
+msgid "Loading Board…"
+msgstr ""
+
+#: src/widgets/board_view.rs:257 src/widgets/dialogs.rs:1879
+#: src/widgets/dialogs.rs:2049
+msgid "Not Available Offline"
+msgstr ""
+
+#: src/widgets/board_view.rs:258
+msgid ""
+"This board will be available once it has been downloaded with a connection."
+msgstr ""
+
+#: src/widgets/board_view.rs:266
+msgid "Board Not Available"
+msgstr ""
+
+#: src/widgets/board_view.rs:267
+msgid "It has been deleted or you no longer have access to it."
+msgstr ""
+
+#: src/widgets/board_view.rs:268
+msgid "Go to the Inbox"
+msgstr ""
+
+#: src/widgets/board_view.rs:274 src/widgets/table_view.rs:248
+msgid "Filter, for example label:urgent due:week"
+msgstr ""
+
+#: src/widgets/board_view.rs:277
+msgid "Filter cards"
+msgstr ""
+
+#: src/widgets/board_view.rs:279
+msgid "_Mine"
+msgstr ""
+
+#: src/widgets/board_view.rs:281
+msgid "Cards assigned to me"
+msgstr ""
+
+#: src/widgets/board_view.rs:284
+msgid "_Overdue"
+msgstr ""
+
+#: src/widgets/board_view.rs:286
+msgid "Cards past their due date"
+msgstr ""
+
+#. Su menú se rellena con las etiquetas: sin un nombre propio, el lector las leería todas
+#: src/widgets/board_view.rs:289 src/widgets/board_view.rs:294
+#: src/widgets/card_dialog.rs:780 src/widgets/table_view.rs:278
+#: src/widgets/table_view.rs:373
+msgid "_Labels"
+msgstr ""
+
+#: src/widgets/board_view.rs:291
+msgid "Cards with a label"
+msgstr ""
+
+#: src/widgets/board_view.rs:314
+msgid "This board is a template"
+msgstr ""
+
+#: src/widgets/board_view.rs:315
+msgid "_Create Board"
+msgstr ""
+
+#: src/widgets/board_view.rs:328
+msgid "Add a List"
+msgstr ""
+
+#: src/widgets/board_view.rs:328 src/widgets/board_view.rs:1132
+msgid "List name"
+msgstr ""
+
+#: src/widgets/board_view.rs:480 src/widgets/dialogs.rs:762
+#: src/widgets/dialogs.rs:799 src/widgets/dialogs.rs:1320
+#: src/widgets/sidebar.rs:347
+msgid "Changing the options needs a connection."
+msgstr ""
+
+#: src/widgets/board_view.rs:519
+msgid "Board _Settings…"
+msgstr ""
+
+#: src/widgets/board_view.rs:521
+msgid "_Members"
+msgstr ""
+
+#: src/widgets/board_view.rs:522
+msgid "Custom _Fields…"
+msgstr ""
+
+#: src/widgets/board_view.rs:524
+msgid "A_utomations…"
+msgstr ""
+
+#: src/widgets/board_view.rs:526
+msgid "_Archived Items"
+msgstr ""
+
+#: src/widgets/board_view.rs:528
+msgid "_Deleted Cards"
+msgstr ""
+
+#: src/widgets/board_view.rs:530
+msgid "S_tatistics"
+msgstr ""
+
+#: src/widgets/board_view.rs:540
+msgid "Buttons"
+msgstr ""
+
+#: src/widgets/board_view.rs:544 src/widgets/sidebar.rs:389
+msgid "_New Board From Template…"
+msgstr ""
+
+#: src/widgets/board_view.rs:546 src/widgets/sidebar.rs:393
+msgid "_Stop Using as Template"
+msgstr ""
+
+#: src/widgets/board_view.rs:549
+msgid "_Copy Board…"
+msgstr ""
+
+#: src/widgets/board_view.rs:553
+msgid "_Export…"
+msgstr ""
+
+#: src/widgets/board_view.rs:557 src/widgets/card_dialog.rs:758
+#: src/widgets/card_dialog.rs:1546 src/widgets/moderation.rs:273
+msgid "_Report…"
+msgstr ""
+
+#: src/widgets/board_view.rs:561
+msgid "_Delete Board…"
+msgstr ""
+
+#: src/widgets/board_view.rs:579
+#, rust-format
+msgid "Template · {workspace}"
+msgstr ""
+
+#: src/widgets/board_view.rs:587
+msgid "Unstar Board"
+msgstr ""
+
+#: src/widgets/board_view.rs:587
+msgid "Star Board"
+msgstr ""
+
+#: src/widgets/board_view.rs:637
+#, rust-format
+msgid "Also viewing: {names}"
+msgid_plural "Also viewing: {names}"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ---- Filtro del tablero ------------------------------------------------------------------
+#. / Términos de los accesos rápidos, en el idioma de la interfaz (la búsqueda entiende los dos).
+
+#: src/widgets/board_view.rs:668
+msgctxt "search key"
+msgid "member"
+msgstr ""
+
+#: src/widgets/board_view.rs:668
+msgctxt "search value"
+msgid "me"
+msgstr ""
+
+#: src/widgets/board_view.rs:672
+msgctxt "search key"
+msgid "due"
+msgstr ""
+
+#: src/widgets/board_view.rs:672
+msgctxt "search value"
+msgid "overdue"
+msgstr ""
+
+#: src/widgets/board_view.rs:676
+msgctxt "search key"
+msgid "label"
+msgstr ""
+
+#: src/widgets/board_view.rs:749
+msgid "This board has no labels"
+msgstr ""
+
+#: src/widgets/board_view.rs:805
+msgid "Filter Cards (active)"
+msgstr ""
+
+#: src/widgets/board_view.rs:1065
+#, rust-format
+msgid "Expand “{list}”"
+msgstr ""
+
+#: src/widgets/board_view.rs:1067
+#, rust-format
+msgid "Expand “{list}”, {count}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1145
+msgid "List Menu"
+msgstr ""
+
+#: src/widgets/board_view.rs:1155
+#, rust-format
+msgid "Cards in {list}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1166
+msgid "Add a Card"
+msgstr ""
+
+#: src/widgets/board_view.rs:1166 src/widgets/card_dialog.rs:181
+msgid "Card title"
+msgstr ""
+
+#: src/widgets/board_view.rs:1281
+msgid "List archived"
+msgstr ""
+
+#: src/widgets/board_view.rs:1319
+msgid "Card added. The filter hides it."
+msgstr ""
+
+#: src/widgets/board_view.rs:1692
+msgid "Files"
+msgstr ""
+
+#: src/widgets/board_view.rs:1829
+#, rust-format
+msgid "{shown} of {total}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1831
+#, rust-format
+msgid "{shown} of {total} card shown"
+msgid_plural "{shown} of {total} cards shown"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/board_view.rs:1836 src/widgets/import_dialog.rs:97
+#: src/widgets/planner_view.rs:577 src/widgets/table_view.rs:423
+#, rust-format
+msgid "{n} card"
+msgid_plural "{n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/board_view.rs:1843
+#, rust-format
+msgid "over the limit of {limit}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1843
+#, rust-format
+msgid "limit {limit}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1857 src/widgets/stats_dialog.rs:244
+#, rust-format
+msgid "{total} {unit}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1862
+#, rust-format
+msgid "{field}: {total}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1864
+#, rust-format
+msgid "Total of {field}: {total}"
+msgstr ""
+
+#: src/widgets/board_view.rs:1873
+msgid "_Add a Card"
+msgstr ""
+
+#: src/widgets/board_view.rs:1881 src/widgets/table_view.rs:280
+#: src/widgets/table_view.rs:375
+msgid "_Due Date"
+msgstr ""
+
+#: src/widgets/board_view.rs:1882
+msgid "_Name"
+msgstr ""
+
+#: src/widgets/board_view.rs:1883
+msgid "_Newest First"
+msgstr ""
+
+#: src/widgets/board_view.rs:1884
+msgid "_Oldest First"
+msgstr ""
+
+#: src/widgets/board_view.rs:1890
+msgid "_Sort Cards By"
+msgstr ""
+
+#: src/widgets/board_view.rs:1892
+msgid "_Move All Cards…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1893
+msgid "Archive All _Cards…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1898
+msgid "Co_py List…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1899
+msgid "Change Card _Limit…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1899
+msgid "Set Card _Limit…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1904
+msgid "Move List _Left"
+msgstr ""
+
+#: src/widgets/board_view.rs:1907
+msgid "Move List _Right"
+msgstr ""
+
+#: src/widgets/board_view.rs:1914
+msgid "_Expand List"
+msgstr ""
+
+#: src/widgets/board_view.rs:1914
+msgid "C_ollapse List"
+msgstr ""
+
+#: src/widgets/board_view.rs:1920
+msgid "A_rchive List"
+msgstr ""
+
+#: src/widgets/board_view.rs:1929
+msgid "_Open"
+msgstr ""
+
+#: src/widgets/board_view.rs:1930 src/widgets/card_dialog.rs:735
+#: src/widgets/table_view.rs:277
+msgid "_Move…"
+msgstr ""
+
+#: src/widgets/board_view.rs:1933 src/widgets/inbox_view.rs:196
+#: src/widgets/table_view.rs:504
+msgid "Mark as _Pending"
+msgstr ""
+
+#: src/widgets/board_view.rs:1933 src/widgets/inbox_view.rs:196
+msgid "Mark as _Complete"
+msgstr ""
+
+#: src/widgets/board_view.rs:1935 src/widgets/card_dialog.rs:762
+#: src/widgets/inbox_view.rs:199 src/widgets/table_view.rs:282
+msgid "_Archive"
+msgstr ""
+
+#: src/widgets/board_view.rs:1961
+msgid "Card archived"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:47 src/widgets/dialogs.rs:186
+msgid "Title"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:51 src/widgets/capture_dialog.rs:53
+#: src/widgets/card_dialog.rs:224 src/widgets/card_dialog.rs:267
+#: src/widgets/dialogs.rs:693
+msgid "Description"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:53
+msgid "Optional"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:68
+msgid "Without a connection: it will be sent when the connection is back"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:82 src/widgets/login_page.rs:103
+msgid "_Cancel"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:84
+msgid "_Add"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:97
+msgid "Add to Inbox"
+msgstr ""
+
+#: src/widgets/capture_dialog.rs:137
+msgid "Added to the inbox"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:53
+msgid "Card Not Available"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:54
+msgid ""
+"The original card was deleted, is archived, or you don't have access to its "
+"board."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:56
+msgid "Close"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:60
+msgid "Remove Mirror"
+msgstr ""
+
+#. Con solo un icono, el lector tomaría como nombre todo el texto de su menú
+#: src/widgets/card_dialog.rs:169 src/widgets/card_dialog.rs:173
+#: src/widgets/card_popovers.rs:347
+msgid "Remind Me"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:177 src/widgets/card_dialog.rs:178
+#: src/widgets/card_dialog.rs:960 src/widgets/card_tile.rs:107
+#: src/widgets/card_tile.rs:109 src/widgets/dependencies.rs:352
+#: src/widgets/planner_view.rs:484 src/widgets/table_view.rs:225
+#: src/widgets/table_view.rs:228
+msgid "Completed"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:203
+msgid "This card is a template"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:204
+msgid "_Create Card"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:208 src/widgets/card_dialog.rs:920
+msgid "_Remove Mirror"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:217
+msgid "Add a more detailed description…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:227 src/widgets/card_dialog.rs:233
+msgid "Insert _Image"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:228
+msgid "Insert an image attached to this card (or paste one with Ctrl+V)"
+msgstr ""
+
+#. / Diálogo con barra de cabecera, botón de cancelar y una acción principal.
+
+#: src/widgets/card_dialog.rs:235 src/widgets/dialogs.rs:30
+#: src/widgets/dialogs.rs:135 src/widgets/dialogs.rs:1265
+#: src/widgets/preview_dialog.rs:341
+msgid "Cancel"
+msgstr ""
+
+#. «Guardar» va con la fecha elegida; «Quitar», fuera, solo si ya hay un recordatorio
+#: src/widgets/card_dialog.rs:236 src/widgets/card_dialog.rs:1958
+#: src/widgets/card_popovers.rs:154 src/widgets/card_popovers.rs:254
+#: src/widgets/card_popovers.rs:419 src/widgets/custom_fields.rs:246
+#: src/widgets/custom_fields.rs:582 src/widgets/dialogs.rs:768
+#: src/widgets/dialogs.rs:846 src/widgets/search_dialog.rs:197
+msgid "Save"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:243
+msgid ""
+"You can also write Markdown directly: **bold**, *italics*, lists and links."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:256
+msgid "Edit Description"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:261 src/widgets/history_dialog.rs:46
+msgid "Description History"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:274
+msgid "Attachments"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:276
+msgid "_File…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:277
+msgid "_Link…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:280 src/widgets/dialogs.rs:1660
+msgid "Attach"
+msgstr ""
+
+#. Comentarios
+#: src/widgets/card_dialog.rs:287 src/widgets/card_dialog.rs:302
+msgid "Comments"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:289
+msgid "Write a comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:290
+msgid "Write a comment…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:295
+msgid "Comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:298
+msgid "Comment (Ctrl+Enter)"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:308
+msgid "Cancel Reply"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:325
+msgid "Activity"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:517
+#, rust-format
+msgid "Card #{number} is not on this board"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:571
+#, rust-format
+msgid "{name} is editing the title"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:573
+#, rust-format
+msgid "{name} is editing the description"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:612 src/widgets/login_page.rs:168
+msgid "Link copied"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:618
+msgid "Number copied"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:638
+msgid "Mirror removed"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:694
+#, rust-format
+msgid "Due date moved to {date}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:734
+msgid "_Watch"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:736
+msgid "_Copy…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:738
+msgid "M_irror…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:741
+msgid "_Stop Being a Template"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:741
+msgid "Make _Template"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:747
+msgid "Copy _Link"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:750
+msgid "Copy _Number"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:766 src/widgets/card_dialog.rs:1826
+msgid "_Delete…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:781
+msgid "_Dates"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:784
+msgid "_Checklist"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:787 src/widgets/table_view.rs:279
+#: src/widgets/table_view.rs:374
+msgid "M_embers"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:788
+msgid "Co_ver"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:825
+#, rust-format
+msgid "Card number {number}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:917
+#, rust-format
+msgid "Opened from a mirror card in “{board}”"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:947 src/widgets/card_popovers.rs:71
+#: src/widgets/dialogs.rs:208 src/widgets/table_view.rs:189
+msgid "Labels"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:954 src/widgets/card_popovers.rs:492
+#: src/widgets/dialogs.rs:208 src/widgets/dialogs.rs:902
+#: src/widgets/import_dialog.rs:358 src/widgets/table_view.rs:204
+msgid "Members"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:961 src/widgets/card_tile.rs:169
+msgid "Overdue"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:962 src/widgets/card_tile.rs:170
+msgid "Due soon"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:973
+msgid "_Tomorrow"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:974
+msgid "Next _Monday"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:975
+msgid "One _Week Later"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:977
+msgid "Snooze"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:979
+msgid "Move the due date, keeping its time"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:985 src/widgets/card_popovers.rs:223
+msgid "Due Date"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1002 src/widgets/card_popovers.rs:421
+msgid "Remove Reminder"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1009
+msgid "My Reminder"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1101
+msgid "This card has no images yet. Paste one with Ctrl+V or attach it first."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1251
+#, rust-format
+msgid "{done} of {total} done"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1284 src/widgets/sidebar.rs:407
+msgid "_Rename…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1289
+msgid "Checklist Menu"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1302
+msgid "Rename Checklist"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1303 src/widgets/sidebar.rs:254
+msgid "Rename"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1322
+msgid "Add an item"
+msgstr ""
+
+#. Sin título visible: el lector anuncia «Elemento de la checklist» y lee su texto
+#: src/widgets/card_dialog.rs:1350
+msgid "Checklist item"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1354
+#, rust-format
+msgid "Done: {item}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1379
+msgid "_Convert to Card…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1384
+msgid "Item Menu"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1427 src/widgets/preview_dialog.rs:165
+msgid "Attachments are shown with a connection."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1432
+msgid "No attachments"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1466 src/widgets/card_popovers.rs:559
+msgid "Cover"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1487
+msgid "Open Link"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1487 src/widgets/preview_dialog.rs:126
+#: src/widgets/preview_dialog.rs:342
+msgid "Save As…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1505 src/widgets/card_popovers.rs:621
+msgid "Remove Cover"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1505
+msgid "Use as Cover"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1531
+msgid "Delete Attachment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1550
+msgid "Attachment Menu"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1602
+msgid "Attach a File"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1713 src/widgets/card_dialog.rs:1777
+msgid "Deleted user"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1714
+#, rust-format
+msgid "Replying to {author}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1741
+msgid "Loading comments…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1746
+msgid "No comments yet"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1796 src/widgets/card_dialog.rs:1797
+msgid "Pinned comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1803
+#, rust-format
+msgid "{time} (edited)"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1817
+msgid "_Unpin"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1819
+msgid "_Pin to Top"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1825
+msgid "_Edit…"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1834
+msgid "Comment Menu"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1861
+#, rust-format
+msgid "{emoji} reaction, {count}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1876
+#, rust-format
+msgid "React with {emoji}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1895
+msgid "Add Reaction"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1902
+msgid "Reply"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1904
+msgid "Reply to this comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1920 src/widgets/card_dialog.rs:1922
+#, rust-format
+msgid "Pinned comment by {author}, {time}: {text}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1921
+#, rust-format
+msgid "Reply by {author}, {time}: {text}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1923
+#, rust-format
+msgid "Comment by {author}, {time}: {text}"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1943
+msgid "Comment pinned to the top"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1943
+msgid "Comment unpinned"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1957
+msgid "Edit Comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1972
+msgid "Delete Comment?"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1973
+msgid "The comment will be deleted permanently."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:1974 src/widgets/card_dialog.rs:2107
+#: src/widgets/card_popovers.rs:157 src/widgets/custom_fields.rs:650
+#: src/widgets/dialogs.rs:1212
+msgid "Delete"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2017
+msgid "Comment from a blocked person"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2022
+msgid "Show"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2023
+msgid "Show this comment"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2055
+msgid "No activity yet"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2063
+#, rust-format
+msgid "Automation “{name}”"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2090
+msgid "The activity is shown with a connection."
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2103
+msgid "Delete Card?"
+msgstr ""
+
+#: src/widgets/card_dialog.rs:2105
+msgid ""
+"The card, its checklists and its comments will be deleted permanently. To "
+"keep it out of the way, archive it instead."
+msgstr ""
+
+#: src/widgets/card_popovers.rs:92 src/widgets/card_popovers.rs:113
+msgid "Edit Label"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:101
+msgid "Create a Label…"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:113
+msgid "New Label"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:117 src/widgets/dialogs.rs:1656
+msgid "Name (optional)"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:121
+msgid "Label name"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:153
+msgid "Back"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:209
+msgid "No reminder"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:210
+msgid "At the due time"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:211
+msgid "5 minutes before"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:212
+msgid "15 minutes before"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:213
+msgid "1 hour before"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:214
+msgid "1 day before"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:215
+msgid "2 days before"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:230 src/widgets/card_popovers.rs:405
+#: src/widgets/custom_fields.rs:224
+msgid "Hour"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:231 src/widgets/card_popovers.rs:406
+#: src/widgets/custom_fields.rs:225
+msgid "Minutes"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:239 src/widgets/card_popovers.rs:414
+#: src/widgets/custom_fields.rs:239
+msgid "Time"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:247 src/widgets/card_popovers.rs:249
+msgid "Reminder"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:253 src/widgets/custom_fields.rs:244
+msgid "Remove"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:349
+msgid "Only you get this reminder. The due date does not change."
+msgstr ""
+
+#: src/widgets/card_popovers.rs:364
+#, rust-format
+msgid "You will be reminded {date}"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:378
+msgid "In an Hour"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:379
+msgid "This Evening"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:380
+msgid "Tomorrow Morning"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:381
+msgid "Next Monday"
+msgstr ""
+
+#. Sin esto, su nombre accesible sería el calendario entero
+#: src/widgets/card_popovers.rs:425 src/widgets/card_popovers.rs:427
+msgid "Choose a Date…"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:522 src/widgets/card_popovers.rs:538
+msgid "Checklist"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:523
+msgid "Checklist title"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:524 src/widgets/dialogs.rs:986
+msgid "Add"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:525
+msgid "Add a Checklist"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:572
+#, rust-format
+msgid "{color} cover"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:589 src/widgets/dialogs.rs:521
+msgid "Images"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:604
+msgid "Normal"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:605
+msgid "Full Size"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:617
+msgid "Image Size"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:643
+msgid "Loading images…"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:655
+msgid "Images can be chosen with a connection."
+msgstr ""
+
+#: src/widgets/card_popovers.rs:661
+msgid "Attach an image to the card to use it as its cover."
+msgstr ""
+
+#: src/widgets/card_popovers.rs:711
+#, rust-format
+msgid "{name}, current cover"
+msgstr ""
+
+#: src/widgets/card_popovers.rs:711
+#, rust-format
+msgid "Use “{name}” as cover"
+msgstr ""
+
+#: src/widgets/card_tile.rs:52
+msgid "Mirror card"
+msgstr ""
+
+#: src/widgets/card_tile.rs:54
+#, rust-format
+msgid "Mirror of “{board}”"
+msgstr ""
+
+#: src/widgets/card_tile.rs:65
+msgid "Card not available"
+msgstr ""
+
+#: src/widgets/card_tile.rs:83 src/widgets/card_tile.rs:85
+msgid "Template"
+msgstr ""
+
+#: src/widgets/card_tile.rs:100
+#, rust-format
+msgid "Labels: {labels}"
+msgstr ""
+
+#: src/widgets/card_tile.rs:168
+msgid "Completed on time"
+msgstr ""
+
+#: src/widgets/card_tile.rs:171
+msgid "Due date"
+msgstr ""
+
+#: src/widgets/card_tile.rs:182 src/widgets/table_view.rs:235
+msgid "Blocked by another card"
+msgstr ""
+
+#: src/widgets/card_tile.rs:189
+msgid "You are watching this card"
+msgstr ""
+
+#: src/widgets/card_tile.rs:195
+#, rust-format
+msgid "You have a reminder: {date}"
+msgstr ""
+
+#: src/widgets/card_tile.rs:199
+msgid "This card has a description"
+msgstr ""
+
+#: src/widgets/card_tile.rs:205 src/widgets/import_dialog.rs:99
+#, rust-format
+msgid "{n} comment"
+msgid_plural "{n} comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/card_tile.rs:210 src/widgets/import_dialog.rs:100
+#, rust-format
+msgid "{n} attachment"
+msgid_plural "{n} attachments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/card_tile.rs:216
+#, rust-format
+msgid "{done} of {total} checklist items done"
+msgstr ""
+
+#: src/widgets/card_tile.rs:235
+#, rust-format
+msgid "Members: {members}"
+msgstr ""
+
+#: src/widgets/card_tile.rs:273 src/widgets/card_tile.rs:289
+msgid "Cover image"
+msgstr ""
+
+#: src/widgets/common.rs:156
+msgid "Retry"
+msgstr ""
+
+#. / Aviso permanente cuando el servidor ya no admite esta versión de la aplicación.
+
+#: src/widgets/common.rs:183
+msgid "This version of Aediles is too old for the server. Update it."
+msgstr ""
+
+#: src/widgets/common.rs:209
+msgid "Offline"
+msgstr ""
+
+#: src/widgets/common.rs:210
+#, rust-format
+msgid "Offline · {n} change pending"
+msgid_plural "Offline · {n} changes pending"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/common.rs:211
+msgid "Cannot verify the server"
+msgstr ""
+
+#: src/widgets/common.rs:214
+#, rust-format
+msgid "Cannot verify the server · {n} change pending"
+msgid_plural "Cannot verify the server · {n} changes pending"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/common.rs:231
+msgid ""
+"The server does not accept files this big. Whoever runs it can raise its "
+"upload limit."
+msgstr ""
+
+#: src/widgets/common.rs:243
+msgid ""
+"The security certificate of the server could not be verified, so the "
+"connection would not be safe. If the server belongs to your organization, "
+"let whoever runs it know."
+msgstr ""
+
+#. / Separador decimal del idioma de la interfaz (lo dan las traducciones).
+
+#: src/widgets/custom_fields.rs:24
+msgctxt "decimal separator"
+msgid "."
+msgstr ""
+
+#: src/widgets/custom_fields.rs:29
+msgid "Number"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:30
+msgid "Date"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:31
+msgid "Checkbox"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:32
+msgid "Dropdown"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:33
+msgid "Text"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:64 src/widgets/custom_fields.rs:326
+#: src/widgets/dialogs.rs:208
+msgid "Custom Fields"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:140
+msgid "None"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:191
+msgid "Enter a number"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:209
+msgid "No date"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:255 src/widgets/custom_fields.rs:263
+#, rust-format
+msgid "Change {field}"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:307
+msgid ""
+"Extra data for the cards of this board, such as a priority or an estimate."
+msgstr ""
+
+#: src/widgets/custom_fields.rs:313
+msgid "No Custom Fields"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:314
+msgid "Add fields to record your own data on every card."
+msgstr ""
+
+#: src/widgets/custom_fields.rs:320
+msgid "Add Field"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:349
+msgid "Move Up"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:350
+msgid "Move Down"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:414 src/widgets/dialogs.rs:691
+#: src/widgets/dialogs.rs:1391 src/widgets/preferences.rs:151
+msgid "Name"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:420
+msgid "Type"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:426
+msgid "The type can't be changed"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:429
+msgid "Show on Card Front"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:439
+msgid "Sum in Lists"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:440
+msgid "Show the total of the cards in each list header and in the statistics"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:444
+msgid "Unit"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:448
+msgid "For example h, € or points"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:449
+msgid "Total"
+msgstr ""
+
+#. Opciones de las listas: nombre y color de cada una
+#. Opciones: son ajustes del tablero (REST, necesitan conexión)
+#: src/widgets/custom_fields.rs:454 src/widgets/dialogs.rs:701
+msgid "Options"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:457
+msgid "Add Option"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:462
+msgid "Removing an option clears it from the cards that have it."
+msgstr ""
+
+#: src/widgets/custom_fields.rs:472
+msgid "Option"
+msgstr ""
+
+#. Solo un color: sin un nombre propio, el lector leería los nombres de todo el menú
+#: src/widgets/custom_fields.rs:478 src/widgets/custom_fields.rs:482
+msgid "Color"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:493
+#, rust-format
+msgid "Color: {color}"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:494 src/widgets/custom_fields.rs:510
+msgid "No color"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:529
+msgid "Remove Option"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:573
+msgid "Delete Field"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:582 src/widgets/dialogs.rs:227
+#: src/widgets/dialogs.rs:228 src/widgets/dialogs.rs:1577
+#: src/widgets/dialogs.rs:1635
+msgid "Create"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:590
+msgid "Edit Field"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:590
+msgid "New Field"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:615
+msgid "Give every option a name"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:648
+msgid "Delete Field?"
+msgstr ""
+
+#: src/widgets/custom_fields.rs:649
+#, rust-format
+msgid "“{field}” and its value on every card will be deleted."
+msgstr ""
+
+#: src/widgets/dependencies.rs:43 src/widgets/dependencies.rs:259
+msgid "Add Blocker"
+msgstr ""
+
+#: src/widgets/dependencies.rs:46
+msgid "Dependencies"
+msgstr ""
+
+#: src/widgets/dependencies.rs:92
+#, rust-format
+msgid "Blocked: waiting for {n} card"
+msgid_plural "Blocked: waiting for {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/dependencies.rs:113
+msgid "Not blocked by other cards"
+msgstr ""
+
+#: src/widgets/dependencies.rs:114
+msgid "Add the cards this one has to wait for"
+msgstr ""
+
+#: src/widgets/dependencies.rs:146
+msgid "A card you don’t have access to"
+msgstr ""
+
+#: src/widgets/dependencies.rs:149
+msgid "Blocks this card"
+msgstr ""
+
+#: src/widgets/dependencies.rs:150
+msgid "Done: no longer blocks this card"
+msgstr ""
+
+#: src/widgets/dependencies.rs:151
+msgid "Waiting for this card"
+msgstr ""
+
+#: src/widgets/dependencies.rs:170
+msgid "Remove Dependency"
+msgstr ""
+
+#: src/widgets/dependencies.rs:200
+msgid "Dependency removed"
+msgstr ""
+
+#. / Buscador de tarjetas para «Añadir bloqueo…».
+
+#: src/widgets/dependencies.rs:211
+msgid "Search cards by title or #number"
+msgstr ""
+
+#: src/widgets/dependencies.rs:214 src/widgets/dialogs.rs:1132
+#: src/widgets/table_view.rs:147
+msgid "Cards"
+msgstr ""
+
+#: src/widgets/dependencies.rs:222
+msgid "Choose the card this one has to wait for. It can be on another board."
+msgstr ""
+
+#: src/widgets/dependencies.rs:274
+msgid "No cards found"
+msgstr ""
+
+#: src/widgets/dependencies.rs:364
+msgid "All Boards"
+msgstr ""
+
+#: src/widgets/dependencies.rs:365 src/widgets/table_view.rs:244
+msgid "This Board"
+msgstr ""
+
+#: src/widgets/dependencies.rs:379
+msgid "That card already depends on this one: it would make a cycle."
+msgstr ""
+
+#: src/widgets/dependencies.rs:381
+#, rust-format
+msgid "A card can be blocked by at most {max} cards."
+msgstr ""
+
+#: src/widgets/dependencies.rs:383
+msgid "Only a card on a board can block another one."
+msgstr ""
+
+#: src/widgets/dependencies.rs:384
+msgid "The card is not available."
+msgstr ""
+
+#: src/widgets/dialogs.rs:195 src/widgets/dialogs.rs:1708
+#: src/widgets/list_actions.rs:91 src/widgets/table_view.rs:182
+#: src/widgets/table_view.rs:801
+msgid "List"
+msgstr ""
+
+#: src/widgets/dialogs.rs:196
+msgid "Position"
+msgstr ""
+
+#: src/widgets/dialogs.rs:208
+msgid "Checklists"
+msgstr ""
+
+#: src/widgets/dialogs.rs:214
+msgid "Keep"
+msgstr ""
+
+#: src/widgets/dialogs.rs:216
+msgid ""
+"On another board, labels are matched by color and name, members are kept "
+"only if they have access, and fields are not copied."
+msgstr ""
+
+#: src/widgets/dialogs.rs:225
+msgid "Move Card"
+msgstr ""
+
+#: src/widgets/dialogs.rs:225 src/widgets/list_actions.rs:97
+#: src/widgets/table_view.rs:809
+msgid "Move"
+msgstr ""
+
+#: src/widgets/dialogs.rs:226
+msgid "Copy Card"
+msgstr ""
+
+#: src/widgets/dialogs.rs:226 src/widgets/list_actions.rs:215
+msgid "Copy"
+msgstr ""
+
+#: src/widgets/dialogs.rs:227
+msgid "New Card"
+msgstr ""
+
+#: src/widgets/dialogs.rs:228
+msgid "Mirror Card"
+msgstr ""
+
+#: src/widgets/dialogs.rs:233
+msgid ""
+"Shows this card in another list or board too. Changes appear in both places."
+msgstr ""
+
+#: src/widgets/dialogs.rs:361
+msgid "Card moved"
+msgstr ""
+
+#: src/widgets/dialogs.rs:365
+msgid "Mirror card created"
+msgstr ""
+
+#: src/widgets/dialogs.rs:370 src/widgets/dialogs.rs:1749
+msgid "Card created"
+msgstr ""
+
+#. / Fondo del tablero: la paleta, un color libre (con `GtkColorDialog`) y, en los ajustes de un
+
+#. / tablero que ya existe, una imagen elegida con el portal de ficheros, que se sube al guardar.
+
+#: src/widgets/dialogs.rs:409
+msgid "Background"
+msgstr ""
+
+#: src/widgets/dialogs.rs:439
+msgid "Selected"
+msgstr ""
+
+#: src/widgets/dialogs.rs:484
+msgid "Board Color"
+msgstr ""
+
+#: src/widgets/dialogs.rs:488 src/widgets/dialogs.rs:500
+msgid "Custom Color"
+msgstr ""
+
+#: src/widgets/dialogs.rs:501
+msgid "Any color, chosen with the color picker"
+msgstr ""
+
+#: src/widgets/dialogs.rs:509
+msgid "JPEG, PNG or WebP, up to 10 MB. Needs a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:511
+msgid "Image"
+msgstr ""
+
+#: src/widgets/dialogs.rs:512
+msgid "Current image"
+msgstr ""
+
+#: src/widgets/dialogs.rs:514
+msgid "Choose…"
+msgstr ""
+
+#: src/widgets/dialogs.rs:528
+msgid "Choose a Background Image"
+msgstr ""
+
+#: src/widgets/dialogs.rs:538 src/widgets/import_dialog.rs:288
+msgid "The file could not be read"
+msgstr ""
+
+#: src/widgets/dialogs.rs:542
+msgid "The image is too big: it can be up to 10 MB"
+msgstr ""
+
+#: src/widgets/dialogs.rs:553
+msgid "Choose an image in JPEG, PNG or WebP"
+msgstr ""
+
+#: src/widgets/dialogs.rs:583
+msgid "Gallery"
+msgstr ""
+
+#: src/widgets/dialogs.rs:584
+msgid "Illustrations included with Aediles"
+msgstr ""
+
+#: src/widgets/dialogs.rs:595
+msgid "Loading the gallery…"
+msgstr ""
+
+#: src/widgets/dialogs.rs:607
+msgid "This server has no gallery"
+msgstr ""
+
+#: src/widgets/dialogs.rs:611
+msgid "The gallery is shown with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:663
+msgid "The whole workspace can see and join it"
+msgstr ""
+
+#: src/widgets/dialogs.rs:664
+msgid "Anyone with an account"
+msgstr ""
+
+#: src/widgets/dialogs.rs:665
+msgid "Only board members"
+msgstr ""
+
+#: src/widgets/dialogs.rs:674
+msgid "Show Covers"
+msgstr ""
+
+#: src/widgets/dialogs.rs:675
+msgid "Cover images on the front of cards. Color covers are always shown."
+msgstr ""
+
+#: src/widgets/dialogs.rs:679
+msgid "Members Can Invite"
+msgstr ""
+
+#: src/widgets/dialogs.rs:680
+msgid "Not only administrators can invite people to the board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:682
+msgid "Observers Can Comment"
+msgstr ""
+
+#: src/widgets/dialogs.rs:682
+msgid "Observers can also comment and react"
+msgstr ""
+
+#: src/widgets/dialogs.rs:711
+msgid "Private"
+msgstr ""
+
+#: src/widgets/dialogs.rs:711 src/widgets/dialogs.rs:1393
+#: src/widgets/import_dialog.rs:200
+msgid "Workspace"
+msgstr ""
+
+#: src/widgets/dialogs.rs:711
+msgid "Public"
+msgstr ""
+
+#: src/widgets/dialogs.rs:713
+msgid "Visibility"
+msgstr ""
+
+#: src/widgets/dialogs.rs:755
+msgid "Use as Template"
+msgstr ""
+
+#: src/widgets/dialogs.rs:756
+msgid ""
+"Offered when creating boards, to start with its lists, labels, fields and "
+"cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:768
+msgid "Board Settings"
+msgstr ""
+
+#: src/widgets/dialogs.rs:832
+msgid "Uploading the image…"
+msgstr ""
+
+#: src/widgets/dialogs.rs:856
+msgid "Changing the background image needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:871
+msgid "Roles are changed from the web application."
+msgstr ""
+
+#: src/widgets/dialogs.rs:889 src/widgets/dialogs.rs:938
+msgid "Adding people needs a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:912 src/widgets/dialogs.rs:1059
+msgid "Administrator"
+msgstr ""
+
+#: src/widgets/dialogs.rs:913 src/widgets/dialogs.rs:1057
+msgid "Observer"
+msgstr ""
+
+#: src/widgets/dialogs.rs:914 src/widgets/dialogs.rs:1057
+msgid "Member"
+msgstr ""
+
+#: src/widgets/dialogs.rs:922
+#, rust-format
+msgid "@{username} · {role}"
+msgstr ""
+
+#: src/widgets/dialogs.rs:976
+msgid "From the Workspace"
+msgstr ""
+
+#: src/widgets/dialogs.rs:977
+msgid "They join the board right away, as members."
+msgstr ""
+
+#: src/widgets/dialogs.rs:988
+#, rust-format
+msgid "Add {name} to the board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1056
+msgid "Email or @username"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1062
+msgid "Role"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1064
+msgid "Invite"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1066
+msgid ""
+"They get an email with a link to join, valid for 7 days, and a notification "
+"if they already use Aediles."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1072
+msgid "Send Invitation"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1104
+#, rust-format
+msgid "Invitation sent to {who}"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1107
+#, rust-format
+msgid "{name} is now on the board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1133
+msgid "Lists"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1140
+msgid "Archived Items"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1158
+msgid "Archived items are shown with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1164
+msgid "No archived cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1167
+msgid "No archived lists"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1176 src/widgets/dialogs.rs:1916
+#: src/widgets/dialogs.rs:2119
+msgid "Restore"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1205
+msgid "Delete Board?"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1208
+#, rust-format
+msgid ""
+"“{board}”, its lists and all its cards will be deleted for everyone. It can "
+"be restored from Deleted Boards for 90 days."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1221
+msgid "Board deleted"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1223
+msgid "Deleting a board needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1243
+#, rust-format
+msgid ""
+"“{workspace}” will be deleted for everyone. This cannot be undone from the "
+"app."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1249
+#, rust-format
+msgid ""
+"“{workspace}” and its board will be deleted for everyone, with all its lists "
+"and cards. This cannot be undone from the app."
+msgid_plural ""
+"“{workspace}” and its {count} boards will be deleted for everyone, with all "
+"their lists and cards. This cannot be undone from the app."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/dialogs.rs:1256
+msgid "Delete Workspace?"
+msgstr ""
+
+#. El título de la fila interpreta marcado
+#: src/widgets/dialogs.rs:1259
+#, rust-format
+msgid "Type “{workspace}” to confirm"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1293
+#, rust-format
+msgid "Workspace “{workspace}” deleted"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1295
+msgid "Deleting a workspace needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1315
+msgid "The board is now a template"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1317
+msgid "The board is no longer a template"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1405
+msgid "Also Copy the Cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1407
+msgid ""
+"Unless you choose another one, the board keeps the background of what it "
+"starts with."
+msgstr ""
+
+#. En blanco
+#: src/widgets/dialogs.rs:1434
+msgid "Start With"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1436
+msgid "Blank Board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1436
+msgid "Only colored labels, to fill in yourself"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1450 src/widgets/sidebar.rs:128
+msgid "Templates"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1451
+msgid "Ready-made boards included with Aediles"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1454
+msgid "Loading the templates…"
+msgstr ""
+
+#. Tus plantillas (y el tablero de partida, al copiar)
+#: src/widgets/dialogs.rs:1458
+msgid "Your Templates"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1464
+msgid "A copy of this board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1474
+#, rust-format
+msgid "{board} (copy)"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1498
+msgid "Templates are available with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1529
+msgid "The templates are shown with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1624
+msgid "Creating a board needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1635
+msgid "New Workspace"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1643
+msgid "Workspace created"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1646
+msgid "Creating a workspace needs a connection"
+msgstr ""
+
+#. / Adjuntar un enlace a una tarjeta.
+
+#: src/widgets/dialogs.rs:1655
+msgid "Address"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1660
+msgid "Attach a Link"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1703
+msgid "There is no board where you can add cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1710
+msgid ""
+"The item becomes a card with its text, due date and assignee, and leaves the "
+"checklist."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1714
+msgid "Convert to Card"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1714
+msgid "Convert"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1765
+msgid "JSON"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1766
+msgid "Everything on the board, to keep it or take it to another server"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1771
+msgid "CSV"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1772
+msgid "One row per card, for a spreadsheet"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1777 src/widgets/import_dialog.rs:320
+msgid "Format"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1778
+msgid ""
+"Archived cards are included. Attached files are not: only their names and "
+"links."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1782
+msgid "Export Board"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1782 src/widgets/dialogs.rs:1797
+msgid "Export"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1792
+msgid "Exporting…"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1802
+msgid "Exporting needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1808
+msgid "Save Export"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1813
+msgid "Board exported"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1818
+msgid "The export could not be saved"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1840 src/widgets/dialogs.rs:1991
+#: src/widgets/moderation.rs:332 src/window.rs:196
+msgid "Loading…"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1844
+msgid "No Deleted Boards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1845
+msgid "Deleted boards can be restored here for 90 days."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1855
+msgid "Deleted Boards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1881
+msgid "Deleted boards are shown with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1900
+#, rust-format
+msgid "Deleted: {when}"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1902 src/widgets/dialogs.rs:2102
+#, rust-format
+msgid "Deleted permanently in {n} day"
+msgid_plural "Deleted permanently in {n} days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/dialogs.rs:1937
+msgid "Board restored"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1951
+msgid "Restoring a board needs a connection"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1976
+msgid ""
+"Deleted cards can be restored for 90 days, with their checklists, comments "
+"and attachments."
+msgstr ""
+
+#: src/widgets/dialogs.rs:1980
+msgid "Show _More"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1995
+msgid "No Deleted Cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:1996
+msgid "Cards deleted from this board can be restored here for 90 days."
+msgstr ""
+
+#: src/widgets/dialogs.rs:2006
+msgid "Deleted Cards"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2051
+msgid "Deleted cards are shown with a connection."
+msgstr ""
+
+#: src/widgets/dialogs.rs:2090
+#, rust-format
+msgid "Deleted by {name} · {when}"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2091
+#, rust-format
+msgctxt "deleted card"
+msgid "Deleted: {when}"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2095
+#, rust-format
+msgid "Returns to “{list}”"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2097
+msgid "Its list is no longer open: it will go to the end of the first list"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2115
+msgid ""
+"Only whoever created or deleted it, or a board administrator, can restore it"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2134
+msgid "Card restored"
+msgstr ""
+
+#: src/widgets/dialogs.rs:2148
+msgid "Restoring a card needs a connection"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:25
+msgid "Versions"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:28
+msgid "Loading History…"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:59
+msgid "The History Could Not Be Loaded"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:61
+msgid "The history needs a connection."
+msgstr ""
+
+#: src/widgets/history_dialog.rs:69
+msgid "No Earlier Versions"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:70
+msgid "Every change to the description will be kept here."
+msgstr ""
+
+#: src/widgets/history_dialog.rs:74 src/widgets/history_dialog.rs:104
+msgid "Earlier text"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:82
+msgid "Latest"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:108
+#, rust-format
+msgid "{author}, {time}"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:117
+msgid "This is the current description."
+msgstr ""
+
+#: src/widgets/history_dialog.rs:120
+msgid ""
+"Compared with the current description: lines that this version adds are "
+"marked with +, and lines it removes with −."
+msgstr ""
+
+#: src/widgets/history_dialog.rs:155
+msgid "(empty description)"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:160
+msgid "_Restore This Version"
+msgstr ""
+
+#: src/widgets/history_dialog.rs:179
+msgid "Description restored"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:46 src/widgets/import_dialog.rs:249
+#: src/widgets/import_dialog.rs:486
+msgid "Import a Board"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:96
+#, rust-format
+msgid "{n} list"
+msgid_plural "{n} lists"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:98
+#, rust-format
+msgid "{n} checklist"
+msgid_plural "{n} checklists"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:101
+#, rust-format
+msgid "{n} label"
+msgid_plural "{n} labels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:102
+#, rust-format
+msgid "{n} custom field"
+msgid_plural "{n} custom fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:103
+#, rust-format
+msgid "{n} dependency"
+msgid_plural "{n} dependencies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:114
+msgid "Aediles export"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:115
+msgid "CSV spreadsheet"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:116
+msgid "Trello export"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:162
+msgid "Supported Files"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:163
+msgid "Before importing you can review the file and decide who is who."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:168
+msgid "Trello"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:169
+msgid ""
+"In Trello, open the board, go to Menu → Print, export and share and choose "
+"“Export as JSON”."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:175
+msgid ""
+"A board exported from Aediles, on this server or another one, with Export… "
+"in the board menu."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:180
+msgid "CSV Spreadsheet"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:182
+msgid ""
+"One row per card. The first row names the columns: Title (required), List, "
+"Description, Labels, Members, Start, Due and Completed. Any other column "
+"becomes a custom field."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:205
+msgid "_Choose File…"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:230
+msgid "Bring a Board"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:232
+msgid ""
+"Create a new board from a Trello or Aediles export, or from a spreadsheet "
+"saved as CSV."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:255
+msgid "Board exports and spreadsheets"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:257
+msgid "Trello or Aediles export (JSON)"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:259
+msgid "Spreadsheet (CSV)"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:276
+msgid "Choose the File to Import"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:292
+msgid "The file is too big"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:309 src/widgets/import_dialog.rs:458
+msgid "Importing needs a connection"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:319
+msgid "Board Name"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:324
+#, rust-format
+msgid "The file contains {counts}."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:355
+msgid "Nobody"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:361
+msgid ""
+"Choose who each person named in the spreadsheet is in this workspace. Anyone "
+"without a match isn't added to the board."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:364
+msgid ""
+"Choose who each member of the exported board is in this workspace. Anyone "
+"without a match isn't added to the board."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:367
+msgid ""
+"Choose who each Trello member is in this workspace. Anyone without a match "
+"isn't added to the board."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:395
+msgid "Include Archived Items"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:397
+#, rust-format
+msgid "{n} archived card"
+msgid_plural "{n} archived cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/import_dialog.rs:403
+msgid "Include Comments"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:404
+msgid "Signed by you, with the original author in the text"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:412
+msgid "Links are imported; attached files aren't included in the export."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:414
+msgid "Attachments are imported as links; files uploaded to Trello stay there."
+msgstr ""
+
+#: src/widgets/import_dialog.rs:426
+msgid "_Import"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:430
+msgid "Review"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:468
+msgid "Importing the Board…"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:470
+msgid "Importing"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:497
+msgid "Board Imported"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:514
+msgid "_Open Board"
+msgstr ""
+
+#: src/widgets/import_dialog.rs:543
+msgid "The Board Couldn't Be Imported"
+msgstr ""
+
+#: src/widgets/inbox_view.rs:46
+msgid "Capture a task"
+msgstr ""
+
+#: src/widgets/inbox_view.rs:49
+msgid ""
+"Your inbox is private. Write down whatever comes to mind and move it to a "
+"board later."
+msgstr ""
+
+#: src/widgets/inbox_view.rs:56
+msgid "Inbox cards"
+msgstr ""
+
+#: src/widgets/inbox_view.rs:59
+msgid "Inbox Zero"
+msgstr ""
+
+#: src/widgets/inbox_view.rs:60
+msgid "Nothing pending here"
+msgstr ""
+
+#: src/widgets/inbox_view.rs:194
+msgid "_Move to a Board…"
+msgstr ""
+
+#. / Nombre de una licencia para mostrarlo (la de SQLite no es una licencia: es dominio público).
+
+#: src/widgets/licenses_dialog.rs:29
+msgid "Public domain"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:41
+msgid ""
+"Aediles is installed with these libraries as separate .dll files, which you "
+"can replace with your own builds. Their licenses are in the share\\licenses "
+"folder of the installation, and their source code is at each link."
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:45
+msgid ""
+"Aediles uses these libraries without including them: they come with the "
+"GNOME runtime or with the system, which also has their licenses. Their "
+"source code is at each link."
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:116
+msgid "Version"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:117 src/widgets/licenses_dialog.rs:140
+msgid "License"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:118 src/widgets/licenses_dialog.rs:141
+msgid "Source Code"
+msgstr ""
+
+#. Lo compilado dentro que no es de Rust
+#: src/widgets/licenses_dialog.rs:196
+msgid "Built Into Aediles"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:219
+#, rust-format
+msgid "{n} library"
+msgid_plural "{n} libraries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/licenses_dialog.rs:241
+msgid "No Libraries Found"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:242 src/widgets/search_dialog.rs:133
+msgid "Try a different search"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:248
+msgid "Search by name or license"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:249
+msgid "Search libraries"
+msgstr ""
+
+#: src/widgets/licenses_dialog.rs:273
+msgid "Third-Party Licenses"
+msgstr ""
+
+#: src/widgets/list_actions.rs:59
+msgid "The list is already in that order"
+msgstr ""
+
+#: src/widgets/list_actions.rs:70
+msgid "List sorted"
+msgstr ""
+
+#: src/widgets/list_actions.rs:93 src/widgets/table_view.rs:803
+msgid "Cards moved to another board lose their labels and custom field values."
+msgstr ""
+
+#: src/widgets/list_actions.rs:142 src/widgets/table_view.rs:808
+#, rust-format
+msgid "Move {n} Card"
+msgid_plural "Move {n} Cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/list_actions.rs:157 src/widgets/table_view.rs:864
+#, rust-format
+msgid "{n} card moved"
+msgid_plural "{n} cards moved"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/list_actions.rs:185
+msgid "Archive All Cards?"
+msgstr ""
+
+#: src/widgets/list_actions.rs:188
+#, rust-format
+msgid ""
+"The {n} card in “{list}” will be archived. Archived cards can be restored "
+"from Archived Items."
+msgid_plural ""
+"The {n} cards in “{list}” will be archived. Archived cards can be restored "
+"from Archived Items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/list_actions.rs:194
+msgid "Archive All"
+msgstr ""
+
+#: src/widgets/list_actions.rs:198 src/widgets/table_view.rs:632
+#, rust-format
+msgid "{n} card archived"
+msgid_plural "{n} cards archived"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/list_actions.rs:213
+#, rust-format
+msgid "{list} (copy)"
+msgstr ""
+
+#: src/widgets/list_actions.rs:215
+msgid "Copy List"
+msgstr ""
+
+#: src/widgets/list_actions.rs:232
+msgid "List copied"
+msgstr ""
+
+#: src/widgets/list_actions.rs:243
+msgid "Maximum Cards"
+msgstr ""
+
+#: src/widgets/list_actions.rs:250
+msgid ""
+"The list header warns when the list has more cards than this. Cards can "
+"still be added and moved."
+msgstr ""
+
+#: src/widgets/list_actions.rs:257
+msgid "_Remove Limit"
+msgstr ""
+
+#: src/widgets/list_actions.rs:264
+msgid "Card Limit"
+msgstr ""
+
+#: src/widgets/list_actions.rs:264
+msgid "Set"
+msgstr ""
+
+#: src/widgets/login_page.rs:22
+#, rust-format
+msgid "Aediles on {host}"
+msgstr ""
+
+#: src/widgets/login_page.rs:46 src/widgets/terms_page.rs:46 src/window.rs:949
+msgid "_Keyboard Shortcuts"
+msgstr ""
+
+#: src/widgets/login_page.rs:47 src/widgets/terms_page.rs:47 src/window.rs:950
+msgid "_About Aediles"
+msgstr ""
+
+#: src/widgets/login_page.rs:53 src/widgets/terms_page.rs:53 src/window.rs:966
+msgid "Main Menu"
+msgstr ""
+
+#: src/widgets/login_page.rs:59
+msgid "Server Address"
+msgstr ""
+
+#: src/widgets/login_page.rs:66
+msgid ""
+"The address of the Aediles server of your organization, for example "
+"aediles.example.org."
+msgstr ""
+
+#: src/widgets/login_page.rs:73
+msgid "_Sign In"
+msgstr ""
+
+#: src/widgets/login_page.rs:79
+msgid "_Create an Account"
+msgstr ""
+
+#: src/widgets/login_page.rs:94
+msgid "Welcome to Aediles"
+msgstr ""
+
+#: src/widgets/login_page.rs:95
+msgid ""
+"Organize your tasks in boards, lists and cards, together with your team."
+msgstr ""
+
+#: src/widgets/login_page.rs:102
+msgid "_Copy Link"
+msgstr ""
+
+#: src/widgets/login_page.rs:108
+msgid "Continue in Your Browser"
+msgstr ""
+
+#: src/widgets/login_page.rs:110
+msgid ""
+"Sign in on the page that has just opened. If it did not open, copy the link "
+"and paste it in your browser."
+msgstr ""
+
+#: src/widgets/login_page.rs:239
+msgid "Enter a valid address. Only encrypted (https) addresses are accepted."
+msgstr ""
+
+#: src/widgets/login_page.rs:279
+msgid "Could not connect to the server. Check the address and your connection."
+msgstr ""
+
+#: src/widgets/login_page.rs:281
+msgid "This address does not belong to an Aediles server."
+msgstr ""
+
+#: src/widgets/login_page.rs:286
+msgid ""
+"This server does not accept new accounts. Ask whoever runs it to create one "
+"for you."
+msgstr ""
+
+#: src/widgets/login_page.rs:289
+msgid "This server does not accept the desktop application."
+msgstr ""
+
+#: src/widgets/login_page.rs:315
+msgid "You Are Signed In"
+msgstr ""
+
+#: src/widgets/login_page.rs:315
+msgid "You can close this page and return to Aediles."
+msgstr ""
+
+#: src/widgets/login_page.rs:325
+msgid "The sign-in was cancelled."
+msgstr ""
+
+#: src/widgets/login_page.rs:326
+msgid "The sign-in took too long. Try again."
+msgstr ""
+
+#: src/widgets/login_page.rs:334
+#, rust-format
+msgid "The sign-in failed: {error}"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:36
+msgid "Strikethrough"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:39
+msgid "Bulleted List"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:40
+msgid "Numbered List"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:41
+msgid "Task List"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:42
+msgid "Quote"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:44
+msgid "Code"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:283
+msgid "Text Formatting"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:286
+msgid "Heading _1"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:287
+msgid "Heading _2"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:288
+msgid "Heading _3"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:289
+msgid "_Normal Text"
+msgstr ""
+
+#: src/widgets/markdown_editor.rs:295
+msgid "Heading"
+msgstr ""
+
+#: src/widgets/moderation.rs:40
+msgid "Spam or scam"
+msgstr ""
+
+#: src/widgets/moderation.rs:41
+msgid "Harassment or threats"
+msgstr ""
+
+#: src/widgets/moderation.rs:42
+msgid "Hate or discrimination"
+msgstr ""
+
+#: src/widgets/moderation.rs:43
+msgid "Sexual content"
+msgstr ""
+
+#: src/widgets/moderation.rs:44
+msgid "Violence or self-harm"
+msgstr ""
+
+#: src/widgets/moderation.rs:45
+msgid "Illegal activity"
+msgstr ""
+
+#: src/widgets/moderation.rs:46
+msgid "Something else"
+msgstr ""
+
+#: src/widgets/moderation.rs:53
+msgid "Reporting needs a connection."
+msgstr ""
+
+#: src/widgets/moderation.rs:54
+msgid "It no longer exists, or you can no longer see it."
+msgstr ""
+
+#: src/widgets/moderation.rs:55
+msgid "You have sent many reports in a short time. Try again later."
+msgstr ""
+
+#: src/widgets/moderation.rs:56
+msgid "The report could not be sent. Try again later."
+msgstr ""
+
+#: src/widgets/moderation.rs:62
+msgid "Blocking and unblocking need a connection."
+msgstr ""
+
+#: src/widgets/moderation.rs:98
+#, rust-format
+msgid "Report {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:99
+msgid "Report Comment"
+msgstr ""
+
+#: src/widgets/moderation.rs:100
+msgid "Report Attachment"
+msgstr ""
+
+#: src/widgets/moderation.rs:101
+msgid "Report Board"
+msgstr ""
+
+#: src/widgets/moderation.rs:102
+msgid "Report Card"
+msgstr ""
+
+#. Motivo: uno solo, y ninguno elegido de antemano
+#: src/widgets/moderation.rs:106
+msgid "What’s Wrong?"
+msgstr ""
+
+#: src/widgets/moderation.rs:123
+msgid "Tell Us More (Optional)"
+msgstr ""
+
+#: src/widgets/moderation.rs:129
+#, rust-format
+msgid "Also Block {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:130
+msgid "You won’t get their notifications and their comments will be hidden"
+msgstr ""
+
+#: src/widgets/moderation.rs:138
+msgid ""
+"The report goes to the server administrator, with a copy of what you "
+"reported. The other person won’t know who it was."
+msgstr ""
+
+#: src/widgets/moderation.rs:155
+msgid "Report"
+msgstr ""
+
+#: src/widgets/moderation.rs:191
+msgid "Report sent. Thanks for letting us know."
+msgstr ""
+
+#: src/widgets/moderation.rs:216
+#, rust-format
+msgid "You have blocked {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:216
+#, rust-format
+msgid "You have unblocked {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:233
+#, rust-format
+msgid "Block {name}?"
+msgstr ""
+
+#: src/widgets/moderation.rs:235
+msgid ""
+"You won’t get notifications about what they do, they won’t be able to invite "
+"you or add you to boards, and their comments will be hidden from you. They "
+"aren’t told, and you can undo it in Preferences."
+msgstr ""
+
+#: src/widgets/moderation.rs:237
+msgid "Block"
+msgstr ""
+
+#: src/widgets/moderation.rs:275
+#, rust-format
+msgid "_Unblock {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:275
+#, rust-format
+msgid "_Block {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:294
+#, rust-format
+msgid "Options for {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:328
+msgid "Blocked People"
+msgstr ""
+
+#: src/widgets/moderation.rs:329
+msgid ""
+"You don’t get their notifications, they can’t invite you and their comments "
+"are hidden"
+msgstr ""
+
+#: src/widgets/moderation.rs:338
+msgid "Blocked people are shown with a connection."
+msgstr ""
+
+#: src/widgets/moderation.rs:370 src/widgets/moderation.rs:415
+msgid "You haven’t blocked anyone."
+msgstr ""
+
+#: src/widgets/moderation.rs:380
+msgid "Unblock"
+msgstr ""
+
+#: src/widgets/moderation.rs:382
+#, rust-format
+msgid "Unblock {name}"
+msgstr ""
+
+#: src/widgets/moderation.rs:424
+msgid "Terms of Use"
+msgstr ""
+
+#: src/widgets/moderation.rs:424 src/widgets/terms_page.rs:73
+msgid "Privacy Policy"
+msgstr ""
+
+#: src/widgets/notifications.rs:36
+msgid "No Notifications"
+msgstr ""
+
+#: src/widgets/notifications.rs:38
+msgid "Mark All as Read"
+msgstr ""
+
+#: src/widgets/notifications.rs:42 src/widgets/notifications.rs:103
+#: src/widgets/preferences.rs:279
+msgid "Notifications"
+msgstr ""
+
+#: src/widgets/notifications.rs:106
+#, rust-format
+msgid "Notifications, {n} unread"
+msgid_plural "Notifications, {n} unread"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/notifications.rs:122 src/window.rs:867
+msgid "Invitation accepted"
+msgstr ""
+
+#: src/widgets/notifications.rs:123 src/window.rs:868
+msgid "Invitation declined"
+msgstr ""
+
+#: src/widgets/notifications.rs:124
+msgid "Invitation withdrawn"
+msgstr ""
+
+#: src/widgets/notifications.rs:125
+msgid "Invitation expired"
+msgstr ""
+
+#: src/widgets/notifications.rs:145
+msgid "Unread"
+msgstr ""
+
+#: src/widgets/notifications.rs:176 src/window.rs:822
+msgid "Decline"
+msgstr ""
+
+#: src/widgets/notifications.rs:176 src/window.rs:817
+msgid "Accept"
+msgstr ""
+
+#: src/widgets/planner_view.rs:106
+msgid "Today"
+msgstr ""
+
+#: src/widgets/planner_view.rs:108
+msgid "Tomorrow"
+msgstr ""
+
+#. Translators: day heading in the planner, see `man strftime`. For example "%A, %e %B".
+#: src/widgets/planner_view.rs:111
+msgid "%A, %B %e"
+msgstr ""
+
+#. Translators: full date for screen readers, see `man strftime`. For example "%A, %e %B %Y".
+#: src/widgets/planner_view.rs:117
+msgid "%A, %B %e, %Y"
+msgstr ""
+
+#: src/widgets/planner_view.rs:127
+msgid "_Agenda"
+msgstr ""
+
+#: src/widgets/planner_view.rs:128
+msgid "_Month"
+msgstr ""
+
+#: src/widgets/planner_view.rs:133
+msgid "Only _My Cards"
+msgstr ""
+
+#: src/widgets/planner_view.rs:134
+msgid "Show _Completed"
+msgstr ""
+
+#: src/widgets/planner_view.rs:139
+msgid "Planner Options"
+msgstr ""
+
+#: src/widgets/planner_view.rs:160
+msgid "Previous"
+msgstr ""
+
+#: src/widgets/planner_view.rs:166
+msgid "Next"
+msgstr ""
+
+#: src/widgets/planner_view.rs:171
+msgid "_Today"
+msgstr ""
+
+#: src/widgets/planner_view.rs:206
+msgid "Nothing Scheduled"
+msgstr ""
+
+#: src/widgets/planner_view.rs:207
+msgid "Give your cards a due date to see them here."
+msgstr ""
+
+#: src/widgets/planner_view.rs:426
+#, rust-format
+msgid "{start} – {end}"
+msgstr ""
+
+#: src/widgets/planner_view.rs:441
+msgctxt "planner section"
+msgid "Overdue"
+msgstr ""
+
+#: src/widgets/planner_view.rs:495
+msgid "Starts"
+msgstr ""
+
+#. Translators: month heading in the planner, see `man strftime`. For example "%B de %Y".
+#: src/widgets/planner_view.rs:523
+msgid "%B %Y"
+msgstr ""
+
+#: src/widgets/planner_view.rs:566
+#, rust-format
+msgid "Show the agenda for {day}"
+msgstr ""
+
+#: src/widgets/planner_view.rs:607
+#, rust-format
+msgid "{n} more"
+msgid_plural "{n} more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/preferences.rs:38
+msgid "In the Background"
+msgstr ""
+
+#: src/widgets/preferences.rs:39
+msgid ""
+"With the window closed, Aediles can keep receiving notifications and changes"
+msgstr ""
+
+#: src/widgets/preferences.rs:42
+msgid "Run in Background After Closing the Window"
+msgstr ""
+
+#: src/widgets/preferences.rs:43
+msgid "Notifications keep arriving and changes keep syncing"
+msgstr ""
+
+#: src/widgets/preferences.rs:62
+msgid "Start on Login"
+msgstr ""
+
+#: src/widgets/preferences.rs:63
+msgid "Starts in the background, without a window"
+msgstr ""
+
+#: src/widgets/preferences.rs:83
+msgid "Global Shortcut to Add to Inbox"
+msgstr ""
+
+#: src/widgets/preferences.rs:85
+#, rust-format
+msgid "Opens “Add to Inbox” from any app with {keys}"
+msgstr ""
+
+#: src/widgets/preferences.rs:86
+msgid ""
+"Opens “Add to Inbox” from any app, with the keys you choose in the system"
+msgstr ""
+
+#: src/widgets/preferences.rs:106
+msgid ""
+"This system does not offer global shortcuts. Use “New Card in the Inbox” in "
+"the menu of the Aediles icon, or add a custom shortcut in Settings › "
+"Keyboard that runs “aediles --capture”."
+msgstr ""
+
+#: src/widgets/preferences.rs:134
+msgid "Changing the profile needs a connection"
+msgstr ""
+
+#: src/widgets/preferences.rs:141
+msgid "Account"
+msgstr ""
+
+#: src/widgets/preferences.rs:149
+msgid "Profile"
+msgstr ""
+
+#: src/widgets/preferences.rs:152
+msgid "Username"
+msgstr ""
+
+#: src/widgets/preferences.rs:153
+msgid "About You"
+msgstr ""
+
+#: src/widgets/preferences.rs:165 src/widgets/preferences.rs:290
+msgid "Email"
+msgstr ""
+
+#: src/widgets/preferences.rs:170
+msgid "Password and Security"
+msgstr ""
+
+#: src/widgets/preferences.rs:171
+msgid "Change your password or two-factor authentication on the web"
+msgstr ""
+
+#: src/widgets/preferences.rs:185
+msgid "Delete Account"
+msgstr ""
+
+#: src/widgets/preferences.rs:186
+msgid "Delete your account and its data on the web"
+msgstr ""
+
+#: src/widgets/preferences.rs:208 src/widgets/terms_page.rs:97
+#: src/window.rs:210
+msgid "_Sign Out"
+msgstr ""
+
+#: src/widgets/preferences.rs:216
+msgid "Sign Out?"
+msgstr ""
+
+#: src/widgets/preferences.rs:218
+msgid ""
+"The local copy of your boards will be deleted from this computer, including "
+"changes not sent yet."
+msgstr ""
+
+#: src/widgets/preferences.rs:220 src/widgets/preferences.rs:359
+msgid "Sign Out"
+msgstr ""
+
+#: src/widgets/preferences.rs:236
+msgid "Appearance"
+msgstr ""
+
+#: src/widgets/preferences.rs:241
+msgid "Style"
+msgstr ""
+
+#: src/widgets/preferences.rs:242
+msgid "Follow System"
+msgstr ""
+
+#: src/widgets/preferences.rs:242
+msgid "Light"
+msgstr ""
+
+#: src/widgets/preferences.rs:242
+msgid "Dark"
+msgstr ""
+
+#: src/widgets/preferences.rs:257
+msgid "Label Names"
+msgstr ""
+
+#: src/widgets/preferences.rs:258
+msgid "Always show the name of labels, not only their color"
+msgstr ""
+
+#. Solo de este equipo (GSettings), no de la cuenta
+#: src/widgets/preferences.rs:267 src/widgets/preferences.rs:280
+msgid "On This Computer"
+msgstr ""
+
+#: src/widgets/preferences.rs:269
+msgid "Tint the Window With the Board Background"
+msgstr ""
+
+#: src/widgets/preferences.rs:270
+msgid ""
+"While a board is open, its color or image also fills the title bar and the "
+"sidebar"
+msgstr ""
+
+#: src/widgets/preferences.rs:282
+msgid "Desktop Notifications"
+msgstr ""
+
+#: src/widgets/preferences.rs:283
+msgid "Mentions, comments, assignments and due dates"
+msgstr ""
+
+#: src/widgets/preferences.rs:292
+msgid "Email Notifications"
+msgstr ""
+
+#: src/widgets/preferences.rs:293
+msgid "Never"
+msgstr ""
+
+#: src/widgets/preferences.rs:293
+msgid "Periodically"
+msgstr ""
+
+#: src/widgets/preferences.rs:293
+msgid "Instantly"
+msgstr ""
+
+#: src/widgets/preferences.rs:311
+msgid "Sessions"
+msgstr ""
+
+#: src/widgets/preferences.rs:313
+msgid "Open Sessions"
+msgstr ""
+
+#: src/widgets/preferences.rs:314
+msgid "Devices where your account is signed in"
+msgstr ""
+
+#: src/widgets/preferences.rs:330
+msgid "Sessions are shown with a connection."
+msgstr ""
+
+#: src/widgets/preferences.rs:336
+msgid "Desktop"
+msgstr ""
+
+#: src/widgets/preferences.rs:337
+msgid "Android"
+msgstr ""
+
+#: src/widgets/preferences.rs:338
+msgid "Web"
+msgstr ""
+
+#: src/widgets/preferences.rs:339
+msgid "Assistant (MCP)"
+msgstr ""
+
+#: src/widgets/preferences.rs:344
+msgid "This device"
+msgstr ""
+
+#: src/widgets/preferences.rs:346
+#, rust-format
+msgid "Last used {when}"
+msgstr ""
+
+#: src/widgets/preferences.rs:353
+msgid "Unknown device"
+msgstr ""
+
+#: src/widgets/preferences.rs:374
+msgid "Session closed"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:124
+msgid "Open in Another App"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:129
+msgid "Actual Size"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:166 src/widgets/preview_dialog.rs:372
+#: src/widgets/preview_dialog.rs:399
+msgid "The attachment could not be downloaded"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:180
+msgid "This file cannot be previewed"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:181
+msgid "You can save it or open it in another app."
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:256
+#, rust-format
+msgid "Page {number} of {total}"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:271
+#, rust-format
+msgid ""
+"Only the first {count} pages are shown. Open the file in another app to see "
+"the rest."
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:327
+#, rust-format
+msgid "“{name}” Can Run Programs"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:329
+msgid ""
+"For your safety, Aediles does not open this type of file. You can save it, "
+"and open it yourself only if you trust whoever attached it."
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:334
+#, rust-format
+msgid "Open “{name}” in Another App?"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:336
+msgid ""
+"Aediles cannot preview this type of file. It will be downloaded and opened "
+"in its default app. Open it only if you trust whoever attached it."
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:344
+msgid "Open"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:369
+msgid "Downloading the attachment…"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:379 src/widgets/preview_dialog.rs:409
+msgid "The attachment could not be saved"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:387
+msgid "No app could open the attachment"
+msgstr ""
+
+#: src/widgets/preview_dialog.rs:407
+msgid "Attachment saved"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:21
+msgid ""
+"Find boards and cards by their title or description, and filter them with "
+"label:, member:me, list:, board:, due:today, due:week, due:overdue, "
+"is:completed, is:archived or #42."
+msgstr ""
+
+#: src/widgets/search_dialog.rs:37 src/widgets/search_dialog.rs:41
+msgid "Search boards and cards"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:45
+msgid "Save This Search"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:95
+msgid "Board Template"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:132
+msgid "No Results Found"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:193 src/widgets/search_dialog.rs:225
+#: src/widgets/sidebar.rs:250 src/widgets/sidebar.rs:276
+#: src/widgets/sidebar.rs:290
+msgid "Saving searches needs a connection"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:197
+msgid "Save Search"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:200
+msgid "There can be up to 20 saved searches"
+msgstr ""
+
+#: src/widgets/search_dialog.rs:208
+msgid "Search saved"
+msgstr ""
+
+#: src/widgets/sidebar.rs:88
+msgid "_Open in the Web"
+msgstr ""
+
+#: src/widgets/sidebar.rs:94
+msgid "_Delete Workspace…"
+msgstr ""
+
+#: src/widgets/sidebar.rs:103
+msgid "Workspace Menu"
+msgstr ""
+
+#: src/widgets/sidebar.rs:107
+#, rust-format
+msgid "Menu of “{workspace}”"
+msgstr ""
+
+#: src/widgets/sidebar.rs:135
+msgid "Hide the templates"
+msgstr ""
+
+#: src/widgets/sidebar.rs:135
+msgid "Show the templates"
+msgstr ""
+
+#: src/widgets/sidebar.rs:176
+msgid "Boards"
+msgstr ""
+
+#: src/widgets/sidebar.rs:254
+msgid "Rename Search"
+msgstr ""
+
+#: src/widgets/sidebar.rs:265
+msgid "Search renamed"
+msgstr ""
+
+#: src/widgets/sidebar.rs:286
+msgid "Search deleted"
+msgstr ""
+
+#: src/widgets/sidebar.rs:287
+msgid "Search restored"
+msgstr ""
+
+#: src/widgets/sidebar.rs:387
+msgid "Board template"
+msgstr ""
+
+#: src/widgets/sidebar.rs:507 src/window.rs:1009
+msgid "Planner"
+msgstr ""
+
+#: src/widgets/sidebar.rs:512
+msgid "Saved Searches"
+msgstr ""
+
+#: src/widgets/sidebar.rs:521
+msgid "Starred"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:20 src/widgets/stats_dialog.rs:39
+msgid "Statistics"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:23
+msgid "Loading Statistics…"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:29
+msgid "Statistics Need a Connection"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:30
+msgid "They are calculated by the server. Try again when you are back online."
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:102
+msgctxt "stats total"
+msgid "Open"
+msgid_plural "Open"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:103
+msgctxt "stats total"
+msgid "Completed"
+msgid_plural "Completed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:104
+msgctxt "stats total"
+msgid "Overdue"
+msgid_plural "Overdue"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:105
+msgctxt "stats total"
+msgid "Due this week"
+msgid_plural "Due this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:106
+msgctxt "stats total"
+msgid "No due date"
+msgid_plural "No due date"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:107
+msgctxt "stats total"
+msgid "Blocked"
+msgid_plural "Blocked"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:108
+msgctxt "stats total"
+msgid "Archived"
+msgid_plural "Archived"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:164
+msgid "By List"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:165
+msgid "Open cards, and how many days they have been in the list on average"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:169
+#, rust-format
+msgid "{n} open"
+msgid_plural "{n} open"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:171
+#, rust-format
+msgid "{n} overdue"
+msgid_plural "{n} overdue"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:174 src/widgets/stats_dialog.rs:316
+#, rust-format
+msgid "{n} completed"
+msgid_plural "{n} completed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:177
+#, rust-format
+msgid "{days} days in the list on average"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:186
+msgid "This board has no lists"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:196
+msgid "By Label"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:202
+#, rust-format
+msgid "{n} open card"
+msgid_plural "{n} open cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:221
+msgid "By Person"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:228
+#, rust-format
+msgid "{n} open card assigned"
+msgid_plural "{n} open cards assigned"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/stats_dialog.rs:259
+#, rust-format
+msgid "{field} by List"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:261
+#, rust-format
+msgid "Total of the cards that are not archived: {total}"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:284
+#, rust-format
+msgid "{field} by Person"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:304
+msgid "Last 12 Weeks"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:305
+msgid "Cards created and completed each week"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:312
+#, rust-format
+msgid "Week of {date}"
+msgstr ""
+
+#: src/widgets/stats_dialog.rs:315
+#, rust-format
+msgid "{n} created"
+msgid_plural "{n} created"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:150
+msgid "Card"
+msgstr ""
+
+#: src/widgets/table_view.rs:211
+msgid "Due"
+msgstr ""
+
+#: src/widgets/table_view.rs:232
+msgid "Blocked"
+msgstr ""
+
+#: src/widgets/table_view.rs:245
+msgid "Whole Workspace"
+msgstr ""
+
+#. El texto de ejemplo no es un nombre: el lector anunciaría un campo sin rótulo
+#: src/widgets/table_view.rs:252
+msgid "Filter the cards"
+msgstr ""
+
+#: src/widgets/table_view.rs:267
+msgid "No Cards"
+msgstr ""
+
+#: src/widgets/table_view.rs:268
+msgid "No open card matches the filter."
+msgstr ""
+
+#: src/widgets/table_view.rs:281 src/widgets/table_view.rs:504
+msgid "_Complete"
+msgstr ""
+
+#: src/widgets/table_view.rs:502
+#, rust-format
+msgid "{n} selected"
+msgid_plural "{n} selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:517
+msgid "Select cards from a single board"
+msgstr ""
+
+#: src/widgets/table_view.rs:538
+msgid "Add Label"
+msgstr ""
+
+#: src/widgets/table_view.rs:539
+msgid "Remove Label"
+msgstr ""
+
+#: src/widgets/table_view.rs:556
+msgid "Assign"
+msgstr ""
+
+#: src/widgets/table_view.rs:557
+msgid "Unassign"
+msgstr ""
+
+#: src/widgets/table_view.rs:606
+#, rust-format
+msgid "{n} card completed"
+msgid_plural "{n} cards completed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:615
+#, rust-format
+msgid "{n} card marked as pending"
+msgid_plural "{n} cards marked as pending"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:653
+#, rust-format
+msgid "Label added to {n} card"
+msgid_plural "Label added to {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:662
+#, rust-format
+msgid "Label removed from {n} card"
+msgid_plural "Label removed from {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:688
+#, rust-format
+msgid "Assigned to {n} card"
+msgid_plural "Assigned to {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:697
+#, rust-format
+msgid "Unassigned from {n} card"
+msgid_plural "Unassigned from {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:722
+#, rust-format
+msgid "Due date set on {n} card"
+msgid_plural "Due date set on {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:731
+#, rust-format
+msgid "Due date removed from {n} card"
+msgid_plural "Due date removed from {n} cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/table_view.rs:743
+msgid "_Set"
+msgstr ""
+
+#: src/widgets/table_view.rs:744
+msgid "_Remove"
+msgstr ""
+
+#: src/widgets/terms_page.rs:60
+msgid ""
+"What you write is yours, and only the people you share it with can see it."
+msgstr ""
+
+#: src/widgets/terms_page.rs:64
+msgid "No harassment, hate, sexual content or illegal activity."
+msgstr ""
+
+#: src/widgets/terms_page.rs:68
+msgid ""
+"You can report anything that breaks the rules and block anyone who bothers "
+"you."
+msgstr ""
+
+#: src/widgets/terms_page.rs:72
+msgid "Read the Terms of Use"
+msgstr ""
+
+#: src/widgets/terms_page.rs:86
+msgid "_Accept and Continue"
+msgstr ""
+
+#: src/widgets/terms_page.rs:95
+msgid "Accept and Continue"
+msgstr ""
+
+#: src/widgets/terms_page.rs:114
+msgid "Before You Start"
+msgstr ""
+
+#: src/widgets/terms_page.rs:116
+msgid ""
+"Aediles is a place to work with other people. To keep it that way, these are "
+"the rules:"
+msgstr ""
+
+#: src/widgets/terms_page.rs:206
+msgid "Could not reach the server. Check your connection and try again."
+msgstr ""
+
+#. / Aviso con el botón *Deshacer*.
+
+#: src/window.rs:69
+msgid "_Undo"
+msgstr ""
+
+#: src/window.rs:115
+msgid "The card is not available"
+msgstr ""
+
+#: src/window.rs:203
+msgid "_Try Again"
+msgstr ""
+
+#: src/window.rs:222
+msgid "Could Not Connect"
+msgstr ""
+
+#: src/window.rs:269
+msgid ""
+"The session could not be saved in the keyring; you will have to sign in "
+"again next time"
+msgstr ""
+
+#: src/window.rs:368
+msgid "The board is not available"
+msgstr ""
+
+#: src/window.rs:404
+msgid "Receiving notifications and changes"
+msgstr ""
+
+#: src/window.rs:544
+msgid "Synchronizing…"
+msgstr ""
+
+#: src/window.rs:601
+msgid "The system keyring is not available, so the session cannot be kept."
+msgstr ""
+
+#: src/window.rs:697 src/window.rs:733
+msgid "Your session has ended. Sign in again."
+msgstr ""
+
+#: src/window.rs:711
+msgid ""
+"Aediles needs a connection the first time to download your boards. Check "
+"your connection and try again."
+msgstr ""
+
+#: src/window.rs:725
+msgid "The change could not be saved"
+msgstr ""
+
+#: src/window.rs:728
+msgid ""
+"Someone else edited the description at the same time; the previous version "
+"is in the activity"
+msgstr ""
+
+#: src/window.rs:744
+msgid "You no longer have access to this board"
+msgstr ""
+
+#: src/window.rs:813
+msgid "Complete"
+msgstr ""
+
+#: src/window.rs:814
+msgid "Snooze One Day"
+msgstr ""
+
+#: src/window.rs:828
+msgid "Mark as Read"
+msgstr ""
+
+#: src/window.rs:869
+msgid "Answering an invitation needs a connection."
+msgstr ""
+
+#: src/window.rs:939
+msgid "New _Board…"
+msgstr ""
+
+#: src/window.rs:940
+msgid "_Import Board…"
+msgstr ""
+
+#: src/window.rs:941
+msgid "New _Workspace…"
+msgstr ""
+
+#: src/window.rs:944
+msgid "_Synchronize Now"
+msgstr ""
+
+#: src/window.rs:945
+msgid "_Deleted Boards…"
+msgstr ""
+
+#: src/window.rs:948
+msgid "_Preferences"
+msgstr ""
+
+#: src/window.rs:958
+msgid "New"
+msgstr ""

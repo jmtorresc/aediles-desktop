@@ -1,0 +1,583 @@
+/* Aediles: estilos propios sobre libadwaita (docs/diseno.md).
+ * Colores de la paleta de GNOME, acento del sistema y variables de libadwaita para que todo
+ * funcione en claro, oscuro y alto contraste. Espaciado en múltiplos de 6 px. */
+
+/* ---- Tablero ------------------------------------------------------------------- */
+
+.board {
+  padding: 12px;
+}
+
+.board-column {
+  background-color: var(--window-bg-color);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px 1px alpha(black, 0.07), 0 0 0 1px alpha(black, 0.04);
+}
+
+.board-column .column-header {
+  padding: 6px 6px 0 12px;
+}
+
+.board-column .column-count {
+  font-feature-settings: "tnum";
+}
+
+/* Límite de tarjetas superado: solo un aviso (docs/personalizacion.md#límite-de-tarjetas) */
+.board-column.over-limit .column-header {
+  box-shadow: inset 0 -2px alpha(var(--warning-color), 0.6);
+  padding-bottom: 3px;
+}
+
+.board-column .column-count.warning {
+  font-weight: bold;
+  opacity: 1;
+}
+
+.board-column .column-sums {
+  padding: 0 12px;
+}
+
+/* Lista plegada: franja con el contador y el nombre en vertical */
+.board-column.collapsed {
+  min-width: 44px;
+}
+
+.board-column .column-strip {
+  padding: 12px 0;
+  border-radius: 12px;
+  min-width: 44px;
+}
+
+.board-column.collapsed.drop-target-empty {
+  box-shadow: inset 0 0 0 2px var(--accent-bg-color);
+}
+
+.board-column list.cards {
+  background: none;
+  padding: 0 6px;
+}
+
+.board-column list.cards > row {
+  padding: 3px 0;
+  border-radius: 9px;
+  background: none;
+}
+
+.board-column list.cards > row:focus-visible {
+  outline-offset: -1px;
+}
+
+/* Ranura donde caerá la tarjeta al soltarla */
+.board-column list.cards > row.drop-before {
+  box-shadow: inset 0 3px var(--accent-bg-color);
+}
+
+.board-column list.cards > row.drop-after {
+  box-shadow: inset 0 -3px var(--accent-bg-color);
+}
+
+.board-column.drop-target-empty list.cards {
+  box-shadow: inset 0 0 0 2px var(--accent-bg-color);
+  border-radius: 9px;
+}
+
+.add-column {
+  background-color: alpha(var(--window-bg-color), 0.75);
+  border-radius: 12px;
+}
+
+/* Fondos de tablero: 8 colores y 6 degradados (docs/diseno.md#paletas-comunes) */
+.board-bg-blue { background-color: #1f6fb2; }
+.board-bg-teal { background-color: #1b7f79; }
+.board-bg-green { background-color: #3a7d44; }
+.board-bg-yellow { background-color: #a87c12; }
+.board-bg-orange { background-color: #c8601e; }
+.board-bg-red { background-color: #b23a2b; }
+.board-bg-purple { background-color: #6a4c9c; }
+.board-bg-slate { background-color: #4a5568; }
+.board-bg-gradient-dawn { background-image: linear-gradient(135deg, #f29a6e, #c2411f); }
+.board-bg-gradient-ocean { background-image: linear-gradient(135deg, #1279d0, #0b3d6b); }
+.board-bg-gradient-forest { background-image: linear-gradient(135deg, #3a7d44, #1b4d3e); }
+.board-bg-gradient-dusk { background-image: linear-gradient(135deg, #6a4c9c, #2d1b4e); }
+.board-bg-gradient-aurora { background-image: linear-gradient(135deg, #1b7f79, #6a4c9c); }
+.board-bg-gradient-ember { background-image: linear-gradient(135deg, #d24a26, #7a1f12); }
+
+.background-swatch {
+  min-width: 48px;
+  min-height: 36px;
+  border-radius: 9px;
+  padding: 0;
+}
+
+.background-swatch:checked {
+  box-shadow: inset 0 0 0 3px var(--accent-color), inset 0 0 0 5px var(--window-bg-color);
+}
+
+/* Galería de fondos: miniaturas con la elegida marcada como en la paleta */
+.gallery-item {
+  padding: 0;
+  border-radius: 9px;
+}
+
+.gallery-item .gallery-thumbnail {
+  border-radius: 9px;
+}
+
+.gallery-item:checked {
+  box-shadow: 0 0 0 3px var(--accent-color);
+}
+
+/* Quienes ven el tablero, en la cabecera; y el aviso de quien edita una tarjeta */
+.viewers > * + * {
+  margin-left: -6px;
+}
+
+.viewers avatar {
+  box-shadow: 0 0 0 2px var(--headerbar-bg-color);
+}
+
+.editing-notice {
+  font-size: 0.9em;
+}
+
+/* ---- Tarjetas ------------------------------------------------------------------ */
+
+.card-tile {
+  padding: 9px 12px;
+}
+
+.card-tile.completed .card-title {
+  opacity: 0.55;
+}
+
+.card-cover {
+  min-height: 6px;
+  /* Lo que se come el margen negativo: así su anchura mínima no es negativa */
+  min-width: 24px;
+  border-radius: 6px 6px 0 0;
+  margin: -9px -12px 6px -12px;
+}
+
+/* Portada con imagen (docs/personalizacion.md#portadas-con-imagen): encima del título, a lo
+   ancho de la tarjeta; un hueco del color del texto atenuado mientras se descarga */
+.card-cover-frame {
+  min-width: 24px;
+  border-radius: 6px 6px 0 0;
+  margin: -9px -12px 0 -12px;
+}
+
+.card-cover-image {
+  background-color: alpha(currentColor, 0.08);
+}
+
+/* A tamaño completo: la imagen es el fondo de toda la tarjeta y el contenido va encima, con
+   un velo oscuro de abajo arriba para que el texto se lea sobre cualquier imagen */
+.card-tile.card-cover-full {
+  padding: 0;
+}
+
+.card-cover-full .card-cover-body {
+  padding: 24px 12px 9px 12px;
+  color: white;
+  background-image: linear-gradient(to bottom, alpha(black, 0), alpha(black, 0.45) 35%, alpha(black, 0.72));
+}
+
+.card-cover-full .card-title {
+  font-weight: bold;
+  text-shadow: 0 1px 2px alpha(black, 0.6);
+}
+
+.card-cover-full .badges .dimmed {
+  opacity: 0.85;
+}
+
+.card-tile .badges {
+  font-size: 0.85em;
+}
+
+.badge {
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+.badge.due-soon {
+  background-color: alpha(var(--warning-bg-color), 0.9);
+  color: var(--warning-fg-color);
+}
+
+.badge.overdue {
+  background-color: var(--error-bg-color);
+  color: var(--error-fg-color);
+}
+
+.badge.done {
+  background-color: var(--success-bg-color);
+  color: var(--success-fg-color);
+}
+
+/* Bloqueada por otra tarjeta pendiente (docs/personalizacion.md#dependencias) */
+.badge.blocked {
+  background-color: alpha(var(--error-bg-color), 0.15);
+  color: var(--error-color);
+}
+
+/* Elemento de una checklist: fila de texto sin título. AdwEntryRow reserva una línea para el
+   título aunque esté vacío, y el texto quedaría por debajo de la casilla */
+row.entry.untitled > box.header > .editable-area > label.subtitle {
+  font-size: 0;
+}
+
+/* Plantillas (borde discontinuo y marca) y espejos (borde de acento y nota de la original) */
+.card-tile.template {
+  outline: 2px dashed alpha(var(--accent-color), 0.55);
+  outline-offset: -2px;
+}
+
+.template-badge {
+  color: var(--accent-color);
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.card-tile.mirror {
+  box-shadow: inset 3px 0 0 alpha(var(--accent-color), 0.75), 0 0 0 1px rgb(0 0 0 / 3%), 0 1px 3px 1px rgb(0 0 0 / 7%);
+}
+
+.mirror-note {
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/* Campos del frontal: neutros, o con el color de la opción elegida (texto oscuro) */
+.field-chip {
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.8em;
+  background-color: alpha(currentColor, 0.08);
+}
+
+.field-chip.colored {
+  color: alpha(black, 0.85);
+}
+
+.option-color {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 6px;
+}
+
+.color-swatch {
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 6px;
+}
+
+.no-color {
+  background-image: repeating-linear-gradient(45deg, transparent 0 4px, alpha(currentColor, 0.25) 4px 5px);
+  box-shadow: inset 0 0 0 1px alpha(currentColor, 0.25);
+}
+
+/* ---- Etiquetas: píldoras de color con texto oscuro (contraste AA en claro y oscuro) ---- */
+
+.label-pill {
+  border-radius: 99px;
+  padding: 1px 8px;
+  min-height: 8px;
+  color: alpha(black, 0.85);
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+.label-pill.compact {
+  min-width: 36px;
+  padding: 0;
+  min-height: 8px;
+}
+
+.label-green { background-color: var(--green-2); }
+.label-yellow { background-color: var(--yellow-2); }
+.label-orange { background-color: var(--orange-2); }
+.label-red { background-color: var(--red-1); }
+.label-purple { background-color: var(--purple-1); }
+.label-blue { background-color: var(--blue-2); }
+.label-sky { background-color: var(--blue-1); }
+.label-lime { background-color: #b5e655; }
+.label-pink { background-color: #f6a5cf; }
+.label-gray { background-color: var(--light-4); }
+
+.cover-swatch,
+.label-swatch {
+  min-width: 36px;
+  min-height: 28px;
+  border-radius: 6px;
+  padding: 0;
+}
+
+.label-swatch:checked,
+.cover-swatch:checked {
+  box-shadow: inset 0 0 0 2px var(--accent-color), inset 0 0 0 4px var(--window-bg-color);
+}
+
+/* ---- Detalle de tarjeta ------------------------------------------------------------- */
+
+.card-dialog-title {
+  font-size: 1.4em;
+  font-weight: 800;
+}
+
+.description-view {
+  padding: 12px;
+}
+
+/* Caja de texto con Markdown: el fondo es el de la tarjeta y el foco se ve en todo el borde, como
+ * en los campos de libadwaita */
+.markdown-editor {
+  outline: 0 solid transparent;
+  outline-offset: 3px;
+  transition: outline-color 200ms, outline-width 200ms, outline-offset 200ms;
+}
+
+.markdown-editor:focus-within {
+  outline: 2px solid alpha(var(--accent-color), 0.5);
+  outline-offset: -2px;
+}
+
+.markdown-editor textview,
+.markdown-editor textview text {
+  background: none;
+}
+
+.markdown-toolbar {
+  padding: 3px;
+  border-bottom: 1px solid alpha(currentColor, 0.1);
+}
+
+.markdown-toolbar button {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0;
+}
+
+/* Páginas de un PDF en la vista previa de adjuntos: papel blanco también con el tema oscuro */
+.pdf-page {
+  background-color: white;
+  box-shadow: 0 1px 3px 1px alpha(black, 0.15), 0 0 0 1px alpha(black, 0.08);
+}
+
+/* Texto de una licencia en «Licencias de terceros» */
+.license-text {
+  padding: 12px;
+  font-size: 0.9em;
+}
+
+.comment-body {
+  padding: 3px 0 0 0;
+}
+
+.reaction {
+  padding: 2px 8px;
+  min-height: 24px;
+  border-radius: 99px;
+}
+
+.sidebar-count {
+  font-feature-settings: "tnum";
+}
+
+/* ---- Inicio de sesión ---------------------------------------------------------------- */
+
+.login-page .server-group {
+  margin-top: 12px;
+}
+
+.sidebar-swatch {
+  border-radius: 5px;
+  min-width: 16px;
+  min-height: 16px;
+}
+
+.empty-description {
+  padding: 12px;
+  min-height: 24px;
+}
+
+/* ---- Planificador ------------------------------------------------------------------ */
+
+.planner-tag {
+  padding: 2px 9px;
+  border-radius: 99px;
+  background-color: alpha(currentColor, 0.1);
+  font-size: smaller;
+}
+
+.planner-month {
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--border-color);
+  background-color: var(--card-bg-color);
+}
+
+.planner-weekday {
+  padding: 6px 0;
+}
+
+.planner-day {
+  min-height: 108px;
+  padding: 3px 4px 6px;
+  box-shadow: inset 1px 1px var(--border-color);
+}
+
+.planner-month.compact .planner-day {
+  min-height: 60px;
+}
+
+.planner-day.other-month {
+  background-color: alpha(currentColor, 0.03);
+}
+
+.planner-day.other-month .planner-number {
+  opacity: 0.55;
+}
+
+.planner-number {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0 6px;
+  border-radius: 99px;
+  font-feature-settings: "tnum";
+}
+
+.planner-number.today {
+  background-color: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+}
+
+.planner-chip {
+  min-height: 24px;
+  padding: 0 6px 0 3px;
+  border-radius: 6px;
+  background-color: alpha(currentColor, 0.06);
+  font-size: smaller;
+}
+
+.planner-chip label {
+  font-weight: normal;
+}
+
+.planner-chip.completed label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.planner-stripe {
+  border-radius: 2px;
+  margin: 4px 0;
+}
+
+.planner-stripe.inbox {
+  background-color: var(--accent-bg-color);
+}
+
+.planner-more {
+  min-height: 24px;
+  padding: 0 6px;
+  font-size: smaller;
+  color: var(--accent-color);
+}
+
+.planner-count {
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 99px;
+  background-color: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+  font-size: smaller;
+  font-feature-settings: "tnum";
+}
+
+/* Pasos numerados del diálogo de importación */
+.step-number {
+  min-width: 24px;
+  min-height: 24px;
+  border-radius: 99px;
+  background-color: alpha(var(--accent-bg-color), 0.15);
+  color: var(--accent-color);
+  font-weight: bold;
+  font-size: smaller;
+}
+
+/* Estadísticas del tablero: barras con su número al lado (el número es lo que se lee) */
+.stats-bar {
+  min-height: 10px;
+  border-radius: 5px;
+  background-color: var(--accent-bg-color);
+}
+
+.stats-bar.secondary {
+  background-color: alpha(var(--accent-bg-color), 0.45);
+}
+
+.stats-bar-track {
+  min-height: 10px;
+  border-radius: 5px;
+  background-color: alpha(currentColor, 0.08);
+}
+
+.label-dot {
+  border-radius: 8px;
+}
+
+.stats-total .numeric {
+  font-size: 1.6em;
+  font-weight: 700;
+}
+
+/* Vista de tabla: celdas compactas */
+.card-table columnview > listview > row > cell {
+  padding: 6px 9px;
+}
+
+
+/* Portada de imagen arriba del detalle de la tarjeta, y su elección en el selector */
+.card-detail-cover {
+  border-radius: 12px;
+}
+
+.cover-image-choice {
+  padding: 0;
+  min-height: 56px;
+  border-radius: 6px;
+}
+
+.cover-image-choice > picture {
+  border-radius: 6px;
+}
+
+.cover-image-choice.current {
+  box-shadow: 0 0 0 2px var(--accent-color);
+}
+
+/* Tercera tanda: posponer, comentarios en hilo o fijados e imágenes en el texto
+   (docs/personalizacion.md) */
+.small-button {
+  min-height: 24px;
+  padding: 2px 10px;
+  font-size: 0.9em;
+}
+
+.pinned-comment {
+  background-color: alpha(var(--accent-bg-color), 0.08);
+}
+
+.comment-reply {
+  background-color: alpha(currentColor, 0.03);
+}
+
+.inline-image {
+  border-radius: 6px;
+}
+
+.description-diff {
+  padding: 12px;
+}

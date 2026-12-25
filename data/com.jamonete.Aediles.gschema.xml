@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="aediles">
+  <schema id="com.jamonete.Aediles" path="/com/jamonete/Aediles/">
+    <key name="window-width" type="i">
+      <default>1180</default>
+      <summary>Window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>760</default>
+      <summary>Window height</summary>
+    </key>
+    <key name="window-maximized" type="b">
+      <default>false</default>
+      <summary>Whether the window is maximized</summary>
+    </key>
+    <key name="server-url" type="s">
+      <default>''</default>
+      <summary>Server address</summary>
+      <description>Address of the Aediles server of the last session. The session itself is stored in the system keyring.</description>
+    </key>
+    <key name="last-page" type="s">
+      <default>'inbox'</default>
+      <summary>Last page shown</summary>
+      <description>“inbox”, “planner” or the identifier of a board.</description>
+    </key>
+    <key name="planner-mine" type="b">
+      <default>true</default>
+      <summary>Only my cards in the planner</summary>
+      <description>Show only the cards you are a member of and those in your inbox.</description>
+    </key>
+    <key name="planner-completed" type="b">
+      <default>false</default>
+      <summary>Completed cards in the planner</summary>
+      <description>Also show completed cards in the planner.</description>
+    </key>
+    <key name="tint-window" type="b">
+      <default>false</default>
+      <summary>Tint the window with the board background</summary>
+      <description>While a board is open, its background (color or image) fills the whole window, title bar and sidebar included.</description>
+    </key>
+    <key name="desktop-notifications" type="b">
+      <default>true</default>
+      <summary>Desktop notifications</summary>
+      <description>Show a desktop notification for mentions, comments, assignments and due dates.</description>
+    </key>
+    <key name="run-in-background" type="b">
+      <default>false</default>
+      <summary>Run in the background</summary>
+      <description>Keep running after the window is closed, to keep receiving notifications and changes.</description>
+    </key>
+    <key name="autostart" type="b">
+      <default>false</default>
+      <summary>Start on login</summary>
+      <description>Start in the background when you log in. Requires running in the background.</description>
+    </key>
+    <key name="capture-shortcut" type="b">
+      <default>false</default>
+      <summary>Global shortcut to add to the inbox</summary>
+      <description>Ask the system for a keyboard shortcut that opens “Add to Inbox” from any application, while Aediles runs in the background.</description>
+    </key>
+    <key name="board-filters" type="a{ss}">
+      <default>{}</default>
+      <summary>Board filters</summary>
+      <description>The filter of each board in the column view, by board identifier, kept on this device.</description>
+    </key>
+    <key name="collapsed-lists" type="as">
+      <default>[]</default>
+      <summary>Collapsed lists</summary>
+      <description>Identifiers of the lists shown collapsed on this device.</description>
+    </key>
+    <key name="expanded-templates" type="as">
+      <default>[]</default>
+      <summary>Expanded template groups</summary>
+      <description>Identifiers of the workspaces whose group of board templates is expanded in the sidebar.</description>
+    </key>
+  </schema>
+</schemalist>

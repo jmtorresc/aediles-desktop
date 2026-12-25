@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.jar binary
+*.keystore binary
+*.ttf binary
+*.woff2 binary
+
+gradlew text eol=lf
+*.bat text eol=crlf

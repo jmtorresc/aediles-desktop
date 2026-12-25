@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=Aediles
+GenericName=Task Boards
+Comment=Organize your tasks in boards, lists and cards
+Exec=aediles
+Icon=com.jamonete.Aediles
+Terminal=false
+Type=Application
+Categories=Office;ProjectManagement;GTK;GNOME;
+# Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+Keywords=Kanban;Tasks;To-Do;Board;Cards;Lists;Project;Planning;
+StartupNotify=true
+DBusActivatable=true
+Actions=capture;
+
+[Desktop Action capture]
+Name=New Card in the Inbox
+Exec=aediles --capture

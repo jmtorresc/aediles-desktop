@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/com/jamonete/Aediles">
+    <!-- AdwApplication carga este diálogo solo y crea la acción app.shortcuts (Ctrl+?) -->
+    <file compressed="true" preprocess="xml-stripblanks" alias="shortcuts-dialog.ui">ui/shortcuts-dialog.ui</file>
+    <file compressed="true">style.css</file>
+    <file compressed="true" alias="metainfo.xml">../com.jamonete.Aediles.metainfo.xml.in</file>
+    <!-- Lo genera build-aux/third-party-licenses.py -->
+    <file compressed="true" alias="third-party-licenses.json">../third-party-licenses.json</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/archive-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/automation-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/bell-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/board-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/clock-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/code-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/comment-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/description-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/funnel-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/heading-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/import-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/inbox-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/link-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/quote-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/tag-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Aediles.svg">../icons/hicolor/scalable/apps/com.jamonete.Aediles.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Aediles-symbolic.svg">../icons/hicolor/symbolic/apps/com.jamonete.Aediles-symbolic.svg</file>
+  </gresource>
+</gresources>

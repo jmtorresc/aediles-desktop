@@ -1,0 +1,31 @@
+//! Vistas y piezas de la interfaz.
+
+pub mod attach;
+pub mod automations;
+pub mod board_view;
+pub mod capture_dialog;
+pub mod card_dialog;
+pub mod card_popovers;
+pub mod card_tile;
+pub mod common;
+pub mod custom_fields;
+pub mod dependencies;
+pub mod dialogs;
+pub mod history_dialog;
+pub mod import_dialog;
+pub mod inbox_view;
+pub mod licenses_dialog;
+pub mod list_actions;
+pub mod login_page;
+pub mod markdown_editor;
+pub mod moderation;
+pub mod notifications;
+pub mod planner_view;
+pub mod preferences;
+pub mod preview_dialog;
+pub mod search_dialog;
+pub mod sidebar;
+pub mod stats_dialog;
+pub mod table_view;
+pub mod terms_page;
+pub mod vertical_label;

@@ -1,0 +1,77 @@
+[workspace]
+members = [".", "core"]
+resolver = "3"
+
+[workspace.package]
+version = "0.18.1"
+edition = "2024"
+license = "GPL-3.0-or-later"
+rust-version = "1.92"
+
+# Las comprueba `cargo clippy` en todo el workspace (y build-aux/check.sh con -D warnings).
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+# Olvidos o trabajo a medias.
+dbg_macro = "warn"
+todo = "warn"
+unimplemented = "warn"
+# El código de producción no usa unwrap (las pruebas sí, ver clippy.toml): `expect` nombra el invariante.
+unwrap_used = "warn"
+too_many_lines = "warn"
+unchecked_time_subtraction = "warn"
+# Estilo.
+cast_lossless = "warn"
+ignored_unit_patterns = "warn"
+manual_let_else = "warn"
+manual_string_new = "warn"
+map_unwrap_or = "warn"
+semicolon_if_nothing_returned = "warn"
+uninlined_format_args = "warn"
+unnested_or_patterns = "warn"
+
+[package]
+name = "aediles"
+description = "Organize your tasks in boards, lists and cards"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+aediles-core = { path = "core" }
+gettext-rs = { version = "0.9", features = ["gettext-system"] }
+gtk = { version = "0.11", package = "gtk4", features = ["gnome_49"] }
+adw = { version = "0.9", package = "libadwaita", features = ["v1_8"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+serde = { version = "1", features = ["derive"] }
+async-channel = "2"
+serde_json = "1"
+roxmltree = "0.21"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+hayro = "0.10"
+
+# La sesión: el llavero del sistema en Linux y el Administrador de credenciales en Windows
+[target.'cfg(not(windows))'.dependencies]
+oo7 = { version = "0.7", default-features = false, features = ["tokio", "native_crypto"] }
+
+[target.'cfg(windows)'.dependencies]
+keyring-core = "1"
+windows-native-keyring-store = { version = "1.1", default-features = false }
+windows-registry = "0.6"
+# Con la función que carga las fuentes del paquete (`fonts.rs`)
+pango = { version = "0.22", features = ["v1_56"] }
+
+[build-dependencies]
+glib-build-tools = "0.22"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
