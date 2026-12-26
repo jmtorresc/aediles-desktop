@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="aro" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="28" y2="28">
+      <stop offset="0" stop-color="#7d9152"/>
+      <stop offset="0.3" stop-color="#435322"/>
+      <stop offset="0.45" stop-color="#63773a"/>
+      <stop offset="0.7" stop-color="#3b4a1c"/>
+      <stop offset="1" stop-color="#2f3b14"/>
+    </linearGradient>
+    <linearGradient id="bronce" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="27" y2="27">
+      <stop offset="0" stop-color="#e09a44"/>
+      <stop offset="0.3" stop-color="#cc822c"/>
+      <stop offset="0.5" stop-color="#e3a04d"/>
+      <stop offset="0.72" stop-color="#c97e28"/>
+      <stop offset="1" stop-color="#d58d38"/>
+    </linearGradient>
+    <linearGradient id="verde" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="26" y2="26">
+      <stop offset="0" stop-color="#4a5b26"/>
+      <stop offset="0.4" stop-color="#3a481b"/>
+      <stop offset="0.55" stop-color="#4b5c27"/>
+      <stop offset="1" stop-color="#354218"/>
+    </linearGradient>
+    <clipPath id="disco"><circle cx="16" cy="16" r="14.5"/></clipPath>
+  </defs>
+  <circle cx="16" cy="16" r="16" fill="#2c3712"/>
+  <circle cx="16" cy="16" r="15.7" fill="url(#aro)"/>
+  <circle cx="16" cy="16" r="14.5" fill="url(#bronce)"/>
+  <path fill="none" stroke="url(#verde)" stroke-width="1.3" d="M8 21C8 24.2 12.6 23.4 13.2 26.8M13 21C13 24.2 8.4 23.4 7.8 26.8"/>
+  <path fill="url(#verde)" d="M7 20H14V21.4H7Z"/>
+  <path fill="url(#verde)" d="M14.81 5.53C14.97 6.1 15.1 6.56 14.92 7.04L15.38 8.4L14.65 8.59L14.69 8.95L14.37 9.41C14.6 9.82 14.47 10.27 14.01 10.3C13.55 10.27 13.23 10.18 12.87 10.05L13.33 13.28L8.77 13.28L9.45 10.55C10.09 10.09 10.25 9.64 10.25 9.07C9.56 8.72 9.59 7.81 9.36 6.22C9.27 4.67 10.25 3.53 12.07 3.48C13.55 3.43 14.58 4.16 15.15 4.85Z"/>
+  <g clip-path="url(#disco)" fill="url(#verde)" stroke="url(#bronce)" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">
+    <path d="M9.4 10.6C7.8 11.2 7.2 12.8 6.8 14.4L5.8 19C7.8 20 11 19.4 13 19.4L15.6 14L15.4 11.4C14.6 10.8 14 10.7 13.4 10.8C12.6 12.2 10.6 12 9.4 10.6Z"/>
+    <path d="M9.2 18.6C11.6 16.6 18.4 16.6 20.2 18C21.6 19.6 22 22.4 22.6 24.8L19 26.2C16.8 26.6 15.4 26.4 14.4 25.8L14.2 20.6C12.2 20.8 10.2 20.4 9.2 18.6Z"/>
+    <path d="M16 7H26V18H16Z"/>
+  </g>
+  <path fill="url(#verde)" d="M18.8 26.8L22 25.5C22.8 25.9 24 26.1 24.2 27H18.8Z"/>
+  <path fill="none" stroke="url(#bronce)" stroke-width="2" d="M9.22 7.17C11.05 6.56 13.33 5.08 15.38 3.37"/>
+  <path fill="url(#verde)" d="M9.22 7.63C10.09 7.76 10.55 7.02 10.15 6.15C9.19 6.16 8.72 6.91 9.22 7.63ZM10.48 6.9C11.26 7.29 11.93 6.73 11.82 5.78C10.9 5.5 10.23 6.06 10.48 6.9ZM11.84 6.1C12.55 6.62 13.31 6.19 13.36 5.23C12.5 4.79 11.74 5.23 11.84 6.1ZM13.21 5.08C13.85 5.68 14.65 5.34 14.82 4.39C14.03 3.86 13.22 4.2 13.21 5.08ZM14.47 4.12C15.02 4.8 15.87 4.55 16.15 3.64C15.42 3.01 14.58 3.25 14.47 4.12Z"/>
+  <path fill="none" stroke="url(#bronce)" stroke-width=".7" stroke-linecap="round" d="M15.2 20.4C16 22.6 17 24.2 18.6 25.2M18 19.4C19 21 19.6 22.6 20 24.2"/>
+  <path fill="url(#verde)" stroke="url(#bronce)" stroke-width="1.3" stroke-linejoin="round" paint-order="stroke" d="M10 13.4C11 12.6 12.2 13 12.6 14L13.4 15.6L17.6 16.3C18.5 16.6 18.4 17.8 17.4 17.8L12.2 17.6C10.6 17 9.2 14.4 10 13.4Z"/>
+  <path fill="url(#bronce)" d="M17 9H19V11H17ZM17 12H19V14H17ZM20 9H22V11H20ZM20 12H22V14H20ZM20 15H22V17H20ZM23 9H25V11H23ZM23 12H25V14H23Z"/>
+</svg>

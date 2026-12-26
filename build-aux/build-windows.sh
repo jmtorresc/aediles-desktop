@@ -97,7 +97,7 @@ done
 
 cp -r "$MINGW_PREFIX/share/icons/Adwaita" "$OUT/share/icons/"
 cp "$MINGW_PREFIX/share/icons/hicolor/index.theme" "$OUT/share/icons/hicolor/"
-cp -r data/icons/hicolor/{scalable,symbolic} "$OUT/share/icons/hicolor/"
+cp -r data/icons/hicolor/{scalable,symbolic,32x32} "$OUT/share/icons/hicolor/"
 cp data/windows/fonts/* "$OUT/share/fonts/adwaita/"
 echo "$OUT ($(du -sh "$OUT" | cut -f1), ${#dlls[@]} bibliotecas)"
 
