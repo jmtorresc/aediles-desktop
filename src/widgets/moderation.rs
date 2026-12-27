@@ -432,7 +432,7 @@ pub fn legal_group(session: &Session) -> Option<adw::PreferencesGroup> {
         row.add_suffix(&gtk::Image::from_icon_name("adw-external-link-symbolic"));
         row.connect_activated(move |row| {
             let window = row.root().and_downcast::<gtk::Window>();
-            gtk::UriLauncher::new(&url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+            crate::window::open_web(&url, window.as_ref());
         });
         group.add(&row);
     }

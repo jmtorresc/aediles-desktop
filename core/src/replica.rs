@@ -419,6 +419,20 @@ impl Replica {
         }
     }
 
+    /// Se ha iniciado sesión y aún no se ha comprobado que lo guardado sea de esa cuenta: hasta
+    /// entonces no se enseña ni se envía nada, tampoco si la aplicación se cierra a medias.
+    pub fn unverified(&self) -> bool {
+        self.store().is_some_and(|s| s.meta("unverified").ok().flatten().is_some())
+    }
+
+    pub fn set_unverified(&self, unverified: bool) {
+        let Some(store) = self.store() else { return };
+        let result = if unverified { store.set_meta("unverified", "1") } else { store.delete_meta("unverified") };
+        if let Err(e) = result {
+            tracing::warn!("could not save the account check: {e}");
+        }
+    }
+
     /// Olvida todo: réplica, cola y cursor (cerrar sesión o cambiar de cuenta).
     pub fn reset(&mut self) {
         let store = self.store.take();

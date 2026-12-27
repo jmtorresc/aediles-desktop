@@ -387,6 +387,17 @@ impl Session {
 
     // ---- Arranque ------------------------------------------------------------------------
 
+    /// La sesión es nueva y lo guardado puede ser de otra cuenta: queda anotado hasta que
+    /// [`Self::connect_to_server`] lo compruebe, aunque la aplicación se cierre antes.
+    pub fn mark_unverified(&self) {
+        self.0.replica.borrow().set_unverified(true);
+    }
+
+    /// Un inicio de sesión anterior no llegó a comprobar la cuenta.
+    pub fn unverified(&self) -> bool {
+        self.0.replica.borrow().unverified()
+    }
+
     /// Conecta con el servidor: comprueba la cuenta (tras iniciar sesión), sincroniza, envía
     /// la cola pendiente y abre el tiempo real.
     pub async fn connect_to_server(&self, fresh_login: bool) -> Result<()> {
@@ -401,6 +412,7 @@ impl Session {
                 self.apply(Replica::reset);
             }
             self.apply(|r| r.set_me(me));
+            self.0.replica.borrow().set_unverified(false);
         }
         self.0.replica.borrow().set_account(&account);
         self.load_config().await;

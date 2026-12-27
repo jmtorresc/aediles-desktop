@@ -10,7 +10,7 @@ use std::rc::Rc;
 use adw::prelude::*;
 use aediles_core::model::{Automation, AutomationRun};
 use gettextrs::gettext;
-use gtk::{gio, glib};
+use gtk::glib;
 
 use crate::i18n::{fill, relative};
 use crate::runtime::run;
@@ -105,7 +105,7 @@ pub fn manage(session: &Session, board_id: &str, can_manage: bool, parent: &impl
             let dialog = dialog.downgrade();
             move || {
                 let window = dialog.upgrade().and_then(|d| d.root()).and_downcast::<gtk::Window>();
-                gtk::UriLauncher::new(&target).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+                crate::window::open_web(&target, window.as_ref());
             }
         };
         let l = launch.clone();

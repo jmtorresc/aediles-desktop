@@ -57,7 +57,11 @@ impl Realtime {
 }
 
 pub fn socket_url(config: &RealtimeConfig) -> String {
-    let scheme = if config.scheme == "https" { "wss" } else { "ws" };
+    // Sin cifrar solo en el propio equipo, diga lo que diga la configuración del servidor: por
+    // el tiempo real viaja el contenido de las tarjetas
+    let host = config.host.trim_start_matches('[').trim_end_matches(']');
+    let local = matches!(host, "localhost" | "127.0.0.1" | "::1") || host.ends_with(".localhost");
+    let scheme = if config.scheme == "https" || !local { "wss" } else { "ws" };
     format!(
         "{scheme}://{}:{}/app/{}?protocol=7&client=aediles&version={}&flash=false",
         config.host,
@@ -248,7 +252,9 @@ mod tests {
         let config =
             RealtimeConfig { key: "clave".into(), host: "ws.example.org".into(), port: 443, scheme: "https".into() };
         assert!(socket_url(&config).starts_with("wss://ws.example.org:443/app/clave?protocol=7"));
-        let local = RealtimeConfig { scheme: "http".into(), host: "localhost".into(), port: 8080, ..config };
+        let local = RealtimeConfig { scheme: "http".into(), host: "localhost".into(), port: 8080, ..config.clone() };
         assert!(socket_url(&local).starts_with("ws://localhost:8080/app/"));
+        let plain = RealtimeConfig { scheme: "http".to_owned(), ..config };
+        assert!(socket_url(&plain).starts_with("wss://ws.example.org:443/app/"));
     }
 }

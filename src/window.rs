@@ -59,6 +59,16 @@ pub fn server_details() -> Option<(String, Option<String>)> {
 }
 
 /// Aviso breve en la ventana.
+/// Abre en el navegador una dirección que da el servidor (términos, cuenta, web): solo http(s),
+/// para que no pueda lanzar otros manejadores del sistema (`file:`, `smb:`, `ms-*:`).
+pub fn open_web(url: &str, window: Option<&gtk::Window>) {
+    let Some(url) = aediles_core::markdown::safe_link(url).filter(|u| u.starts_with("http")) else {
+        tracing::warn!("refusing to open a non-web address from the server");
+        return;
+    };
+    gtk::UriLauncher::new(&url).launch(window, gio::Cancellable::NONE, |_| {});
+}
+
 pub fn toast(text: &str) {
     // Los avisos interpretan marcado: el texto (mensajes de error, nombres) va escapado
     show_toast(adw::Toast::new(&glib::markup_escape_text(text)));
@@ -669,6 +679,12 @@ impl Window {
             }
         });
         self.session.replace(Some(session.clone()));
+        // Tras iniciar sesión, lo guardado puede ser de otra cuenta: no se enseña ni se envía
+        // nada hasta comprobarlo, tampoco si la aplicación se cerró antes de saberlo
+        let fresh_login = fresh_login || session.unverified();
+        if fresh_login {
+            session.mark_unverified();
+        }
         // Si se cerró la aplicación sin aceptar los términos, no se enseñan los tableros mientras
         // se comprueba: después sale la pantalla para aceptarlos (o los tableros, sin conexión)
         let terms_pending = session.me().is_some_and(|me| me.terms_accepted == Some(false));
@@ -696,7 +712,7 @@ impl Window {
                 Err(aediles_core::Error::Unauthorized) => {
                     window.show_login(Some(&gettext("Your session has ended. Sign in again.")));
                 }
-                Err(e) if e.is_transient() && session.has_local_data() => {
+                Err(e) if e.is_transient() && session.has_local_data() && !fresh_login => {
                     if !has_data {
                         window.show_main(&session);
                     }

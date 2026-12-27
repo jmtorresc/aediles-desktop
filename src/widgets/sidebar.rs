@@ -317,7 +317,7 @@ impl Sidebar {
             let Some(web) = sidebar.session.config().and_then(|c| c.web_url).filter(|u| !u.is_empty()) else { return };
             let url = format!("{}/w/{id}/ajustes", web.trim_end_matches('/'));
             let window = sidebar.widget.root().and_downcast::<gtk::Window>();
-            gtk::UriLauncher::new(&url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+            crate::window::open_web(&url, window.as_ref());
         });
         group.add_action(&open);
         self.list.insert_action_group("workspace", Some(&group));

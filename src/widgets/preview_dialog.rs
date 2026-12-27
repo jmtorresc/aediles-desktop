@@ -33,13 +33,40 @@ fn kind_of(mime: Option<&str>, size: Option<i64>) -> Kind {
     match mime.unwrap_or_default() {
         "application/pdf" => Kind::Pdf,
         "text/plain" | "text/csv" | "text/markdown" | "application/json" if size.unwrap_or(0) <= MAX_TEXT => Kind::Text,
-        mime if mime.starts_with("image/") => Kind::Image,
+        // Solo los formatos corrientes: SVG, TIFF y demás no pasan por los decodificadores
+        "image/png" | "image/jpeg" | "image/webp" | "image/gif" => Kind::Image,
         _ => Kind::Other,
     }
 }
 
-/// Tipos de fichero que Windows ejecuta (o que ejecutan algo) al abrirlos.
-const PROGRAMS: [&str; 56] = [
+/// Tipos de fichero que el sistema ejecuta (o que ejecutan algo) al abrirlos, en Windows y en
+/// Linux (un `.jar` con Java instalado, un `.exe` con Wine, un paquete con su instalador).
+const PROGRAMS: &[&str] = &[
+    "accde",
+    "ade",
+    "adp",
+    "appimage",
+    "cab",
+    "deb",
+    "desktop",
+    "deskthemepack",
+    "flatpak",
+    "flatpakref",
+    "mde",
+    "msu",
+    "pyz",
+    "pyzw",
+    "rpm",
+    "run",
+    "sct",
+    "sh",
+    "snap",
+    "theme",
+    "themepack",
+    "vsto",
+    "website",
+    "wsc",
+    "xbap",
     "appinstaller",
     "application",
     "appref-ms",
@@ -98,14 +125,14 @@ const PROGRAMS: [&str; 56] = [
     "xll",
 ];
 
-/// Si «abrir» el adjunto en Windows sería ejecutarlo. En Linux el sistema no ejecuta lo que se abre.
+/// Si «abrir» el adjunto sería ejecutarlo.
 fn is_program(name: &str) -> bool {
     let name = safe_name(name);
     name.rsplit_once('.').is_some_and(|(_, e)| PROGRAMS.contains(&e.to_lowercase().as_str()))
 }
 
 fn opens_as_program(attachment: &Attachment) -> bool {
-    cfg!(windows) && is_program(&attachment.name)
+    is_program(&attachment.name)
 }
 
 /// Abre un adjunto de fichero: con su vista previa o, si no la tiene, preguntando qué hacer.
@@ -372,6 +399,11 @@ fn open_external(session: &Session, attachment: &Attachment, parent: &impl IsA<g
             toast(&gettext("The attachment could not be downloaded"));
             return;
         };
+        // El identificador viene del servidor y forma parte de la ruta: solo vale un UUID
+        if !is_uuid(&attachment.id) {
+            toast(&gettext("The attachment could not be saved"));
+            return;
+        }
         let path = cache_dir().join(&attachment.id).join(safe_name(&attachment.name));
         let target = path.clone();
         let written = gio::spawn_blocking(move || write(&target, &bytes).is_ok()).await.unwrap_or(false);
@@ -429,6 +461,22 @@ async fn fetch(session: &Session, attachment: &Attachment) -> aediles_core::Resu
         api.download(&url.ok_or_else(|| aediles_core::Error::Data("the attachment is gone".to_owned()))?).await
     })
     .await
+}
+
+fn is_uuid(id: &str) -> bool {
+    id.len() == 36 && id.bytes().all(|b| b.is_ascii_hexdigit() || b == b'-')
+}
+
+/// Deja la caché de Aediles (adjuntos abiertos, portadas, fondos) solo para quien usa el equipo.
+pub fn restrict_cache() {
+    let dir = glib::user_cache_dir().join("aediles");
+    if std::fs::create_dir_all(&dir).is_ok() {
+        #[cfg(unix)]
+        {
+            use std::os::unix::fs::PermissionsExt;
+            let _ = std::fs::set_permissions(&dir, std::fs::Permissions::from_mode(0o700));
+        }
+    }
 }
 
 fn write(path: &Path, bytes: &[u8]) -> std::io::Result<()> {

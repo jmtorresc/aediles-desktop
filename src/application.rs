@@ -107,6 +107,7 @@ mod imp {
     impl ApplicationImpl for AedilesApplication {
         fn startup(&self) {
             self.parent_startup();
+            crate::widgets::preview_dialog::restrict_cache();
             #[cfg(windows)]
             crate::fonts::use_bundled();
             crate::background::setup(self.obj().upcast_ref());
@@ -310,6 +311,8 @@ impl AedilesApplication {
                 ),
                 None => crate::i18n::fill(&gettext("Connected to {server}."), &[("server", &server)]),
             };
+            // El diálogo interpreta marcado, y la versión la dice el servidor
+            let line = glib::markup_escape_text(&line);
             comments = format!("{comments}\n\n{line}");
             debug = format!("{debug}\nServer {server}\nServer version {}", version.as_deref().unwrap_or("?"));
         }

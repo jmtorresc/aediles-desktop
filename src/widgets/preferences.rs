@@ -176,7 +176,7 @@ fn account_page(session: &Session, me: &Me, dialog: &adw::PreferencesDialog) -> 
         let account_url = url.clone();
         row.connect_activated(move |_| {
             let window = d.upgrade().and_then(|d| d.root()).and_downcast::<gtk::Window>();
-            gtk::UriLauncher::new(&account_url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+            crate::window::open_web(&account_url, window.as_ref());
         });
         group.add(&row);
 
@@ -191,7 +191,7 @@ fn account_page(session: &Session, me: &Me, dialog: &adw::PreferencesDialog) -> 
         let erase_url = format!("{url}#borrar-datos");
         erase.connect_activated(move |_| {
             let window = d.upgrade().and_then(|d| d.root()).and_downcast::<gtk::Window>();
-            gtk::UriLauncher::new(&erase_url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+            crate::window::open_web(&erase_url, window.as_ref());
         });
         group.add(&erase);
 
@@ -204,11 +204,7 @@ fn account_page(session: &Session, me: &Me, dialog: &adw::PreferencesDialog) -> 
         let d = dialog.downgrade();
         delete.connect_activated(move |_| {
             let window = d.upgrade().and_then(|d| d.root()).and_downcast::<gtk::Window>();
-            gtk::UriLauncher::new(&format!("{url}#eliminar-cuenta")).launch(
-                window.as_ref(),
-                gio::Cancellable::NONE,
-                |_| {},
-            );
+            crate::window::open_web(&format!("{url}#eliminar-cuenta"), window.as_ref());
         });
         group.add(&delete);
     }

@@ -166,7 +166,7 @@ impl TermsPage {
     fn open(&self, url: Option<String>) {
         let Some(url) = url else { return };
         let window = self.widget.root().and_downcast::<gtk::Window>();
-        gtk::UriLauncher::new(&url).launch(window.as_ref(), gio::Cancellable::NONE, |_| {});
+        crate::window::open_web(&url, window.as_ref());
     }
 
     fn connect_signals(self: &Rc<Self>) {
