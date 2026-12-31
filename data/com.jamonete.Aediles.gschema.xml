@@ -13,6 +13,10 @@
       <default>false</default>
       <summary>Whether the window is maximized</summary>
     </key>
+    <key name="sidebar-width" type="i">
+      <default>0</default>
+      <summary>Sidebar width in pixels, 0 for the automatic width</summary>
+    </key>
     <key name="server-url" type="s">
       <default>''</default>
       <summary>Server address</summary>

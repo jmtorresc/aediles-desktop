@@ -986,7 +986,10 @@ impl Window {
         let sidebar_view = adw::ToolbarView::builder().css_classes(["main-sidebar"]).build();
         sidebar_view.add_top_bar(&header);
         sidebar_view.set_content(Some(&sidebar.widget));
-        let sidebar_page = adw::NavigationPage::builder().title("Aediles").tag("sidebar").child(&sidebar_view).build();
+        // El tirador para cambiar el ancho va sobre el borde de la barra (make_sidebar_resizable)
+        let sidebar_overlay = gtk::Overlay::builder().child(&sidebar_view).build();
+        let sidebar_page =
+            adw::NavigationPage::builder().title("Aediles").tag("sidebar").child(&sidebar_overlay).build();
 
         let content = adw::NavigationPage::builder()
             .title(gettext("Inbox"))
@@ -999,6 +1002,7 @@ impl Window {
             .min_sidebar_width(220.0)
             .max_sidebar_width(300.0)
             .build();
+        make_sidebar_resizable(&split, &sidebar_view);
         let container = adw::BreakpointBin::builder().child(&split).width_request(360).height_request(294).build();
         let condition = adw::BreakpointCondition::parse("max-width: 720sp").expect("valid breakpoint condition");
         let breakpoint = adw::Breakpoint::new(condition);
@@ -1046,4 +1050,118 @@ impl Window {
         main.split.set_show_content(true);
         self.update_tint();
     }
+}
+
+/// Ancho mínimo y máximo que se puede dar a la barra lateral arrastrando su borde.
+const SIDEBAR_WIDTHS: (f64, f64) = (200.0, 480.0);
+/// Lo que debe quedar, como poco, para el contenido.
+const CONTENT_MIN_WIDTH: f64 = 360.0;
+
+/// Deja cambiar el ancho de la barra lateral arrastrando su borde, y lo recuerda
+/// (`sidebar-width`; 0 es el ancho automático, al que se vuelve con una doble pulsación).
+///
+/// `AdwNavigationSplitView` no trae tirador: se pone uno invisible sobre el borde, que solo
+/// cambia el cursor, y el arrastre se escucha en la vista dividida, cuyas coordenadas no se
+/// mueven mientras la barra cambia de ancho.
+fn make_sidebar_resizable(split: &adw::NavigationSplitView, sidebar: &adw::ToolbarView) {
+    // Estrecho, para no tapar la barra de desplazamiento de la lista
+    const GRIP: i32 = 4;
+    const REACH: f64 = 6.0;
+    let Some(overlay) = sidebar.parent().and_downcast::<gtk::Overlay>() else { return };
+    let grip = gtk::Box::builder().width_request(GRIP).halign(gtk::Align::End).build();
+    grip.set_cursor_from_name(Some("col-resize"));
+    grip.set_tooltip_text(Some(&gettext("Drag to resize the sidebar")));
+    overlay.add_overlay(&grip);
+    split.bind_property("collapsed", &grip, "visible").invert_boolean().sync_create().build();
+
+    let apply = |split: &adw::NavigationSplitView, width: f64| {
+        if width <= 0.0 {
+            split.set_min_sidebar_width(220.0);
+            split.set_max_sidebar_width(300.0);
+        } else {
+            // Primero el que no cruza al otro: mínimo y máximo nunca quedan invertidos
+            if width >= split.max_sidebar_width() {
+                split.set_max_sidebar_width(width);
+                split.set_min_sidebar_width(width);
+            } else {
+                split.set_min_sidebar_width(width);
+                split.set_max_sidebar_width(width);
+            }
+        }
+    };
+    let settings = crate::application::settings();
+    let saved = f64::from(settings.int("sidebar-width"));
+    if saved > 0.0 {
+        apply(split, saved.clamp(SIDEBAR_WIDTHS.0, SIDEBAR_WIDTHS.1));
+    }
+
+    let drag = gtk::GestureDrag::builder().propagation_phase(gtk::PropagationPhase::Capture).build();
+    let start = Rc::new(Cell::new(0.0_f64));
+    drag.connect_drag_begin(glib::clone!(
+        #[weak]
+        split,
+        #[weak]
+        sidebar,
+        #[strong]
+        start,
+        move |gesture, x, _| {
+            let width = f64::from(sidebar.width());
+            let rtl = split.direction() == gtk::TextDirection::Rtl;
+            let edge = if rtl { f64::from(split.width()) - width } else { width };
+            start.set(0.0);
+            if split.is_collapsed() || (x - edge).abs() > REACH {
+                gesture.set_state(gtk::EventSequenceState::Denied);
+                return;
+            }
+            start.set(width);
+            gesture.set_state(gtk::EventSequenceState::Claimed);
+        }
+    ));
+    drag.connect_drag_update(glib::clone!(
+        #[weak]
+        split,
+        #[strong]
+        start,
+        move |_, offset, _| {
+            if start.get() <= 0.0 {
+                return;
+            }
+            let rtl = split.direction() == gtk::TextDirection::Rtl;
+            let wanted = start.get() + if rtl { -offset } else { offset };
+            let most = (f64::from(split.width()) - CONTENT_MIN_WIDTH).clamp(SIDEBAR_WIDTHS.0, SIDEBAR_WIDTHS.1);
+            apply(&split, wanted.round().clamp(SIDEBAR_WIDTHS.0, most));
+        }
+    ));
+    drag.connect_drag_end(glib::clone!(
+        #[weak]
+        split,
+        #[strong]
+        settings,
+        #[strong]
+        start,
+        move |_, _, _| {
+            // Solo si el arrastre empezó en el borde y llegó a fijar un ancho
+            if start.replace(0.0) <= 0.0 || split.min_sidebar_width() != split.max_sidebar_width() {
+                return;
+            }
+            #[allow(clippy::cast_possible_truncation)]
+            let _ = settings.set_int("sidebar-width", split.min_sidebar_width() as i32);
+        }
+    ));
+    split.add_controller(drag);
+
+    // Doble pulsación en el borde: vuelve al ancho automático
+    let reset = gtk::GestureClick::builder().button(gtk::gdk::BUTTON_PRIMARY).build();
+    reset.connect_pressed(glib::clone!(
+        #[weak]
+        split,
+        move |gesture, presses, _, _| {
+            if presses == 2 {
+                gesture.set_state(gtk::EventSequenceState::Claimed);
+                apply(&split, 0.0);
+                let _ = settings.set_int("sidebar-width", 0);
+            }
+        }
+    ));
+    grip.add_controller(reset);
 }

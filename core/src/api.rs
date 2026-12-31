@@ -340,6 +340,12 @@ impl Api {
         self.post::<Value>(&path, &json!({})).await.map(drop)
     }
 
+    /// Descarta un aviso o todos (`None`): dejan de aparecer en todos los dispositivos.
+    pub async fn dismiss_notification(&self, id: Option<&str>) -> Result<()> {
+        let path = id.map_or_else(|| "notifications".to_owned(), |id| format!("notifications/{id}"));
+        self.delete(&path).await
+    }
+
     pub async fn search(&self, query: &str) -> Result<SearchResults> {
         self.request_url(Method::GET, self.url_with_query("search", &[("q", query)])?, None).await
     }

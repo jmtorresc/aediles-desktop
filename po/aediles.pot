@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aediles\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 14:12+0100\n"
+"POT-Creation-Date: 2026-12-31 18:58+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -53,111 +53,115 @@ msgid "Whether the window is maximized"
 msgstr ""
 
 #: data/com.jamonete.Aediles.gschema.xml:18
+msgid "Sidebar width in pixels, 0 for the automatic width"
+msgstr ""
+
+#: data/com.jamonete.Aediles.gschema.xml:22
 msgid "Server address"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:19
+#: data/com.jamonete.Aediles.gschema.xml:23
 msgid ""
 "Address of the Aediles server of the last session. The session itself is "
 "stored in the system keyring."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:23
+#: data/com.jamonete.Aediles.gschema.xml:27
 msgid "Last page shown"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:24
+#: data/com.jamonete.Aediles.gschema.xml:28
 msgid "“inbox”, “planner” or the identifier of a board."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:28
+#: data/com.jamonete.Aediles.gschema.xml:32
 msgid "Only my cards in the planner"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:29
+#: data/com.jamonete.Aediles.gschema.xml:33
 msgid "Show only the cards you are a member of and those in your inbox."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:33
+#: data/com.jamonete.Aediles.gschema.xml:37
 msgid "Completed cards in the planner"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:34
+#: data/com.jamonete.Aediles.gschema.xml:38
 msgid "Also show completed cards in the planner."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:38
+#: data/com.jamonete.Aediles.gschema.xml:42
 msgid "Tint the window with the board background"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:39
+#: data/com.jamonete.Aediles.gschema.xml:43
 msgid ""
 "While a board is open, its background (color or image) fills the whole "
 "window, title bar and sidebar included."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:43
+#: data/com.jamonete.Aediles.gschema.xml:47
 msgid "Desktop notifications"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:44
+#: data/com.jamonete.Aediles.gschema.xml:48
 msgid ""
 "Show a desktop notification for mentions, comments, assignments and due "
 "dates."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:48
+#: data/com.jamonete.Aediles.gschema.xml:52
 msgid "Run in the background"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:49
+#: data/com.jamonete.Aediles.gschema.xml:53
 msgid ""
 "Keep running after the window is closed, to keep receiving notifications and "
 "changes."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:53
+#: data/com.jamonete.Aediles.gschema.xml:57
 msgid "Start on login"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:54
+#: data/com.jamonete.Aediles.gschema.xml:58
 msgid ""
 "Start in the background when you log in. Requires running in the background."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:58
+#: data/com.jamonete.Aediles.gschema.xml:62
 msgid "Global shortcut to add to the inbox"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:59
+#: data/com.jamonete.Aediles.gschema.xml:63
 msgid ""
 "Ask the system for a keyboard shortcut that opens “Add to Inbox” from any "
 "application, while Aediles runs in the background."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:63
+#: data/com.jamonete.Aediles.gschema.xml:67
 msgid "Board filters"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:64
+#: data/com.jamonete.Aediles.gschema.xml:68
 msgid ""
 "The filter of each board in the column view, by board identifier, kept on "
 "this device."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:68
+#: data/com.jamonete.Aediles.gschema.xml:72
 msgid "Collapsed lists"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:69
+#: data/com.jamonete.Aediles.gschema.xml:73
 msgid "Identifiers of the lists shown collapsed on this device."
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:73
+#: data/com.jamonete.Aediles.gschema.xml:77
 msgid "Expanded template groups"
 msgstr ""
 
-#: data/com.jamonete.Aediles.gschema.xml:74
+#: data/com.jamonete.Aediles.gschema.xml:78
 msgid ""
 "Identifiers of the workspaces whose group of board templates is expanded in "
 "the sidebar."
@@ -232,569 +236,585 @@ msgid "A month at a glance"
 msgstr ""
 
 #: data/com.jamonete.Aediles.metainfo.xml.in:84
-msgid "Security fixes."
+msgid "Dismiss notifications and resize the sidebar."
 msgstr ""
 
 #: data/com.jamonete.Aediles.metainfo.xml.in:86
+msgid ""
+"Notifications can be dismissed, one by one or all at once, so they no longer "
+"appear on any device"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:87
+msgid ""
+"Drag the edge of the sidebar to change its width; a double click brings back "
+"the automatic width"
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:93
+msgid "Security fixes."
+msgstr ""
+
+#: data/com.jamonete.Aediles.metainfo.xml.in:95
 msgid ""
 "Signing in with another account no longer shows the previous account's data "
 "when the network fails"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:87
+#: data/com.jamonete.Aediles.metainfo.xml.in:96
 msgid ""
 "Attachments that could run as programs are saved to disk instead of opened, "
 "and only images are previewed"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:88
+#: data/com.jamonete.Aediles.metainfo.xml.in:97
 msgid "Web links only open when their address is http or https"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:94
+#: data/com.jamonete.Aediles.metainfo.xml.in:103
 msgid "New icon."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:96
+#: data/com.jamonete.Aediles.metainfo.xml.in:105
 msgid ""
 "Aediles has a new emblem: a Roman aedile with his board, in bronze and green"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:102
+#: data/com.jamonete.Aediles.metainfo.xml.in:111
 msgid "Erase your data."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:104
+#: data/com.jamonete.Aediles.metainfo.xml.in:113
 msgid ""
 "In Preferences you can erase all your content and keep the account, which is "
 "left as if it were new"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:110
+#: data/com.jamonete.Aediles.metainfo.xml.in:119
 msgid "Open source."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:112
+#: data/com.jamonete.Aediles.metainfo.xml.in:121
 msgid "The code of the application is public, and About links to it"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:118
+#: data/com.jamonete.Aediles.metainfo.xml.in:127
 msgid "Terms of use, reports and blocks."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:120
+#: data/com.jamonete.Aediles.metainfo.xml.in:129
 msgid ""
 "Before you start you accept the terms of use, which you can read along with "
 "the privacy policy in Preferences"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:121
+#: data/com.jamonete.Aediles.metainfo.xml.in:130
 msgid ""
 "Report cards, comments, attachments, boards and people to the server "
 "administrator"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:122
+#: data/com.jamonete.Aediles.metainfo.xml.in:131
 msgid ""
 "Block a person to stop getting notifications from them; their comments are "
 "shown hidden"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:123
+#: data/com.jamonete.Aediles.metainfo.xml.in:132
 msgid "The licenses of the libraries Aediles uses are listed in About"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:129
+#: data/com.jamonete.Aediles.metainfo.xml.in:138
 msgid "Clearer permissions."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:131
+#: data/com.jamonete.Aediles.metainfo.xml.in:140
 msgid "Only members and admins of a board can export it"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:137
+#: data/com.jamonete.Aediles.metainfo.xml.in:146
 msgid "Lighter and more reliable."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:139
+#: data/com.jamonete.Aediles.metainfo.xml.in:148
 msgid ""
 "Cards, search, quick capture and other dialogs no longer take up more memory "
 "each time they are opened"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:140
+#: data/com.jamonete.Aediles.metainfo.xml.in:149
 msgid ""
 "Changes the server could not save keep their place and are sent again later"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:141
+#: data/com.jamonete.Aediles.metainfo.xml.in:150
 msgid "Long PDF attachments use much less memory in the preview"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:147
+#: data/com.jamonete.Aediles.metainfo.xml.in:156
 msgid "Aediles for Windows."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:149
+#: data/com.jamonete.Aediles.metainfo.xml.in:158
 msgid ""
 "Aediles is now available for Windows 10 and later too, with its own "
 "installer and the same look and fonts as in GNOME"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:155
+#: data/com.jamonete.Aediles.metainfo.xml.in:164
 msgid "Server announcements."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:157
+#: data/com.jamonete.Aediles.metainfo.xml.in:166
 msgid ""
 "Announcements from whoever runs the server, for example before maintenance, "
 "arrive as a notification you can read in full in the list"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:163
+#: data/com.jamonete.Aediles.metainfo.xml.in:172
 msgid "Invitations and dependencies."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:165
+#: data/com.jamonete.Aediles.metainfo.xml.in:174
 msgid ""
 "Invitations to a board or a workspace arrive as a notification, with buttons "
 "to accept or decline them"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:166
+#: data/com.jamonete.Aediles.metainfo.xml.in:175
 msgid "Invite someone by their @username, as well as by email"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:167
+#: data/com.jamonete.Aediles.metainfo.xml.in:176
 msgid ""
 "When adding a blocker, filter the cards by board: all of them, this one or "
 "another one"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:173
+#: data/com.jamonete.Aediles.metainfo.xml.in:182
 msgid "Board background in the whole window."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:175
+#: data/com.jamonete.Aediles.metainfo.xml.in:184
 msgid "The side menu is readable in a narrow window too"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:176
+#: data/com.jamonete.Aediles.metainfo.xml.in:185
 msgid ""
 "The selected view, board or table, is readable with a light background in "
 "dark mode"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:182
+#: data/com.jamonete.Aediles.metainfo.xml.in:191
 msgid "Text editor, lists and attachments."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:184
+#: data/com.jamonete.Aediles.metainfo.xml.in:193
 msgid ""
 "Format descriptions and comments with a toolbar, without knowing Markdown"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:185
+#: data/com.jamonete.Aediles.metainfo.xml.in:194
 msgid "The formatting shows as you type, and Enter continues lists"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:186
+#: data/com.jamonete.Aediles.metainfo.xml.in:195
 msgid "Reorder the lists of a board by dragging them by their header"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:187
+#: data/com.jamonete.Aediles.metainfo.xml.in:196
 msgid ""
 "View images, PDF files and texts attached to a card without leaving the app"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:188
+#: data/com.jamonete.Aediles.metainfo.xml.in:197
 msgid "Other attachments open in their default app, after asking you"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:189
+#: data/com.jamonete.Aediles.metainfo.xml.in:198
 msgid "The corners of the text boxes are drawn properly"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:195
+#: data/com.jamonete.Aediles.metainfo.xml.in:204
 msgid "Inviting people to a board."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:197
+#: data/com.jamonete.Aediles.metainfo.xml.in:206
 msgid "Add people from the workspace to a board from its Members dialog"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:198
+#: data/com.jamonete.Aediles.metainfo.xml.in:207
 msgid ""
 "Invite by email with a role: member, observer or, if you are an "
 "administrator, administrator"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:199
+#: data/com.jamonete.Aediles.metainfo.xml.in:208
 msgid ""
 "The invitation link is valid for 7 days, and also lets people without an "
 "account join"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:205
+#: data/com.jamonete.Aediles.metainfo.xml.in:214
 msgid "Accessibility and polish."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:207
+#: data/com.jamonete.Aediles.metainfo.xml.in:216
 msgid "Screen readers announce menu buttons, comments and statistics properly"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:208
+#: data/com.jamonete.Aediles.metainfo.xml.in:217
 msgid "Description history differences follow the dark style"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:209
+#: data/com.jamonete.Aediles.metainfo.xml.in:218
 msgid ""
 "The background of a board created from a template shows up straight away"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:210
+#: data/com.jamonete.Aediles.metainfo.xml.in:219
 msgid ""
 "Moving all cards to another board only offers undo when it can be undone"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:216
+#: data/com.jamonete.Aediles.metainfo.xml.in:225
 msgid "Cards."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:218
+#: data/com.jamonete.Aediles.metainfo.xml.in:227
 msgid "Snooze the due date to tomorrow, to Monday or by a week"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:219
+#: data/com.jamonete.Aediles.metainfo.xml.in:228
 msgid "Personal reminders that notify only you, without changing the due date"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:220
+#: data/com.jamonete.Aediles.metainfo.xml.in:229
 msgid ""
 "Complete a card or snooze it for a day from its notifications, also in the "
 "background"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:221
+#: data/com.jamonete.Aediles.metainfo.xml.in:230
 msgid "Description history: compare earlier versions and restore them"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:222
+#: data/com.jamonete.Aediles.metainfo.xml.in:231
 msgid "Threaded comments, a pinned comment and saved drafts"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:223
+#: data/com.jamonete.Aediles.metainfo.xml.in:232
 msgid "Attached images inside the description"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:229
+#: data/com.jamonete.Aediles.metainfo.xml.in:238
 msgid "Templates and import."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:231
+#: data/com.jamonete.Aediles.metainfo.xml.in:240
 msgid ""
 "Board templates have their own group in each workspace, apart from the boards"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:232
+#: data/com.jamonete.Aediles.metainfo.xml.in:241
 msgid ""
 "Create a board from a built-in template: Kanban, software project, weekly "
 "planning, launch, trip or reading list"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:233
+#: data/com.jamonete.Aediles.metainfo.xml.in:242
 msgid ""
 "Import an Aediles board export or a CSV spreadsheet, as well as Trello boards"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:239
+#: data/com.jamonete.Aediles.metainfo.xml.in:248
 msgid "Boards and lists."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:241
+#: data/com.jamonete.Aediles.metainfo.xml.in:250
 msgid ""
 "Filter the cards of a board with the search syntax and quick filters, with "
 "Ctrl+F; global search moves to Ctrl+K"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:242
+#: data/com.jamonete.Aediles.metainfo.xml.in:251
 msgid ""
 "List menu: sort the cards, move or archive all of them, copy the list and "
 "collapse it"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:243
+#: data/com.jamonete.Aediles.metainfo.xml.in:252
 msgid "Card limit per list, with a warning when it is exceeded"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:244
+#: data/com.jamonete.Aediles.metainfo.xml.in:253
 msgid "Trash: restore deleted cards"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:245
+#: data/com.jamonete.Aediles.metainfo.xml.in:254
 msgid "Add up a number field in the header of each list and in the statistics"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:246
+#: data/com.jamonete.Aediles.metainfo.xml.in:255
 msgid ""
 "More board settings: covers, who can invite, comments by observers, "
 "visibility and template"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:252
+#: data/com.jamonete.Aediles.metainfo.xml.in:261
 msgid "Workspace menu."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:254
+#: data/com.jamonete.Aediles.metainfo.xml.in:263
 msgid ""
 "Administrators can delete a workspace, with its boards, from its menu in the "
 "sidebar"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:255
+#: data/com.jamonete.Aediles.metainfo.xml.in:264
 msgid "Open the settings of a workspace on the web from the same menu"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:261
+#: data/com.jamonete.Aediles.metainfo.xml.in:270
 msgid "Better integrated in GNOME."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:263
+#: data/com.jamonete.Aediles.metainfo.xml.in:272
 msgid "Search cards and boards from the GNOME overview, also offline"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:264
+#: data/com.jamonete.Aediles.metainfo.xml.in:273
 msgid ""
 "Quick capture to the inbox from the app icon, with aediles --capture or with "
 "a global shortcut"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:265
+#: data/com.jamonete.Aediles.metainfo.xml.in:274
 msgid ""
 "Optionally keep running in the background when the window is closed and "
 "start with the session, to get notifications"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:266
+#: data/com.jamonete.Aediles.metainfo.xml.in:275
 msgid "The window no longer gets a little narrower every time it is closed"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:272
+#: data/com.jamonete.Aediles.metainfo.xml.in:281
 msgid "Fixes."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:274
+#: data/com.jamonete.Aediles.metainfo.xml.in:283
 msgid ""
 "The app is shown in the language of the system when installed from "
 "the .flatpak package"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:275
+#: data/com.jamonete.Aediles.metainfo.xml.in:284
 msgid ""
 "A card with a very long title no longer makes its dialog wider than the "
 "window, and long list names wrap"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:281
+#: data/com.jamonete.Aediles.metainfo.xml.in:290
 msgid "Image covers."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:283
+#: data/com.jamonete.Aediles.metainfo.xml.in:292
 msgid ""
 "Choose an attached image as the card cover, above the title or as the "
 "background of the whole card"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:284
+#: data/com.jamonete.Aediles.metainfo.xml.in:293
 msgid ""
 "The first image attached to a card without a cover becomes its cover, as in "
 "Trello"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:285
+#: data/com.jamonete.Aediles.metainfo.xml.in:294
 msgid "Covers are shown on the board, also offline once downloaded"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:291
+#: data/com.jamonete.Aediles.metainfo.xml.in:300
 msgid "Dependencies, statistics and a table view."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:293
+#: data/com.jamonete.Aediles.metainfo.xml.in:302
 msgid ""
 "Mark a card as blocked by others, also from another board, without cycles "
 "and also offline"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:294
+#: data/com.jamonete.Aediles.metainfo.xml.in:303
 msgid ""
 "Board statistics: cards per list, label and person, how long they stay in "
 "each list and weekly progress"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:295
+#: data/com.jamonete.Aediles.metainfo.xml.in:304
 msgid ""
 "See a board or a whole workspace as a table, and move, label, assign, "
 "complete or archive many cards at once"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:296
+#: data/com.jamonete.Aediles.metainfo.xml.in:305
 msgid "Notices from the card dialog are no longer hidden behind it"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:302
+#: data/com.jamonete.Aediles.metainfo.xml.in:311
 msgid "Card numbers, search filters, buttons and presence."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:304
+#: data/com.jamonete.Aediles.metainfo.xml.in:313
 msgid ""
 "Every card has a short number on its board, and #42 in descriptions and "
 "comments links to it"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:305
+#: data/com.jamonete.Aediles.metainfo.xml.in:314
 msgid ""
 "Search with filters such as label:, member:, due:today or is:overdue, also "
 "offline"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:306
+#: data/com.jamonete.Aediles.metainfo.xml.in:315
 msgid "Saved searches in the sidebar"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:307
+#: data/com.jamonete.Aediles.metainfo.xml.in:316
 msgid "Automation buttons on cards and in the board menu"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:308
+#: data/com.jamonete.Aediles.metainfo.xml.in:317
 msgid "See who else is viewing a board and who is editing a card"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:309
+#: data/com.jamonete.Aediles.metainfo.xml.in:318
 msgid "A gallery of illustrations for board backgrounds"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:315
+#: data/com.jamonete.Aediles.metainfo.xml.in:324
 msgid "Deleted boards trash, export and quicker attachments."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:317
+#: data/com.jamonete.Aediles.metainfo.xml.in:326
 msgid "Deleted boards can be restored for 90 days"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:318
+#: data/com.jamonete.Aediles.metainfo.xml.in:327
 msgid "Export a board as JSON or CSV"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:319
+#: data/com.jamonete.Aediles.metainfo.xml.in:328
 msgid "Turn a checklist item into a card, also offline"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:320
+#: data/com.jamonete.Aediles.metainfo.xml.in:329
 msgid ""
 "Drop files on a card or a list to attach them, and paste images with Ctrl+V"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:321
+#: data/com.jamonete.Aediles.metainfo.xml.in:330
 msgid "Sessions of AI assistants connected through MCP are shown as such"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:322
+#: data/com.jamonete.Aediles.metainfo.xml.in:331
 msgid ""
 "A notice when the app is too old for the server, whose version is shown in "
 "About"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:323
+#: data/com.jamonete.Aediles.metainfo.xml.in:332
 msgid ""
 "The sign-up button is hidden when the server does not accept new accounts"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:329
+#: data/com.jamonete.Aediles.metainfo.xml.in:338
 msgid "Board backgrounds of your own."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:331
+#: data/com.jamonete.Aediles.metainfo.xml.in:340
 msgid "Any color as a board background, besides the palette"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:332
+#: data/com.jamonete.Aediles.metainfo.xml.in:341
 msgid "Your own image as a board background"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:333
+#: data/com.jamonete.Aediles.metainfo.xml.in:342
 msgid ""
 "An option to tint the whole window with the background of the open board"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:334
+#: data/com.jamonete.Aediles.metainfo.xml.in:343
 msgid ""
 "Trello exports are uploaded compressed, so large boards can be imported even "
 "when the server limits the size of uploads"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:335
+#: data/com.jamonete.Aediles.metainfo.xml.in:344
 msgid ""
 "Clear messages when the server certificate cannot be verified or the server "
 "rejects a file for being too large"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:341
+#: data/com.jamonete.Aediles.metainfo.xml.in:350
 msgid "First version of Aediles for GNOME."
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:343
+#: data/com.jamonete.Aediles.metainfo.xml.in:352
 msgid ""
 "Sign in through your browser to any Aediles server, with the session kept in "
 "the system keyring"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:344
+#: data/com.jamonete.Aediles.metainfo.xml.in:353
 msgid "Workspaces, starred boards and a personal inbox in the sidebar"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:345
+#: data/com.jamonete.Aediles.metainfo.xml.in:354
 msgid ""
 "Boards with lists and cards: create, rename, archive, drag and drop or move "
 "them with the keyboard"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:346
+#: data/com.jamonete.Aediles.metainfo.xml.in:355
 msgid ""
 "Card details with labels, dates, checklists, members, attachments, comments "
 "and reactions"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:347
+#: data/com.jamonete.Aediles.metainfo.xml.in:356
 msgid ""
 "A planner with an agenda and a month view of every card with a date, across "
 "all your boards"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:348
+#: data/com.jamonete.Aediles.metainfo.xml.in:357
 msgid ""
 "Custom fields, card and board templates, and mirror cards that show the same "
 "card on several boards"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:349
+#: data/com.jamonete.Aediles.metainfo.xml.in:358
 msgid ""
 "Import Trello boards with their lists, cards, labels, fields, checklists and "
 "comments"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:350
+#: data/com.jamonete.Aediles.metainfo.xml.in:359
 msgid ""
 "See a board’s automations with their log, and turn them on, off or delete "
 "them"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:351
+#: data/com.jamonete.Aediles.metainfo.xml.in:360
 msgid ""
 "A local copy of your boards to keep working offline, with pending changes "
 "sent when the connection comes back"
 msgstr ""
 
-#: data/com.jamonete.Aediles.metainfo.xml.in:352
+#: data/com.jamonete.Aediles.metainfo.xml.in:361
 msgid ""
 "Changes made by others appear at once, and notifications reach the desktop"
 msgstr ""
@@ -818,7 +838,7 @@ msgstr ""
 #: src/widgets/card_dialog.rs:813 src/widgets/dialogs.rs:182
 #: src/widgets/inbox_view.rs:38 src/widgets/planner_view.rs:406
 #: src/widgets/search_dialog.rs:107 src/widgets/sidebar.rs:504
-#: src/window.rs:992 src/window.rs:1020
+#: src/window.rs:995 src/window.rs:1024
 msgid "Inbox"
 msgstr ""
 
@@ -1869,6 +1889,7 @@ msgid "Without a connection: it will be sent when the connection is back"
 msgstr ""
 
 #: src/widgets/capture_dialog.rs:82 src/widgets/login_page.rs:103
+#: src/widgets/notifications.rs:203
 msgid "_Cancel"
 msgstr ""
 
@@ -4342,51 +4363,71 @@ msgstr ""
 msgid "Privacy Policy"
 msgstr ""
 
-#: src/widgets/notifications.rs:36
+#: src/widgets/notifications.rs:37
 msgid "No Notifications"
 msgstr ""
 
-#: src/widgets/notifications.rs:38
+#: src/widgets/notifications.rs:39
 msgid "Mark All as Read"
 msgstr ""
 
-#: src/widgets/notifications.rs:42 src/widgets/notifications.rs:103
+#: src/widgets/notifications.rs:43 src/widgets/notifications.rs:117
 #: src/widgets/preferences.rs:289
 msgid "Notifications"
 msgstr ""
 
-#: src/widgets/notifications.rs:106
+#: src/widgets/notifications.rs:52
+msgid "Dismiss All"
+msgstr ""
+
+#: src/widgets/notifications.rs:120
 #, rust-format
 msgid "Notifications, {n} unread"
 msgid_plural "Notifications, {n} unread"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/widgets/notifications.rs:122 src/window.rs:883
+#: src/widgets/notifications.rs:137 src/window.rs:883
 msgid "Invitation accepted"
 msgstr ""
 
-#: src/widgets/notifications.rs:123 src/window.rs:884
+#: src/widgets/notifications.rs:138 src/window.rs:884
 msgid "Invitation declined"
 msgstr ""
 
-#: src/widgets/notifications.rs:124
+#: src/widgets/notifications.rs:139
 msgid "Invitation withdrawn"
 msgstr ""
 
-#: src/widgets/notifications.rs:125
+#: src/widgets/notifications.rs:140
 msgid "Invitation expired"
 msgstr ""
 
-#: src/widgets/notifications.rs:145
+#: src/widgets/notifications.rs:160
 msgid "Unread"
 msgstr ""
 
-#: src/widgets/notifications.rs:176 src/window.rs:838
+#: src/widgets/notifications.rs:167
+msgid "Dismiss"
+msgstr ""
+
+#: src/widgets/notifications.rs:198
+msgid "Dismiss All Notifications?"
+msgstr ""
+
+#: src/widgets/notifications.rs:199
+msgid "They will be removed from all your devices. This cannot be undone."
+msgstr ""
+
+#: src/widgets/notifications.rs:203
+msgid "_Dismiss All"
+msgstr ""
+
+#: src/widgets/notifications.rs:224 src/window.rs:838
 msgid "Decline"
 msgstr ""
 
-#: src/widgets/notifications.rs:176 src/window.rs:833
+#: src/widgets/notifications.rs:224 src/window.rs:833
 msgid "Accept"
 msgstr ""
 
@@ -4874,7 +4915,7 @@ msgstr ""
 msgid "Board template"
 msgstr ""
 
-#: src/widgets/sidebar.rs:507 src/window.rs:1025
+#: src/widgets/sidebar.rs:507 src/window.rs:1029
 msgid "Planner"
 msgstr ""
 
@@ -5211,6 +5252,10 @@ msgstr ""
 msgid "Could not reach the server. Check your connection and try again."
 msgstr ""
 
+#: src/session.rs:752
+msgid "The notification could not be dismissed"
+msgstr ""
+
 #. / Aviso con el botón *Deshacer*.
 
 #: src/window.rs:79
@@ -5317,4 +5362,8 @@ msgstr ""
 
 #: src/window.rs:974
 msgid "New"
+msgstr ""
+
+#: src/window.rs:1073
+msgid "Drag to resize the sidebar"
 msgstr ""

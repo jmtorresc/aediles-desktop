@@ -1,7 +1,7 @@
 project(
   'aediles',
   'rust',
-  version: '0.19.2',
+  version: '0.20.0',
   meson_version: '>= 1.0.0',
   license: 'GPL-3.0-or-later',
   default_options: ['warning_level=2', 'werror=false'],

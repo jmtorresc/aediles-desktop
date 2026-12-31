@@ -923,3 +923,32 @@ fn keeps_blocked_people_and_the_terms_with_the_profile() {
     // Aceptar los términos no toca los bloqueos
     assert!(r.has_blocked("u3"));
 }
+
+#[test]
+fn descartar_avisos_los_quita_y_se_pueden_reponer() {
+    let mut r = Replica::default();
+    r.set_notifications(vec![
+        json!({ "id": "n1", "type": "card_comment" }),
+        json!({ "id": "n2", "type": "card_assigned" }),
+        json!({ "id": "n3", "type": "card_mention" }),
+    ]);
+
+    // Uno solo
+    let removed = r.dismiss_notifications(Some("n2"));
+    assert_eq!(removed.iter().map(|n| n.id.as_str()).collect::<Vec<_>>(), ["n2"]);
+    assert!(!r.notifications.contains_key("n2"));
+    assert_eq!(r.notifications.len(), 2);
+    assert!(r.take_changes().notifications);
+
+    // Uno que no existe no cambia nada
+    assert!(r.dismiss_notifications(Some("n9")).is_empty());
+    assert_eq!(r.notifications.len(), 2);
+
+    // Todos, y vuelven si el servidor no los descartó
+    let removed = r.dismiss_notifications(None);
+    assert_eq!(removed.len(), 2);
+    assert!(r.notifications.is_empty());
+    r.restore_notifications(removed);
+    assert_eq!(r.notifications.len(), 2);
+    assert!(r.notifications.contains_key("n1") && r.notifications.contains_key("n3"));
+}

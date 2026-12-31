@@ -20,6 +20,7 @@ pub struct NotificationsButton {
     list: gtk::ListBox,
     empty: adw::StatusPage,
     mark_all: gtk::Button,
+    dismiss_all: gtk::Button,
     listener: Cell<u64>,
 }
 
@@ -46,6 +47,12 @@ impl NotificationsButton {
                 .build(),
         );
         heading.append(&mark_all);
+        let dismiss_all = gtk::Button::builder()
+            .icon_name("edit-clear-all-symbolic")
+            .tooltip_text(gettext("Dismiss All"))
+            .css_classes(["flat"])
+            .build();
+        heading.append(&dismiss_all);
         let scroller = gtk::ScrolledWindow::builder()
             .hscrollbar_policy(gtk::PolicyType::Never)
             .propagate_natural_height(true)
@@ -73,7 +80,14 @@ impl NotificationsButton {
             list,
             empty,
             mark_all,
+            dismiss_all,
             listener: Cell::new(0),
+        });
+        let weak = Rc::downgrade(&view);
+        view.dismiss_all.connect_clicked(move |_| {
+            if let Some(view) = weak.upgrade() {
+                view.confirm_dismiss_all();
+            }
         });
         let weak = Rc::downgrade(&view);
         view.mark_all.connect_clicked(move |_| {
@@ -113,6 +127,7 @@ impl NotificationsButton {
             self.widget.remove_css_class("accent");
         }
         self.mark_all.set_sensitive(unread > 0);
+        self.dismiss_all.set_visible(!items.is_empty());
         self.list.remove_all();
         self.list.set_visible(!items.is_empty());
         self.empty.set_visible(items.is_empty());
@@ -147,6 +162,19 @@ impl NotificationsButton {
             } else {
                 row.add_css_class("dimmed");
             }
+            let dismiss = gtk::Button::builder()
+                .icon_name("window-close-symbolic")
+                .tooltip_text(gettext("Dismiss"))
+                .valign(gtk::Align::Center)
+                .css_classes(["flat", "circular"])
+                .build();
+            let (weak, id) = (Rc::downgrade(self), n.id.clone());
+            dismiss.connect_clicked(move |_| {
+                if let Some(view) = weak.upgrade() {
+                    view.session.dismiss_notifications(Some(&id));
+                }
+            });
+            row.add_suffix(&dismiss);
             let (weak, id, card) = (Rc::downgrade(self), n.id.clone(), n.card.as_ref().map(|c| c.id.clone()));
             row.connect_activated(move |_| {
                 let Some(view) = weak.upgrade() else { return };
@@ -161,6 +189,26 @@ impl NotificationsButton {
                 self.list.append(&self.answer_row(&n));
             }
         }
+    }
+
+    /// Descartar todos no tiene vuelta atrás: se pregunta antes.
+    fn confirm_dismiss_all(self: &Rc<Self>) {
+        self.widget.popdown();
+        let dialog = adw::AlertDialog::builder()
+            .heading(gettext("Dismiss All Notifications?"))
+            .body(gettext("They will be removed from all your devices. This cannot be undone."))
+            .default_response("cancel")
+            .close_response("cancel")
+            .build();
+        dialog.add_responses(&[("cancel", &gettext("_Cancel")), ("dismiss", &gettext("_Dismiss All"))]);
+        dialog.set_response_appearance("dismiss", adw::ResponseAppearance::Destructive);
+        let weak = Rc::downgrade(self);
+        dialog.connect_response(Some("dismiss"), move |_, _| {
+            if let Some(view) = weak.upgrade() {
+                view.session.dismiss_notifications(None);
+            }
+        });
+        dialog.present(Some(&self.widget));
     }
 
     /// «Aceptar» y «Rechazar» bajo el aviso de una invitación.

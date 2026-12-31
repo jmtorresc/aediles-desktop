@@ -37,5 +37,6 @@ src/widgets/sidebar.rs
 src/widgets/stats_dialog.rs
 src/widgets/table_view.rs
 src/widgets/terms_page.rs
+src/session.rs
 src/window.rs
 src/covers.rs

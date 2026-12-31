@@ -1296,6 +1296,34 @@ impl Replica {
         self.changes.notifications = true;
     }
 
+    /// Quita un aviso o todos (`None`) y devuelve los quitados, por si hay que reponerlos.
+    pub fn dismiss_notifications(&mut self, id: Option<&str>) -> Vec<Notification> {
+        let ids: Vec<Id> =
+            self.notifications.keys().filter(|k| id.is_none_or(|id| id == k.as_str())).cloned().collect();
+        let mut removed = Vec::with_capacity(ids.len());
+        self.in_batch(|r| {
+            for id in &ids {
+                if let Some(notification) = r.notifications.remove(id) {
+                    unpersist(r.store.as_ref(), "notification", id);
+                    removed.push(notification);
+                }
+            }
+        });
+        self.changes.notifications = true;
+        removed
+    }
+
+    /// Repone avisos quitados con [`Replica::dismiss_notifications`] cuando el servidor no los descartó.
+    pub fn restore_notifications(&mut self, notifications: Vec<Notification>) {
+        self.in_batch(|r| {
+            for notification in notifications {
+                persist(r.store.as_ref(), "notification", &notification.id, &notification);
+                r.notifications.insert(notification.id.clone(), notification);
+            }
+        });
+        self.changes.notifications = true;
+    }
+
     /// Escribe en una sola transacción todo lo que haga `f` (la réplica en memoria se actualiza igual).
     fn in_batch(&mut self, f: impl FnOnce(&mut Replica)) {
         let begun = self.store.as_ref().map(Store::begin);

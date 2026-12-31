@@ -736,6 +736,25 @@ impl Session {
         });
     }
 
+    /// Descarta un aviso o todos (`None`). Si el servidor no lo hace, vuelven a la lista.
+    pub fn dismiss_notifications(&self, id: Option<&str>) {
+        let removed = self.apply(|r| r.dismiss_notifications(id));
+        if removed.is_empty() {
+            return;
+        }
+        let (api, weak) = (self.api(), self.downgrade());
+        let id = id.map(str::to_owned);
+        glib::spawn_future_local(async move {
+            if let Err(e) = run(async move { api.dismiss_notification(id.as_deref()).await }).await {
+                tracing::info!("could not dismiss the notifications: {e}");
+                if let Some(session) = weak.upgrade() {
+                    session.apply(|r| r.restore_notifications(removed));
+                    crate::window::toast(&gettextrs::gettext("The notification could not be dismissed"));
+                }
+            }
+        });
+    }
+
     /// Acepta o rechaza la invitación de un aviso. Al aceptar la de un tablero, devuelve su id, ya
     /// en la réplica. El servidor deja el aviso leído y con la respuesta.
     pub async fn answer_invitation(&self, id: &str, accept: bool) -> Result<Option<Id>> {
