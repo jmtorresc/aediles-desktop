@@ -2,8 +2,8 @@
 """Genera el manifiesto para Flathub a partir del de desarrollo (com.jamonete.Aediles.json).
 
 Flathub no compila una carpeta local: necesita la fuente en git, fijada por etiqueta y commit.
-Este guion copia el manifiesto, cambia la carpeta por el repositorio (en la etiqueta de la
-versión, con su commit) y compila dentro de Desktop/. Deja en la carpeta de salida lo que va en
+Este guion copia el manifiesto y cambia la carpeta por el repositorio (en la etiqueta de la
+versión, con su commit). Deja en la carpeta de salida lo que va en
 el repositorio de la aplicación en Flathub: el manifiesto y cargo-sources.json.
 
 Uso: build-aux/flathub-manifest.py [--tag ETIQUETA] [--url URL] CARPETA
@@ -66,12 +66,14 @@ def main() -> None:
         },
         'cargo-sources.json',
     ]
-    module['subdir'] = subdir
+    # Solo si la aplicación no está en la raíz de su repositorio
+    if subdir != '.':
+        module['subdir'] = subdir
 
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / f'{APP_ID}.json').write_text(json.dumps(manifest, indent=4, ensure_ascii=False) + '\n')
     shutil.copyfile(DESKTOP / 'cargo-sources.json', args.out / 'cargo-sources.json')
-    print(f'{args.out / (APP_ID + ".json")}: {args.url} {args.tag} ({commit[:12]}), subcarpeta {subdir}')
+    print(f'{args.out / (APP_ID + ".json")}: {args.url} {args.tag} ({commit[:12]})' + (f', subcarpeta {subdir}' if subdir != '.' else ''))
 
 
 if __name__ == '__main__':

@@ -4,6 +4,8 @@ Aplicación de escritorio de Aediles: Rust, GTK 4 y libadwaita, empaquetada en F
 
 Aediles es un gestor de tareas en tableros, para una persona o un equipo. Tiene tres aplicaciones, las tres software libre: [Android](https://github.com/jmtorresc/aediles-android), [GNOME y Windows](https://github.com/jmtorresc/aediles-desktop) y [web](https://github.com/jmtorresc/aediles-web). Todas se conectan a un servidor de Aediles, cuyo código no es público.
 
+Este es uno de los cuatro repositorios de Aediles: el del servidor (API, despliegue y documentación, no público) y uno por aplicación. Para desarrollar, este se clona dentro del repositorio del servidor con el nombre `Desktop`, junto a `Web` y `Android`. Las rutas `docs/…`, `Api/…`, `Web/…` y `Android/…` que aparecen en este documento y en los comentarios del código se refieren a esa disposición: `docs/` y `Api/` son del servidor, y las otras dos, de las demás aplicaciones. Los cambios de esta aplicación se confirman, se etiquetan (`desktop-vX.Y.Z`) y se suben aquí.
+
 ## Organización
 
 | Carpeta | Contenido |
@@ -23,7 +25,7 @@ La lógica de sincronización es la de la web (docs/sincronizacion.md): cada acc
 
 ## Desarrollo
 
-Hacen falta Rust, GTK ≥ 4.20 y libadwaita ≥ 1.8 con sus cabeceras, y la API en marcha (`docker compose up -d` en la raíz). `build.rs` compila los recursos y el esquema de GSettings, así que basta con:
+Hacen falta Rust, GTK ≥ 4.20 y libadwaita ≥ 1.8 con sus cabeceras, y la API en marcha (`docker compose up -d` en el repositorio del servidor). `build.rs` compila los recursos y el esquema de GSettings, así que basta con:
 
 ```bash
 cargo run
@@ -143,7 +145,13 @@ Las novedades de cada versión se escriben una sola vez, en `<releases>` de [dat
 1. Añade un `<release version="X.Y.Z" date="AAAA-MM-DD">` con su descripción al principio de `<releases>`.
 2. Sube la versión con `build-aux/bump-version.sh X.Y.Z`: cambia `Cargo.toml`, `Cargo.lock`, `meson.build`, `cargo-sources.json` y la etiqueta de las URL de las capturas, y avisa si falta el paso 1.
 3. Actualiza las traducciones (`meson compile -C _build aediles-update-po`) y traduce los textos nuevos.
-4. `build-aux/check.sh`, commit y etiqueta `desktop-vX.Y.Z`.
+4. `build-aux/check.sh`, y commit, etiqueta y subida en este repositorio:
+
+```bash
+git tag -a desktop-vX.Y.Z -m "Aediles para GNOME y Windows X.Y.Z"
+git push origin main desktop-vX.Y.Z
+```
+
 5. Flathub: docs/publicacion.md.
 
 ## Licencia
