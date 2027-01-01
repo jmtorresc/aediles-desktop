@@ -53,7 +53,7 @@ jobs:
           manifest-path: Cargo.toml
 
   flatpak:
-    name: Flatpak (sin red, como en Flathub)
+    name: Flatpak (sin red)
     runs-on: ubuntu-latest
     timeout-minutes: 45
     container:

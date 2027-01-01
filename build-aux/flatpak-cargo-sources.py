@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera cargo-sources.json (fuentes de flatpak-builder) a partir de Cargo.lock.
 
-Flathub compila sin red: cada crate se descarga antes de compilar desde static.crates.io,
+El manifiesto compila sin red: cada crate se descarga antes de compilar desde static.crates.io,
 comprobado con la suma de Cargo.lock, y Cargo lo usa como fuente local (vendored). Hay que
 volver a generarlo cada vez que cambie Cargo.lock (build-aux/check.sh lo comprueba).
 

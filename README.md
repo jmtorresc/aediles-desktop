@@ -88,7 +88,7 @@ Con la ventana cerrada, la ventana solo se oculta: se cierran sus diálogos, se 
 
 ## Flatpak
 
-El manifiesto compila **sin red**, como exige Flathub: `flatpak-builder` descarga antes cada crate de `cargo-sources.json`. `build-aux/build-flatpak.sh` lo hace todo:
+El manifiesto compila **sin red**: `flatpak-builder` descarga antes cada crate de `cargo-sources.json`. `build-aux/build-flatpak.sh` lo hace todo:
 - comprueba el runtime;
 - regenera `cargo-sources.json` si cambió `Cargo.lock`;
 - compila;
@@ -104,7 +104,7 @@ Sus opciones son `--install` (lo instala para el usuario), `--run` (lo instala y
 flatpak-builder --user --install --force-clean _build/flatpak com.jamonete.Aediles.json
 ```
 
-Para Flathub, `build-aux/flathub-manifest.py` genera el manifiesto con la fuente en git (etiqueta `desktop-vX.Y.Z` y su commit) a partir de este; los pasos para publicar están en docs/publicacion.md. Las capturas del metainfo están en `data/screenshots/` y se hacen con datos ficticios (docs/publicacion.md).
+La aplicación no está en Flathub: se publica en un repositorio Flatpak propio, `flatpak.jamonete.com`, firmado y con acceso por enlace personal. `./build-and-publish.sh` pone al día `cargo-sources.json`, compila, firma y sube la versión (con `--no-deploy`, sin subirla); necesita el proyecto de ese repositorio en `~/Proyectos/flatpak.jamonete.com` o en la carpeta de `FLATPAK_REPO_DIR`. Quien tiene el repositorio añadido la recibe con `flatpak update` o GNOME Software; los pasos están en docs/publicacion.md. Las capturas del metainfo están en `data/screenshots/` y se hacen con datos ficticios (docs/publicacion.md).
 
 Permisos del *sandbox*: red, Wayland (X11 de reserva), DRI e IPC. Nada del sistema de ficheros: adjuntar y guardar pasan por el portal de ficheros, el navegador por el portal OpenURI, las notificaciones por su portal, la sesión por el portal de secretos, y el segundo plano, el inicio con la sesión y el atajo global por los suyos.
 
@@ -140,7 +140,7 @@ Qué cambia respecto a Linux:
 
 ## Publicar una versión
 
-Las novedades de cada versión se escriben una sola vez, en `<releases>` de [data/com.jamonete.Aediles.metainfo.xml.in](data/com.jamonete.Aediles.metainfo.xml.in) (la más reciente primero). De ahí las toman GNOME Software, Flathub y la sección **Novedades** del diálogo *Acerca de*, que muestra el historial completo.
+Las novedades de cada versión se escriben una sola vez, en `<releases>` de [data/com.jamonete.Aediles.metainfo.xml.in](data/com.jamonete.Aediles.metainfo.xml.in) (la más reciente primero). De ahí las toman GNOME Software y la sección **Novedades** del diálogo *Acerca de*, que muestra el historial completo.
 
 1. Añade un `<release version="X.Y.Z" date="AAAA-MM-DD">` con su descripción al principio de `<releases>`.
 2. Sube la versión con `build-aux/bump-version.sh X.Y.Z`: cambia `Cargo.toml`, `Cargo.lock`, `meson.build`, `cargo-sources.json` y la etiqueta de las URL de las capturas, y avisa si falta el paso 1.
@@ -152,7 +152,7 @@ git tag -a desktop-vX.Y.Z -m "Aediles para GNOME y Windows X.Y.Z"
 git push origin main desktop-vX.Y.Z
 ```
 
-5. Flathub: docs/publicacion.md.
+5. Publica en `flatpak.jamonete.com` con `./build-and-publish.sh` (docs/publicacion.md).
 
 ## Licencia
 

@@ -1,7 +1,7 @@
 //! Historial de versiones de la sección «Novedades» del diálogo «Acerca de» (mismo patrón que Veredarii).
 //!
 //! Las notas salen de `<releases>` del metainfo de AppStream, incluido en el GResource. Ese
-//! fichero es también el que muestran GNOME Software y Flathub, así que es el único sitio
+//! fichero es también el que muestra GNOME Software, así que es el único sitio
 //! donde se escriben los cambios de cada versión.
 
 use gettextrs::gettext;

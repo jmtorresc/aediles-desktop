@@ -76,8 +76,8 @@
     <color type="primary" scheme_preference="dark">#3b4a1c</color>
   </branding>
 
-  <!-- Las notas se escriben una sola vez aquí (la más reciente primero): las muestran GNOME Software,
-       Flathub y la sección «Novedades» del diálogo «Acerca de», con el historial completo. -->
+  <!-- Las notas se escriben una sola vez aquí (la más reciente primero): las muestran GNOME Software
+       y la sección «Novedades» del diálogo «Acerca de», con el historial completo. -->
   <releases>
     <release version="0.20.0" date="2026-12-31">
       <description>

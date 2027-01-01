@@ -1,5 +1,5 @@
 #!/bin/bash
-# Construye Aediles para GNOME como Flatpak, sin red durante la compilación (como Flathub), y deja
+# Construye Aediles para GNOME como Flatpak, sin red durante la compilación, y deja
 # un paquete instalable en un solo fichero.
 #
 # Uso: build-aux/build-flatpak.sh [--deps] [--install] [--run] [--clean]
@@ -59,7 +59,7 @@ else
 fi
 
 step "Fuentes de Cargo (cargo-sources.json)"
-# Flathub compila sin red: cada crate de Cargo.lock tiene que estar en cargo-sources.json
+# El manifiesto compila sin red: cada crate de Cargo.lock tiene que estar en cargo-sources.json
 tmp="$(mktemp)"
 trap 'rm -f "$tmp"' EXIT
 python3 build-aux/flatpak-cargo-sources.py Cargo.lock "$tmp" >/dev/null
