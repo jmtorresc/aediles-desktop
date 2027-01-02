@@ -64,7 +64,7 @@ oo7 = { version = "0.7", default-features = false, features = ["tokio", "native_
 [target.'cfg(windows)'.dependencies]
 keyring-core = "1"
 windows-native-keyring-store = { version = "1.1", default-features = false }
-windows-registry = "0.6"
+windows-registry = "0.101"
 # Con la función que carga las fuentes del paquete (`fonts.rs`)
 pango = { version = "0.22", features = ["v1_56"] }
 
